@@ -1,22 +1,22 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T06:06:42+00:00",
+ "generated_at": "2026-12-03T06:36:57+00:00",
  "top_ids": [
+  21,
   15,
-  17,
   25,
-  67,
-  9,
-  43,
   65,
-  45,
+  9,
+  41,
+  63,
+  43,
   10,
-  71
+  69
  ],
  "stats": {
-  "feeds_ok": 68,
-  "feeds_failed": 2,
-  "items": 2881,
+  "feeds_ok": 69,
+  "feeds_failed": 1,
+  "items": 2872,
   "stories": 250,
   "input_tokens": 0,
   "output_tokens": 0,
@@ -25,6 +25,31 @@
  "stories": [
   {
    "id": 1,
+   "headline": "Norway ruling party to axe Nobel Peace Prize committee chief",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Norwegian Nobel Prize Committee has faced politically charged criticism in recent times, notably from U.S. President Donald Trump, who openly lobbied to get the prize and attacked the committee's credibility after failing to win it",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/aoibsu/article71772074.ece/alternates/LANDSCAPE_1200/2026-12-02T165258Z_834871237_RC2MZNAIATM8_RTRMADP_3_NOBEL-PRIZE-PEACE.JPG",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 6,
+   "published": "2026-12-03T06:02:02+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece"
+    },
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+    }
+   ]
+  },
+  {
+   "id": 2,
    "headline": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
    "bullets": [],
    "why_it_matters": null,
@@ -45,31 +70,6 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing"
-    }
-   ]
-  },
-  {
-   "id": 2,
-   "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 6,
-   "published": "2026-12-02T13:50:57+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/europe/2026/12/02/eu-naval-force-boards-russian-shadow-fleet-tanker-in-arabian-sea-for-first-time/"
     }
    ]
   },
@@ -142,22 +142,22 @@
   },
   {
    "id": 6,
-   "headline": "Massive Hunter mine extension will allow coal extraction until 2045",
+   "headline": "Fewer than 10% of British farms were inspected last year, sparking fresh fears for animal welfare",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The federal government's new Environment Protection Authority approves an extension to allow one of the biggest open-cut coalmines in New South Wales to operate until 2045.",
-    "source": "ABC Australia"
+    "text": "Research by Animal Law Foundation finds only 34 farms were prosecuted despite more than 1,400 breaching legislation More than 90% of British farms were not inspected by authorities last year, according to a new report that warns that the current welfare system is failing animals.",
+    "source": "The Guardian"
    },
-   "image": "https://live-production.wcms.abc-cdn.net.au/8eb03a802f1e44d9e3869d9f29c338dd?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=0&width=862&height=485",
+   "image": "https://i.guim.co.uk/img/media/8e3713f6fd09ebac115b495a84d424644b8f5ce7/936_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=e82afa4ce35d31c4ba32c0c7a5180b0f",
    "region": "Europe",
    "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-03T05:19:07+00:00",
+   "published": "2026-12-03T06:00:43+00:00",
    "sources": [
     {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-03/federal-government-approves-massive-hunter-coal-mine-extension/107456822"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/environment/2026/dec/03/farming-agriculture-animal-welfare-law-inspections"
     }
    ]
   },
@@ -339,16 +339,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/62e7/live/c9ce59a0-eeae-11f1-99a1-253766e7ad8b.jpg",
    "region": "Europe",
    "topic": "Sport",
-   "significance": 8,
+   "significance": 6,
    "published": "2026-12-03T04:58:07+00:00",
    "sources": [
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/pochettino-makes-worst-man-utd-start-in-105-years?traffic_source=rss"
-    },
-    {
-     "name": "ESPN",
-     "link": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle"
     },
     {
      "name": "BBC Sport",
@@ -407,10 +403,6 @@
     {
      "name": "Anadolu Agency",
      "link": "https://www.aa.com.tr/en/americas/us-appeals-court-lets-fort-hood-gunmans-firing-squad-execution-go-ahead/4146047"
-    },
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html"
     },
     {
      "name": "Al Jazeera",
@@ -512,31 +504,11 @@
     },
     {
      "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-asia-trade-12-3-2026-video"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
-    },
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-03/nvidia-s-teter-contradicted-huang-lawmaker-says-video"
     },
     {
      "name": "Axios",
      "link": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
-    },
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/player/play/9.7444138?cmp=rss"
-    },
-    {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/12/01/2026/what-to-expect-from-nvidia-chiefs-closed-door-testimony"
     },
     {
      "name": "Nikkei Asia",
@@ -579,35 +551,6 @@
   },
   {
    "id": 19,
-   "headline": "Southern California assesses damage from powerful storm and floods",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Authorities in Southern California are assessing the damage from a powerful storm that left widespread destruction in its wake. Heavy rains triggered dangerous flooding and mudslides, prompting dramatic rescues.",
-    "source": "PBS NewsHour"
-   },
-   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/californiaweather-1024x683.jpg",
-   "region": "North America",
-   "topic": "Environment",
-   "significance": 8,
-   "published": "2026-12-02T23:50:54+00:00",
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods"
-    },
-    {
-     "name": "Daily Maverick",
-     "link": "https://www.dailymaverick.co.za/article/2026-12-02-powerful-storm-hits-southern-california-spawning-widespread-flash-floods/"
-    },
-    {
-     "name": "RNZ",
-     "link": "https://www.rnz.co.nz/news/world/2958393/powerful-storm-hits-southern-california-spawning-widespread-flash-floods"
-    }
-   ]
-  },
-  {
-   "id": 20,
    "headline": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
    "bullets": [],
    "why_it_matters": null,
@@ -632,20 +575,61 @@
    ]
   },
   {
-   "id": 21,
-   "headline": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+   "id": 20,
+   "headline": "Southern California assesses damage from powerful storm and floods",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The company’s general counsel briefed House members, with a lawmaker saying the attorney’s account of events differed from Huang’s, raising questions about the Nvidia CEO’s honesty.",
-    "source": "The Wall Street Journal"
+    "text": "Authorities in Southern California are assessing the damage from a powerful storm that left widespread destruction in its wake. Heavy rains triggered dangerous flooding and mudslides, prompting dramatic rescues.",
+    "source": "PBS NewsHour"
    },
-   "image": "https://images.wsj.net/im-92549916",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/californiaweather-1024x683.jpg",
+   "region": "North America",
+   "topic": "Environment",
+   "significance": 6,
+   "published": "2026-12-02T23:50:54+00:00",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods"
+    },
+    {
+     "name": "Daily Maverick",
+     "link": "https://www.dailymaverick.co.za/article/2026-12-02-powerful-storm-hits-southern-california-spawning-widespread-flash-floods/"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "headline": "What Nvidia’s Top Counsel Revealed About Jensen Huang",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Nvidia General Counsel Tim Teter’s testimony to House committee leaders contradicted parts of what Chief Executive Officer Jensen Huang said the previous day, according to lawmakers. (Source: Bloomberg)",
+    "source": "Bloomberg"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/r0kq6u/article71772115.ece/alternates/LANDSCAPE_1200/2026-12-02T174530Z_750167945_RC2RZOAGXBBQ_RTRMADP_3_NVIDIA-AI.JPG",
    "region": "North America",
    "topic": "Science & Technology",
    "significance": 10,
-   "published": "2026-12-03T02:47:00+00:00",
+   "published": "2026-12-03T06:33:33+00:00",
    "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-03/what-nvidia-s-top-counsel-revealed-about-jensen-huang-video"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece"
+    },
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates"
+    },
     {
      "name": "The Wall Street Journal",
      "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_worldnews"
@@ -653,6 +637,14 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance"
+    },
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
+    },
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill"
     },
     {
      "name": "Euronews",
@@ -665,6 +657,22 @@
     {
      "name": "BBC News",
      "link": "https://www.bbc.co.uk/news/videos/c30rk9yy0kwgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/02/nvidia-ceo-jensen-huang-gives-unconvincing-testimony-to-congress-behind-closed-doors_6793822_4.html"
+    },
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
+    },
+    {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/player/play/9.7444138?cmp=rss"
+    },
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/future/technology/2026/12/02/jensen-huang-hearing-testimony-walk/"
     },
     {
      "name": "Nikkei Asia",
@@ -711,26 +719,22 @@
   },
   {
    "id": 23,
-   "headline": "Syria welcomes Trump’s decision paving way for US military assistance",
+   "headline": "US authorities delay execution of military base shooter",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Foreign Ministry says move will help modernize Syrian army, strengthen regional security and stability",
-    "source": "Anadolu Agency"
+    "text": "The Army rescheduled the firing squad execution to Saturday. The American Civil Liberties Union (ACLU) rights group, which is representing 56-year-old Hasan, said it would appeal to the US Supreme Court.",
+    "source": "Le Monde"
    },
-   "image": "https://www.thenationalnews.com/resizer/v2/RFDHYSSBC5YS5DEPVJZYOBY4Q4.jpg?auth=3f3af25f26ecf7d02801b8e7e6b97252125b8c3b0a8a36216e86ceaddcaa5c42&smart=true&width=4097&height=2731",
+   "image": "https://img.lemde.fr/2026/10/06/0/0/4286/2143/644/322/60/0/80106f5_ftp-1-hypykpak67wh-f09bca30880e4be9b067e7da19c40036-0-7110394d09c447f4bc6009fadd3209a3.jpg",
    "region": "North America",
    "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-02T21:42:37+00:00",
+   "significance": 4,
+   "published": "2026-12-03T01:53:34+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/middle-east/syria-welcomes-trump-s-decision-paving-way-for-us-military-assistance/4146020"
-    },
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/us/2026/12/02/trump-paves-way-for-syria-to-receive-us-military-assistance/"
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/03/us-appeals-court-allows-execution-of-military-base-shooter-to-proceed_6793876_4.html"
     }
    ]
   },
@@ -831,11 +835,11 @@
   },
   {
    "id": 27,
-   "headline": "MLB lockout begins after failure to agree deal",
+   "headline": "Start of 2027 MLB season in doubt over salary cap dispute",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
+    "text": "A player lockout is under way after after teams owners and the players' union failed to agree on a collective bargaining agreement.",
     "source": "BBC News"
    },
    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8ca5/live/f59f6030-ee16-11f1-83d7-ad6ae28802fd.jpg",
@@ -856,22 +860,22 @@
   },
   {
    "id": 28,
-   "headline": "Sources: Sacramento top candidate for relocation of Vancouver's MLS team",
+   "headline": "Ford recalls 800,000 SUVs after deaths linked to leaking exhaust part",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Sacramento has emerged as the leading candidate for a proposed relocation of the Vancouver Whitecaps franchise in MLS, a source confirmed to ESPN.",
-    "source": "ESPN"
+    "text": "Ford Motor is recalling nearly 800,000 Bronco and Escape sport utility vehicles globally after reporting a defect that may cause carbon monoxide leaks, and which was potentially tied to two deaths earlier this year.",
+    "source": "CBC News"
    },
-   "image": null,
+   "image": "https://i.cbc.ca/ais/df6d23c2-6da0-4683-a5dc-4f137c074b99,1796248571156/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C470%2C5499%2C3093%29%3B",
    "region": "North America",
    "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-03T03:02:57+00:00",
+   "published": "2026-12-02T22:08:51+00:00",
    "sources": [
     {
-     "name": "ESPN",
-     "link": "https://www.espn.com/soccer/story/_/id/50668476/sacramento-candidate-relocation-vancouver-mls"
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/ford-recall-bronco-sport-escape-suv-exhaust-leak-deaths-9.7445531?cmp=rss"
     }
    ]
   },
@@ -935,27 +939,6 @@
   },
   {
    "id": 31,
-   "headline": "Suriname Oil Blast Site Still Not Cleaned Up",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Suriname's environment regulator admits an illegal oil site that exploded in February is still polluted and still poses an explosion risk.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T05:33:53+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/suriname-waterland-illegal-oil-site-still-polluted-nma-2026/"
-    }
-   ]
-  },
-  {
-   "id": 32,
    "headline": "Brazil threatens to negotiate with Canada outside Mercosur if Argentina and Uruguay go it alone",
    "bullets": [],
    "why_it_matters": null,
@@ -972,6 +955,27 @@
     {
      "name": "MercoPress",
      "link": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "headline": "Poverty rose to 43.4% in third quarter of 2026, says UCA observatory",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Extreme poverty also increased; Report warns economic stabilisation has failed to deliver lasting improvements in living standards. Leer más",
+    "source": "Buenos Aires Times"
+   },
+   "image": "https://fotos.perfil.com/2026/12/03/trim/540/304/a-street-recycler-in-buenos-aires-2371803.jpg",
+   "region": "Latin America",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T04:11:00+00:00",
+   "sources": [
+    {
+     "name": "Buenos Aires Times",
+     "link": "https://www.batimes.com.ar/news/economy/poverty-rose-to-434-in-third-quarter-of-2026-says-uca-observatory.phtml"
     }
    ]
   },
@@ -1019,27 +1023,6 @@
   },
   {
    "id": 35,
-   "headline": "Amazon, Meta, Elon Musk’s xAI Face Lawsuits Over Data Center Noise Issues",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Data center opponents say AI boom sounds like leaf blowers, jet engines and vibrations that rattle eardrums. Now they’re suing.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-02T16:30:58+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-meta-elon-musk-s-xai-face-lawsuits-over-data-center-noise-issues"
-    }
-   ]
-  },
-  {
-   "id": 36,
    "headline": "Amazon launches new AI model Ergo in pivot to business-first approach",
    "bullets": [],
    "why_it_matters": null,
@@ -1060,28 +1043,28 @@
    ]
   },
   {
-   "id": 37,
-   "headline": "Tijuana Cartel Member Jailed for 60 Years",
+   "id": 36,
+   "headline": "Mexico's role in the AI supply chain grows as tech exports surge",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "A judge sentenced Carlos “N”, known as “El Güero”, to 60 years for kidnapping and weapons offences, Mexico’s federal prosecutors said on 2 December 2026.",
-    "source": "The Rio Times"
+    "text": "New data from Mexico’s central bank showed the country had surpassed Taiwan to become the top provider of AI servers to the US.",
+    "source": "Semafor"
    },
-   "image": null,
+   "image": "https://img.semafor.com/74e69ec243cf0b8ed7e7595ada92d1ffe942db56-4050x2700.jpg",
    "region": "Latin America",
-   "topic": "Conflict",
+   "topic": "Science & Technology",
    "significance": 4,
-   "published": "2026-12-03T05:27:57+00:00",
+   "published": "2026-12-02T12:00:15+00:00",
    "sources": [
     {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/tijuana-cartel-member-sentenced-60-years/"
+     "name": "Semafor",
+     "link": "https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge"
     }
    ]
   },
   {
-   "id": 38,
+   "id": 37,
    "headline": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
    "bullets": [],
    "why_it_matters": null,
@@ -1098,6 +1081,27 @@
     {
      "name": "France 24",
      "link": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "headline": "The Elite Soldiers Chasing Mexico’s Most Dangerous Cartel Kingpins",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "‘The Bats,’ an elite special-forces unit behind stealth raids, are Mexico’s best defense against U.S. military intervention.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-78501592",
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-03T01:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda?mod=rss_worldnews"
     }
    ]
   },
@@ -1145,48 +1149,6 @@
   },
   {
    "id": 41,
-   "headline": "Over 500K Women's WC tickets sold Tuesday in new single-day record",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Fans bought more than 518,000 tickets for the 2027 Women's World Cup in Brazil within the first 24 hours of availability, setting a record for the highest single-day sales in the tournament's history, FIFA said Wednesday.",
-    "source": "ESPN"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T03:02:57+00:00",
-   "sources": [
-    {
-     "name": "ESPN",
-     "link": "https://www.espn.com/soccer/story/_/id/50670151/500k-women-world-cup-tickets-single-day-record"
-    }
-   ]
-  },
-  {
-   "id": 42,
-   "headline": "Sources: Jorginho could face four-year ban after failed drug test",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Flamengo midfielder Jorginho tested positive in an anti-doping test carried out ahead of the Copa Libertadores semifinals in October, sources told ESPN.",
-    "source": "ESPN"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T03:02:57+00:00",
-   "sources": [
-    {
-     "name": "ESPN",
-     "link": "https://www.espn.com/soccer/story/_/id/50669493/jorginho-four-year-ban-failed-drug-test"
-    }
-   ]
-  },
-  {
-   "id": 43,
    "headline": "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA",
    "bullets": [],
    "why_it_matters": null,
@@ -1227,7 +1189,7 @@
    ]
   },
   {
-   "id": 44,
+   "id": 42,
    "headline": "North Korean leader Kim tours Tianjin before heading home from China state visit",
    "bullets": [],
    "why_it_matters": null,
@@ -1260,7 +1222,7 @@
    ]
   },
   {
-   "id": 45,
+   "id": 43,
    "headline": "Berkshire-Backed Sumitomo's CEO on Working With Warren Buffett, Greg Abel",
    "bullets": [],
    "why_it_matters": null,
@@ -1297,41 +1259,45 @@
    ]
   },
   {
-   "id": 46,
-   "headline": "Goldman Sachs' McClure Optimistic for 2027 M&A Outlook",
+   "id": 44,
+   "headline": "Tamil Nadu BJP chief Nainar Nagenthran criticises TVK govt. over State’s economic performance",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Matt McClure, Global Co-Head of Investment Banking at Goldman Sachs, says 2026 has been an active year for M&A, with key drivers set to continue into 2027. He speaks on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)",
-    "source": "Bloomberg"
+    "text": "Citing the NSO data for October, Mr. Nagenthran said Tamil Nadu recorded 7.29% retail inflation, the highest in the country, while food inflation stood at 12.37%, placing the State second nationally",
+    "source": "The Hindu"
    },
-   "image": null,
+   "image": "https://th-i.thgim.com/public/incoming/s8tc6t/article71772144.ece/alternates/LANDSCAPE_1200/2315_19_11_2025_15_20_45_2_NAINARNAGENTHRAN6.JPG",
    "region": "Asia-Pacific",
    "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-03T06:00:55+00:00",
+   "published": "2026-12-03T06:30:19+00:00",
    "sources": [
     {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-03/goldman-sachs-mcclure-optimistic-for-2027-m-a-outlook-video"
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-bjp-chief-nainar-nagenthran-criticises-tvk-govt-over-states-economic-performance/article71772123.ece"
     }
    ]
   },
   {
-   "id": 47,
-   "headline": "Nepal death toll jumps to 3,915 from August flood: Disaster authority",
+   "id": 45,
+   "headline": "Nepal confirms thousands more deaths from August floods",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The absence of death certificates has left many families unable to claim compensation, transfer property or settle other legal matters.",
-    "source": "CNA"
+    "text": "The 4,000 victims were previously listed as missing, meaning grieving families will no longer be stuck in legal limbo.",
+    "source": "BBC News"
    },
-   "image": "https://dam.mediacorp.sg/image/upload/s--G8_qSiFP--/c_crop,h_675,w_1200,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/03/afp_20261014_d39l3n4_v2_midres_topshotnepaldisasterflood.jpg?itok=7Dw_bbu0",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
    "region": "Asia-Pacific",
    "topic": "Environment",
-   "significance": 6,
-   "published": "2026-12-03T04:55:00+00:00",
+   "significance": 8,
+   "published": "2026-12-03T06:21:46+00:00",
    "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+    },
     {
      "name": "CNA",
      "link": "https://www.channelnewsasia.com/asia/nepal-tibet-floods-death-toll-jumps-thousands-missing-6601231"
@@ -1343,7 +1309,7 @@
    ]
   },
   {
-   "id": 48,
+   "id": 46,
    "headline": "Visakhapatnam institute proposes coal use without burning ahead of COP32 climate talks",
    "bullets": [],
    "why_it_matters": null,
@@ -1364,53 +1330,74 @@
    ]
   },
   {
-   "id": 49,
-   "headline": "Huang Says Chips Diverted to China",
+   "id": 47,
+   "headline": "(URGENT) Seoul shares rise for 6th day to 1-month high on tech rally",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "On the early edition of Balance of Power, Bloomberg Washington Correspondents Joe Mathieu and Kailey Leinz discuss the latest from DC. On today’s show, Sen.",
-    "source": "Bloomberg"
+    "text": "(END)",
+    "source": "Yonhap"
    },
-   "image": "https://images.axios.com/61DJ1eAWmTCW3fGs3tOKq6JzAn0=/0x0:7231x4067/1366x768/2026/12/01/1796132971946.jpeg",
+   "image": "https://img.yna.co.kr/photo/cms/2023/08/24/07/PCM20230824000107990_P2.jpg",
    "region": "Asia-Pacific",
    "topic": "Science & Technology",
-   "significance": 6,
-   "published": "2026-12-02T21:30:02+00:00",
+   "significance": 4,
+   "published": "2026-12-03T06:31:05+00:00",
    "sources": [
     {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/balance-of-power-early-edition-12-2-2026-video"
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261203007500320"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "headline": "At least 9 taken to hospital after reports of strange smell near Hong Kong schools",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "At least nine people have been taken to hospital after reports of an unusual smell near schools in Fanling, but the Fire Services Department has been unable to find its source. Police received a report at 10.24am on Thursday from Rhenish Church Secondary School on Luen Yick Street about a strange odour.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/bd1a578a-0844-4bd7-8e95-2bd6da27ce71_69196c0a.jpg?itok=KFBHAB-n&v=1796279439",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-03T06:30:41+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3376692/least-9-taken-hospital-after-reports-mystery-smell-near-hong-kong-schools"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "headline": "South Korea says China has not accepted North Korea as nuclear weapons state: Report",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Analysts and South Korean media have raised concerns that the omission could signal Chinese acquiescence to North Korea's nuclear status.",
+    "source": "CNA"
+   },
+   "image": "https://dam.mediacorp.sg/image/upload/s--vVe-_ePW--/c_crop,h_575,w_1022,x_0,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/04/15/000_88zg6kg.jpg?itok=VHjLUFgn",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-03T06:02:43+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/east-asia/south-korea-china-pyongyang-nuclear-weapons-state-6601061"
     },
     {
-     "name": "Axios",
-     "link": "https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill"
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/china-north-korea-nuclear-weapons-state/"
     }
    ]
   },
   {
    "id": 50,
-   "headline": "Where Chinese A.I. Goes From Here",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.",
-    "source": "The New York Times"
-   },
-   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-theworld-huawei-cqkj-promo/03int-theworld-huawei-cqkj-promo-mediumSquareAt3X.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-03T05:48:44+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html"
-    }
-   ]
-  },
-  {
-   "id": 51,
    "headline": "China holds combat readiness patrols in East China Sea in response to Japan",
    "bullets": [],
    "why_it_matters": null,
@@ -1435,32 +1422,7 @@
    ]
   },
   {
-   "id": 52,
-   "headline": "Xi and Kim agree to deepen cooperation between China and North Korea",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Relations between China and North Korea have warmed in recent months, following a period in which Kim focused more heavily on strengthening ties with Russia over its war in Ukraine.",
-    "source": "PBS NewsHour"
-   },
-   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T234409Z_53759955_RC2YZOAPPVAD_RTRMADP_3_CHINA-NORTHKOREA-1024x680.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-03T00:22:27+00:00",
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
-    }
-   ]
-  },
-  {
-   "id": 53,
+   "id": 51,
    "headline": "BTS named 5th most-streamed global artist on Spotify in 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -1485,7 +1447,7 @@
    ]
   },
   {
-   "id": 54,
+   "id": 52,
    "headline": "Maharashtra FDA suspends licences of nine food establishments, eight arrested in Statewide drive",
    "bullets": [],
    "why_it_matters": null,
@@ -1506,7 +1468,7 @@
    ]
   },
   {
-   "id": 55,
+   "id": 53,
    "headline": "Rock star reputation attracts adventure seekers to Badami",
    "bullets": [],
    "why_it_matters": null,
@@ -1527,7 +1489,7 @@
    ]
   },
   {
-   "id": 56,
+   "id": 54,
    "headline": "Son, LAFC out of MLS playoffs after loss to Jeong, St. Louis City",
    "bullets": [],
    "why_it_matters": null,
@@ -1548,7 +1510,7 @@
    ]
   },
   {
-   "id": 57,
+   "id": 55,
    "headline": "Eisenkot’s path to ousting Netanyahu narrows as coalition ally sets new demand",
    "bullets": [],
    "why_it_matters": null,
@@ -1577,7 +1539,7 @@
    ]
   },
   {
-   "id": 58,
+   "id": 56,
    "headline": "Eisenkot says he's close to forming an Israeli government. There are still obstacles",
    "bullets": [],
    "why_it_matters": null,
@@ -1606,7 +1568,32 @@
    ]
   },
   {
-   "id": 59,
+   "id": 57,
+   "headline": "UK petrol prices fall by record 16p a litre in November",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "RAC welcomes drop but notes motorists are still paying significantly more than before US-Israel war on Iran The price of petrol at the pumps fell by a record 16p a litre last month, offering “cold comfort” for motorists who continue to face costs well above those before the war in the Middle East.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/5e19fded1a13ab414dde4acb0c27ae15dbddbeca/0_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=796690ef46e8fd88147d336b6307ba12",
+   "region": "Middle East",
+   "topic": "Economics",
+   "significance": 6,
+   "published": "2026-12-03T06:00:42+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november"
+    },
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 58,
    "headline": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
    "bullets": [],
    "why_it_matters": null,
@@ -1627,28 +1614,7 @@
    ]
   },
   {
-   "id": 60,
-   "headline": "Shipowners resort to double oil transfers to evade Iranian threats",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Traders are finding even more roundabout ways to ensure oil can still get exported from the Strait of Hormuz",
-    "source": "Financial Times"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T05:00:05+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 61,
+   "id": 59,
    "headline": "Gaza rescuers unable to respond to over 80% of calls for help as storm floods tents: Media office",
    "bullets": [],
    "why_it_matters": null,
@@ -1669,7 +1635,7 @@
    ]
   },
   {
-   "id": 62,
+   "id": 60,
    "headline": "Heavy rain turns the sea red on Iran's Hormuz Island",
    "bullets": [],
    "why_it_matters": null,
@@ -1690,7 +1656,7 @@
    ]
   },
   {
-   "id": 63,
+   "id": 61,
    "headline": "Accessibility is part of Abu Dhabi’s DNA",
    "bullets": [],
    "why_it_matters": null,
@@ -1708,7 +1674,7 @@
    ]
   },
   {
-   "id": 64,
+   "id": 62,
    "headline": "'Health should be the easiest thing to agree on': Meet WHO chief candidate Hanan Balkhy",
    "bullets": [],
    "why_it_matters": null,
@@ -1729,7 +1695,7 @@
    ]
   },
   {
-   "id": 65,
+   "id": 63,
    "headline": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
    "bullets": [],
    "why_it_matters": null,
@@ -1770,7 +1736,7 @@
    ]
   },
   {
-   "id": 66,
+   "id": 64,
    "headline": "Assad general wanted over chemical attacks extradited from Lebanon to France",
    "bullets": [],
    "why_it_matters": null,
@@ -1803,7 +1769,7 @@
    ]
   },
   {
-   "id": 67,
+   "id": 65,
    "headline": "King Charles condemns attacks by Israeli occupiers on West Bank churches, Texas mosque fires",
    "bullets": [],
    "why_it_matters": null,
@@ -1848,7 +1814,7 @@
    ]
   },
   {
-   "id": 68,
+   "id": 66,
    "headline": "Kuwait's architectural past comes to life through the lens of Ghazi Sultan",
    "bullets": [],
    "why_it_matters": null,
@@ -1866,7 +1832,7 @@
    ]
   },
   {
-   "id": 69,
+   "id": 67,
    "headline": "Ferrari civil war: Why Hamilton and Leclerc cannot afford to back down at Abu Dhabi GP",
    "bullets": [],
    "why_it_matters": null,
@@ -1884,7 +1850,7 @@
    ]
   },
   {
-   "id": 70,
+   "id": 68,
    "headline": "Abu Dhabi Grand Prix: All roads lead to Yas Marina Circuit for F1 season finale",
    "bullets": [],
    "why_it_matters": null,
@@ -1902,7 +1868,7 @@
    ]
   },
   {
-   "id": 71,
+   "id": 69,
    "headline": "Over 100 feared dead on migrant boat off Mauritania",
    "bullets": [],
    "why_it_matters": null,
@@ -1939,7 +1905,7 @@
    ]
   },
   {
-   "id": 72,
+   "id": 70,
    "headline": "South Africa: The One-Sided Case for 5,200mw of New Nuclear Power",
    "bullets": [],
    "why_it_matters": null,
@@ -1964,49 +1930,49 @@
    ]
   },
   {
-   "id": 73,
-   "headline": "Malawi motorists spend days in queues as shortages drive up prices",
+   "id": 71,
+   "headline": "South Africa Pension Giant Bets $823 Million on Retail Assets",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9bf1/live/1c9f5240-ee25-11f1-99a1-253766e7ad8b.jpg",
-   "region": "Africa",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T00:31:39+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 74,
-   "headline": "Priced out of paradise: Cape Town’s housing crisis",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Rising housing costs and short-term rentals are pushing Cape Town residents farther from jobs and opportunity.",
-    "source": "Al Jazeera"
+    "text": "South Africa’s biggest pension fund agreed to buy a stake in some of Johannesburg’s best-known commercial properties, including Sandton City and Nelson Mandela Square, from Standard Bank Group Ltd.’s Liberty unit for 14.3 billion rand ($823 million) in cash.",
+    "source": "Bloomberg"
    },
    "image": null,
    "region": "Africa",
    "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-03T00:02:08+00:00",
+   "published": "2026-12-03T06:15:20+00:00",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/3/priced-out-of-paradise-cape-towns-housing-crisis?traffic_source=rss"
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/south-africa-pension-giant-bets-823-million-on-retail-assets"
     }
    ]
   },
   {
-   "id": 75,
+   "id": 72,
+   "headline": "Senegal Creditors Reportedly Form Debt Panel",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Senegal's lenders are reported to have formed a debt committee co-chaired by China and France, a step towards an International Monetary Fund loan.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T05:52:07+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/senegal-creditors-committee-debt-imf/"
+    }
+   ]
+  },
+  {
+   "id": 73,
    "headline": "Want to see Africa’s wildlife up close? These are the best safari destinations to put on your bucket list",
    "bullets": [],
    "why_it_matters": null,
@@ -2027,7 +1993,7 @@
    ]
   },
   {
-   "id": 76,
+   "id": 74,
    "headline": "CALL FOR SCRUTINY OP-ED: When the hunting industry goes to court, who defends South Africa’s wildlife?",
    "bullets": [],
    "why_it_matters": null,
@@ -2048,7 +2014,7 @@
    ]
   },
   {
-   "id": 77,
+   "id": 75,
    "headline": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
    "bullets": [],
    "why_it_matters": null,
@@ -2081,7 +2047,7 @@
    ]
   },
   {
-   "id": 78,
+   "id": 76,
    "headline": "Nigeria Seeks Partners for $1.6 Billion Fiber-Network Expansion",
    "bullets": [],
    "why_it_matters": null,
@@ -2102,7 +2068,7 @@
    ]
   },
   {
-   "id": 79,
+   "id": 77,
    "headline": "The U.A.E. Quits Group Aiming to End Sudan’s War",
    "bullets": [],
    "why_it_matters": null,
@@ -2127,41 +2093,45 @@
    ]
   },
   {
-   "id": 80,
-   "headline": "Sudanese army captures key area in Blue Nile state",
+   "id": 78,
+   "headline": "Rights Group Details Deadly Raids Near Beni",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Madim al-Jabal lies on a route linking the town of Bao to the south of the state",
-    "source": "Anadolu Agency"
+    "text": "Human Rights Watch says an Islamic State-linked armed group killed at least 61 civilians around Beni in eastern DR Congo, a region fighting Ebola.",
+    "source": "The Rio Times"
    },
    "image": null,
    "region": "Africa",
    "topic": "Conflict",
    "significance": 4,
-   "published": "2026-12-03T02:11:08+00:00",
+   "published": "2026-12-03T05:49:31+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/middle-east/sudanese-army-captures-key-area-in-blue-nile-state/4146048"
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/congo-hrw-adf-beni-killings-ebola-2026/"
     }
    ]
   },
   {
-   "id": 81,
-   "headline": "Morocco dominate 2026 CAF Awards as Hakimi named African Player of the Year",
+   "id": 79,
+   "headline": "Morocco dominate CAF Awards in Lagos as Hakimi retains top prize",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Moroccan footballers, coach and national team claim major honors at ceremony in Lagos, Nigeria",
-    "source": "Anadolu Agency"
+    "text": "Achraf Hakimi claimed Men’s Player of the Year, while Morocco also grabbed team, coaching and club honours at the ceremony in Lagos",
+    "source": "Premium Times"
    },
-   "image": "https://s.rfi.fr/media/display/e0ec15b8-eea0-11f1-82ac-bb901a9e300d/w:1024/p:16x9/hakimi-2.jpg",
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/unnamed-2026-12-03T044947.674-scaled.jpg?fit=2560%2C1748&ssl=1",
    "region": "Africa",
    "topic": "Culture",
-   "significance": 8,
-   "published": "2026-12-03T00:59:44+00:00",
+   "significance": 10,
+   "published": "2026-12-03T03:53:38+00:00",
    "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/sports/football/929719-morocco-dominate-caf-awards-in-lagos-as-hakimi-retains-top-prize.html"
+    },
     {
      "name": "Anadolu Agency",
      "link": "https://www.aa.com.tr/en/sports/morocco-dominate-2026-caf-awards-as-hakimi-named-african-player-of-the-year/4146041"
@@ -2177,7 +2147,7 @@
    ]
   },
   {
-   "id": 82,
+   "id": 80,
    "headline": "Ugandan music legend Jose Chameleone dies days before farewell concert",
    "bullets": [],
    "why_it_matters": null,
@@ -2206,158 +2176,49 @@
    ]
   },
   {
+   "id": 81,
+   "headline": "Impressive Semi Ajayi wins Hull City Player of the Month",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Nigerian international featured in every minute of Hull City's four matches during the month, earning recognition for his consistency and commanding displays at the back under head coach Sergej Jakirović",
+    "source": "Premium Times"
+   },
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/839AFD6E-069F-4260-A298-E4BC3B0E1C67.jpeg?fit=960%2C607&ssl=1",
+   "region": "Africa",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-03T06:04:58+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/sports/football/929733-impressive-semi-ajayi-wins-hull-city-player-of-the-month.html"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "headline": "After CAF Awards, Sanwo-Olu targets FIFA competition for Lagos",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The governor's ambition stretches beyond the CAF Awards, with Lagos hoping to position itself as a future host of one of FIFA's major competitions",
+    "source": "Premium Times"
+   },
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/unnamed-2026-12-03T064735.340.jpg?fit=2160%2C1444&ssl=1",
+   "region": "Africa",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-03T05:52:18+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/sports/football/929728-after-caf-awards-sanwo-olu-targets-fifa-competition-for-lagos.html"
+    }
+   ]
+  },
+  {
    "id": 83,
-   "headline": "THE FINANCIAL WELLNESS COACH: How to turn a R2.8m property sale into guaranteed lifelong income",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "These investment strategies could turn R2.8-million from a property sale into sustainable retirement income while balancing emergencies, inheritance and long-term financial security.",
-    "source": "Daily Maverick"
-   },
-   "image": "https://cdn.dailymaverick.co.za/i/qmVdT4pwNsfGqMBkfWE-9hDU3aE=/800x0/smart/filters:strip_exif()/file/attachments/3001/Kenny_778162.jpg",
-   "region": "Africa",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-02T18:48:00+00:00",
-   "sources": [
-    {
-     "name": "Daily Maverick",
-     "link": "https://www.dailymaverick.co.za/article/2026-12-02-how-to-turn-a-r28m-property-sale-into-guaranteed-lifelong-income/"
-    }
-   ]
-  },
-  {
-   "id": 84,
-   "headline": "AFRICAN AMBITION: Flying high in Cairo: Rulani Mokwena’s unstoppable journey of ambition and triumph at Pyramids",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "One of Africa’s best young soccer coaches, who just happens to be South African, has started off his latest coaching role with a perfect winning record. Rulani Mokwena has won all of his 18 matches at Egyptian side Pyramids to date.",
-    "source": "Daily Maverick"
-   },
-   "image": "https://cdn.dailymaverick.co.za/i/l_2xB8LGSuMwS5vBx9mr-JDti-A=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Soccer-RulaniatPyramids1_601715.jpg",
-   "region": "Africa",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-02T18:36:25+00:00",
-   "sources": [
-    {
-     "name": "Daily Maverick",
-     "link": "https://www.dailymaverick.co.za/article/2026-12-02-flying-high-in-cairo-rulani-mokwenas-unstoppable-journey-of-ambition-and-triumph-at-pyramids/"
-    }
-   ]
-  },
-  {
-   "id": 85,
-   "headline": "Court releases evidence from Robert Crawford's murder trial",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "For the first time, some of the evidence Robert Crawford's jury was presented at a month-long trial held in Brisbane can be published.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/e45b608f7b18366ac6301e1d5ee5af83?impolicy=wcms_crop_resize&cropH=788&cropW=1400&xPos=0&yPos=26&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T06:01:22+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-03/qld-robert-crawford-murder-trial-evidence-released/107456408"
-    }
-   ]
-  },
-  {
-   "id": 86,
-   "headline": "NSW Police officers distributed confidential information, report says",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A total of 126 officers were reported for unauthorised access or disclosure in that period and only 59 of those complaints were investigated.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/07c55cb7d4f4f1006dc137c6061cc2e7?impolicy=wcms_crop_resize&cropH=2359&cropW=4194&xPos=0&yPos=219&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T06:00:15+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-03/nsw-police-unauthorised-access-domestic-violence-details-lecc/107457814"
-    }
-   ]
-  },
-  {
-   "id": 87,
-   "headline": "SafeWork inspects concrete plant after tank incident kills worker",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SafeWork NSW has visited a concrete plant in northern NSW where a man was fatally injured moving a tank on Wednesday morning.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/a3684782568f03159d2ced5f9b22813c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:56:31+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-03/workplace-death-industrial-accident-northern-nsw/107457094"
-    }
-   ]
-  },
-  {
-   "id": 88,
-   "headline": "Black Hawk helicopter joins Flinders Island bushfire containment effort",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A Black Hawk helicopter has been enlisted in the fight against a large bushfire that has forced evacuations and burned across 17,000 hectares on Flinders Island, off Tasmania's north-east coast.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/3942b1f41745d3eea4277a09b7a23669?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:32:48+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680"
-    }
-   ]
-  },
-  {
-   "id": 89,
-   "headline": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "US Senate to grill chipmaker boss on his affair with an alleged Chinese spy",
-    "source": "Financial Times"
-   },
-   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T174530Z_750167945_RC2RZOAGXBBQ_RTRMADP_3_NVIDIA-AI-1024x683.jpg",
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 6,
-   "published": "2026-12-03T05:00:00+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
-    }
-   ]
-  },
-  {
-   "id": 90,
    "headline": "Russia’s daytime strikes threaten to become a grim new normal in Kyiv",
    "bullets": [],
    "why_it_matters": null,
@@ -2378,7 +2239,7 @@
    ]
   },
   {
-   "id": 91,
+   "id": 84,
    "headline": "Compare international economic statistics at your peril",
    "bullets": [],
    "why_it_matters": null,
@@ -2399,7 +2260,75 @@
    ]
   },
   {
-   "id": 92,
+   "id": 85,
+   "headline": "FirstFT: Arm CEO clinches pay deal worth hundreds of millions of dollars",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Also in today’s newsletter: Buffett’s philanthropy and ‘Made in Europe’ subsidies",
+    "source": "Financial Times"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T05:31:32+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "headline": "Hyundai Motor opens US$2 billion EV factory in South Korea",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://dam.mediacorp.sg/image/upload/s--EkW9fsro--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-03T031340Z_2_LYNXMPEMB205J_RTROPTP_3_CHINA-TRADE-EXPO.JPG?itok=Ei_S_kjV",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 5,
+   "published": "2026-12-03T02:23:00+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/business/hyundai-motor-opens-us2-billion-ev-factory-in-south-korea-6600951"
+    },
+    {
+     "name": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "headline": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands overwhelmingly voted to secede.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/1ae2a0aab6989f977aa4df091815908e72c31e67/317_0_2766_2212/master/2766.jpg?width=700&quality=85&auto=format&fit=max&s=1cffc0671434dc3178803715c4970477",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 6,
+   "published": "2026-12-02T04:11:43+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
+    },
+    {
+     "name": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/politics/papua-new-guinea-rejects-bougainville-s-push-for-independence"
+    }
+   ]
+  },
+  {
+   "id": 88,
    "headline": "South Korea’s Supreme Court upholds 5-year prison sentence for ex-first lady Kim",
    "bullets": [],
    "why_it_matters": null,
@@ -2428,54 +2357,7 @@
    ]
   },
   {
-   "id": 93,
-   "headline": "US lawmaker says Nvidia chief explored job for Alice Huang",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Congressman Gregory Meeks said he found it 'incredible' that Jensen Huang had not disclosed the matter during his 12 hours of testimony given in a closed-door session Tuesday.",
-    "source": "Le Monde"
-   },
-   "image": "https://img.lemde.fr/2026/12/02/459/0/5500/2750/644/322/60/0/c60bd73_ftp-1-i37ac2kt06ra-2026-12-02t174535z-2116668824-rc2szoamoyv0-rtrmadp-3-nvidia-ai.JPG",
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 6,
-   "published": "2026-12-03T02:42:06+00:00",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/03/us-lawmaker-says-nvidia-chief-explored-job-for-alice-huang_6793878_4.html"
-    },
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-explored-job-alice-huang-tim-teter-testimony-6600941"
-    }
-   ]
-  },
-  {
-   "id": 94,
-   "headline": "Hyundai Motor opens US$2 billion EV factory in South Korea",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://dam.mediacorp.sg/image/upload/s--EkW9fsro--/c_crop,h_449,w_799,x_1,y_1/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-03T031340Z_2_LYNXMPEMB205J_RTROPTP_3_CHINA-TRADE-EXPO.JPG?itok=Ei_S_kjV",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 5,
-   "published": "2026-12-03T02:23:00+00:00",
-   "sources": [
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/business/hyundai-motor-opens-us2-billion-ev-factory-in-south-korea-6600951"
-    },
-    {
-     "name": "Nikkei Asia",
-     "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales"
-    }
-   ]
-  },
-  {
-   "id": 95,
+   "id": 89,
    "headline": "Rubio claims Trump ‘not desperate’ to schedule meeting with Kim Jong-un",
    "bullets": [],
    "why_it_matters": null,
@@ -2500,145 +2382,359 @@
    ]
   },
   {
-   "id": 96,
-   "headline": "Korean Series MVP Koo Ja-wook signs record-breaking contract with Landers",
+   "id": 90,
+   "headline": "Nigeria suffers major “blackout” at 2026 CAF Awards",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "SEOUL, Dec. 3 (Yonhap) -- The reigning Korean Series MVP Koo Ja-wook found a new...",
-    "source": "Yonhap"
+    "text": "Nigeria’s absence was particularly significant in the Women’s Player of the Year category, where the country had dominated since the award’s inception in 2001, winning it a record 13 times.",
+    "source": "Premium Times"
    },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/03/AEN20261203007300315_01_i_P2.jpg",
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/unnamed-2026-12-03T072533.710.jpg?fit=2160%2C1478&ssl=1",
+   "region": "Africa",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-03T06:30:47+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/sports/football/929736-nigeria-suffers-major-blackout-at-2026-caf-awards.html"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "headline": "CAF Awards: Teboho Mokoena celebrates historic double, targets AFCON glory for South Africa",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Mokoena made it clear that he does not intend to rest on his achievements, with his immediate ambition extending beyond individual honours to a major international prize with South Africa",
+    "source": "Premium Times"
+   },
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/unnamed-2026-12-03T063947.428.jpg?fit=2160%2C1198&ssl=1",
+   "region": "Africa",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-03T05:41:59+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/sports/football/929725-caf-awards-teboho-mokoena-celebrates-historic-double-targets-afcon-glory-for-south-africa.html"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "headline": "Voting open for World Sport Star of the Year - meet the contenders",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Six contenders have been shortlisted for the BBC's World Sport Star of the Year award, which will be presented on 13 December.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cb89/live/20e79bc0-ee50-11f1-99b6-a35a62fa4264.jpg",
+   "region": "Global",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-03T06:30:14+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/articles/cr8680ne7pj8o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "headline": "'Not sustainable' - does rugby union have a long-haul travel problem?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "For the summer's Nations Championship Tests, England travelled 26,663 miles in the space of 15 days - a schedule Ben Earl described as \"brutal\".",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e14c/live/c8181ba0-ed91-11f1-ab94-57f965707d21.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-03T06:15:40+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gnkkyjnk0o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "headline": "Queensland man escapes conviction over millions of illicit cigarettes and vapes",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Suat Ismail Palas was ordered to community service and copped a $60,000 fine for \"the largest seizure of prohibited products\" to come before the Queensland court.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/43efa0abb349fdd53ba3c38ceac59a22?impolicy=wcms_crop_resize&cropH=888&cropW=1578&xPos=214&yPos=36&width=862&height=485",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T05:51:41+00:00",
+   "published": "2026-12-03T06:29:34+00:00",
    "sources": [
     {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261203007300315"
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-03/suat-palas-possessing-illicit-cigrattes-tobacco-vapes/107457376"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "headline": "Woman in hospital after car and passenger train collide",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A woman is in hospital after a car collided with a train at a level crossing in southern NSW.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/3fc46b4a2170c912f655b497b348bdeb?impolicy=wcms_crop_resize&cropH=864&cropW=1536&xPos=0&yPos=336&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-03T06:11:54+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-03/narrandera-train-car-crash/107455614"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "headline": "State election wipeout forces Anthony Albanese to face some hard truths",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "As the Labor party reels from Victorian election results, the prime minister and the treasurer have taken different approaches to getting things back on track.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/094aa7bcae16d0921326b256ef732ddf?impolicy=wcms_crop_resize&cropH=3326&cropW=5913&xPos=0&yPos=1&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T06:05:40+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-03/albanese-chalmers-victorian-election-budget/107455060"
     }
    ]
   },
   {
    "id": 97,
-   "headline": "Hakimi Wins Africa’s Best Player Award Again",
+   "headline": "Court releases evidence from Robert Crawford's murder trial",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Achraf Hakimi of Paris Saint-Germain was named African Player of the Year again in Lagos on 2 December, beating four fellow finalists.",
-    "source": "The Rio Times"
+    "text": "For the first time, some of the evidence Robert Crawford's jury was presented at a month-long trial held in Brisbane can be published.",
+    "source": "ABC Australia"
    },
-   "image": null,
-   "region": "Africa",
-   "topic": "Culture",
+   "image": "https://live-production.wcms.abc-cdn.net.au/e45b608f7b18366ac6301e1d5ee5af83?impolicy=wcms_crop_resize&cropH=788&cropW=1400&xPos=0&yPos=26&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T05:38:49+00:00",
+   "published": "2026-12-03T06:01:22+00:00",
    "sources": [
     {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/hakimi-african-player-of-the-year-2026/"
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-03/qld-robert-crawford-murder-trial-evidence-released/107456408"
     }
    ]
   },
   {
    "id": 98,
-   "headline": "Botswana Spent US$660M on No-Bid Contracts",
+   "headline": "126 NSW Police officers caught over confidential data breaches",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Vice President Ndaba Gaolathe told Parliament that 527 direct awards, about US$660 million, made up a third of Botswana’s public buying by value.",
-    "source": "The Rio Times"
+    "text": "A total of 126 officers were reported for unauthorised access or disclosure in that period and only 59 of those complaints were investigated.",
+    "source": "ABC Australia"
    },
-   "image": null,
-   "region": "North America",
+   "image": "https://live-production.wcms.abc-cdn.net.au/07c55cb7d4f4f1006dc137c6061cc2e7?impolicy=wcms_crop_resize&cropH=2359&cropW=4194&xPos=0&yPos=219&width=862&height=485",
+   "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T05:38:38+00:00",
+   "published": "2026-12-03T06:00:15+00:00",
    "sources": [
     {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/botswana-direct-procurement-us660m-no-bid-contracts/"
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-03/nsw-police-unauthorised-access-domestic-violence-details-lecc/107457814"
     }
    ]
   },
   {
    "id": 99,
-   "headline": "Trinidad Copper Theft Hits Water and Phones",
+   "headline": "Congress votes to release more Epstein files",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Trinidad's utilities minister says thieves hit state water and phone firms hard over the past year, as scrap dealers fight a planned export ban.",
-    "source": "The Rio Times"
+    "text": "US Congress has approved the release of more Epstein files in a rare bipartisan push for transparency.",
+    "source": "Al Jazeera"
    },
-   "image": null,
-   "region": "Latin America",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapepstein-1024x683.jpg",
+   "region": "North America",
    "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:34:05+00:00",
+   "significance": 10,
+   "published": "2026-12-03T04:31:51+00:00",
    "sources": [
     {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/trinidad-copper-theft-wasa-tstt-scrap-export-ban-2026/"
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss"
+    },
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
+    },
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
+    },
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece"
     }
    ]
   },
   {
    "id": 100,
-   "headline": "Russian strikes kill at least 24 across Ukraine, damage German embassy",
+   "headline": "How much influence does China have over Southeast Asia's billionaires?",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Russia launched drone and missile attacks on Wednesday that killed at least 24 people across Ukraine while the German embassy became the latest diplomatic building hit in the capital.",
-    "source": "South China Morning Post"
+    "text": "Many of the wealthiest business families in Southeast Asia trace their ancestry to China, raising questions about Beijing's leverage on their longstanding commercial networks in the region.",
+    "source": "DW"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/9e3013a9-7162-42d0-8648-cf973d5d9c5e_324868e5.jpg?itok=hScdeTVJ&v=1796261651",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 8,
-   "published": "2026-12-02T17:51:41+00:00",
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T06:07:00+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit"
-    },
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/02/russian-attack-near-german-embassy-in-kyiv-kills-8_6793869_4.html"
-    },
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss"
+     "name": "DW",
+     "link": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-world-4025-xml-mrss"
     }
    ]
   },
   {
    "id": 101,
-   "headline": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+   "headline": "Syria general, Assad adviser extradited to France on war crime charges",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands overwhelmingly voted to secede.",
-    "source": "The Guardian"
+    "text": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack.",
+    "source": "DW"
    },
-   "image": "https://i.guim.co.uk/img/media/1ae2a0aab6989f977aa4df091815908e72c31e67/317_0_2766_2212/master/2766.jpg?width=700&quality=85&auto=format&fit=max&s=1cffc0671434dc3178803715c4970477",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 6,
-   "published": "2026-12-02T04:11:43+00:00",
+   "image": null,
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-02T20:23:00+00:00",
    "sources": [
     {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
-    },
-    {
-     "name": "Nikkei Asia",
-     "link": "https://asia.nikkei.com/politics/papua-new-guinea-rejects-bougainville-s-push-for-independence"
+     "name": "DW",
+     "link": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-xml-mrss"
     }
    ]
   },
   {
    "id": 102,
+   "headline": "AfD's far-right European party could lose public funding",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Dutch and Polish members of the far-right Europe of Sovereign Nations party have violated EU values, an EU expert group found. The party, which also includes Germany's AfD, now stands to lose millions in EU funding.",
+    "source": "DW"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-02T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/afd-s-far-right-european-party-could-lose-public-funding/a-80121187?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "headline": "Ghana’s President Spends New Cedi Notes",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Ghana’s president paid for medicine and a coconut with new and old cedi notes on 2 December to show both stay valid, with no need to swap.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T06:00:53+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/ghana-president-spends-new-cedi-notes-shopping/"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "headline": "Ghana Blames Power Cuts on Heat, Weak Grid",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Ghana’s Energy Ministry blames outages in Greater Accra and Kumasi on extreme heat and years of thin grid investment, and expects Kumasi relief next week.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T06:00:39+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/ghana-blames-power-cuts-on-heat-weak-grid/"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "headline": "Russia Summons Libyan and Albanian Envoys",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Moscow says sea drones that hit Russian ships at Benghazi were launched from Albania and guided from western Libya. Albania denies it.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-03T05:52:41+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/russia-summons-libyan-albanian-ambassadors-benghazi/"
+    }
+   ]
+  },
+  {
+   "id": 106,
    "headline": "Meet the EU’s unofficial national security adviser",
    "bullets": [],
    "why_it_matters": null,
@@ -2659,7 +2755,7 @@
    ]
   },
   {
-   "id": 103,
+   "id": 107,
    "headline": "Der AfD-Regierungsplan für Sachsen-Anhalt",
    "bullets": [],
    "why_it_matters": null,
@@ -2680,7 +2776,7 @@
    ]
   },
   {
-   "id": 104,
+   "id": 108,
    "headline": "Make the EU ETS work for affordable energy",
    "bullets": [],
    "why_it_matters": null,
@@ -2701,7 +2797,7 @@
    ]
   },
   {
-   "id": 105,
+   "id": 109,
    "headline": "How to make the right choices for heating",
    "bullets": [],
    "why_it_matters": null,
@@ -2722,7 +2818,7 @@
    ]
   },
   {
-   "id": 106,
+   "id": 110,
    "headline": "Strengthening Parkinson’s care through coordinated support",
    "bullets": [],
    "why_it_matters": null,
@@ -2743,36 +2839,7 @@
    ]
   },
   {
-   "id": 107,
-   "headline": "India Is About to Get a Bigger Parliament",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A pragmatic compromise averts conflict between the Hindi-speaking north and the less-populated south.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://opinion-images.wsj.net/im-68841595",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 8,
-   "published": "2026-12-02T21:39:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/opinion/india-is-about-to-get-a-bigger-parliament-82af0cbc?mod=rss_worldnews"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
-    },
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 108,
+   "id": 111,
    "headline": "US lawmakers frustrated by Nvidia CEO's 'willful blindness' over China security threat",
    "bullets": [],
    "why_it_matters": null,
@@ -2783,7 +2850,7 @@
    "image": "https://images.euronews.com/articles/stories/10/01/64/82/640x360_cmsv2_e7f29c70-cf05-5b2b-88d1-f66a0ad6678f-10016482.jpg?1796189173",
    "region": "North America",
    "topic": "Science & Technology",
-   "significance": 8,
+   "significance": 6,
    "published": "2026-12-02T12:00:52+00:00",
    "sources": [
     {
@@ -2793,73 +2860,6 @@
     {
      "name": "Semafor",
      "link": "https://www.semafor.com/article/12/02/2026/us-lawmakers-criticize-nvidia-ceo-over-wilful-blindness"
-    },
-    {
-     "name": "Axios",
-     "link": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
-    }
-   ]
-  },
-  {
-   "id": 109,
-   "headline": "Flick eases Yamal injury fears after Barça star scores, exits in win over Atlético",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "After scoring and winning a penalty in the 2-1 win, Lamine Yamal was subbed off with muscle fatigue in what Flick called a \"precautionary change.\"",
-    "source": "ESPN"
-   },
-   "image": null,
-   "region": "Global",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T03:02:57+00:00",
-   "sources": [
-    {
-     "name": "ESPN",
-     "link": "https://www.espn.com/soccer/story/_/id/50668020/lamine-yamal-injured-scoring-barcelona-atletico-madrid"
-    }
-   ]
-  },
-  {
-   "id": 110,
-   "headline": "Ospreys announce Zeta-Jones and Prince Albert as patrons",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "West Wales region launch Ospreys International, with film star Catherine Zeta-Jones and Prince Albert II of Monaco as patrons.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0147/live/9a927450-ee36-11f1-83a2-e1dbe21ba024.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T04:32:39+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c820qgd464v5o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 111,
-   "headline": "Change of striker but same story as lack of killer instinct hurts Arsenal",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T00:36:57+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
@@ -3091,106 +3091,6 @@
   },
   {
    "id": 122,
-   "headline": "Congress votes to release more Epstein files",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "US Congress has approved the release of more Epstein files in a rare bipartisan push for transparency.",
-    "source": "Al Jazeera"
-   },
-   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapepstein-1024x683.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 10,
-   "published": "2026-12-03T04:31:51+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss"
-    },
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records"
-    },
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-xml-mrss"
-    },
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece"
-    }
-   ]
-  },
-  {
-   "id": 123,
-   "headline": "Syria general, Assad adviser extradited to France on war crime charges",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack.",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-02T20:23:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 124,
-   "headline": "AfD's far-right European party could lose public funding",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Dutch and Polish members of the far-right Europe of Sovereign Nations party have violated EU values, an EU expert group found. The party, which also includes Germany's AfD, now stands to lose millions in EU funding.",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-02T19:00:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/afd-s-far-right-european-party-could-lose-public-funding/a-80121187?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 125,
-   "headline": "How much influence does China have over Southeast Asia's billionaires?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Many of the wealthiest business families in Southeast Asia trace their ancestry to China, raising questions about Beijing's leverage on their longstanding commercial networks in the region.",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-02T14:52:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 126,
    "headline": "Mercosur beef producers and meatpackers reject Macron's criticism of Brazilian beef",
    "bullets": [],
    "why_it_matters": null,
@@ -3211,7 +3111,7 @@
    ]
   },
   {
-   "id": 127,
+   "id": 123,
    "headline": "Deportation flight with Chileans, Argentines and Brazilians stranded in Bogotá and returned to US",
    "bullets": [],
    "why_it_matters": null,
@@ -3232,28 +3132,7 @@
    ]
   },
   {
-   "id": 128,
-   "headline": "Poverty rose to 43.4% in third quarter of 2026, says UCA observatory",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Extreme poverty also increased; Report warns economic stabilisation has failed to deliver lasting improvements in living standards. Leer más",
-    "source": "Buenos Aires Times"
-   },
-   "image": "https://fotos.perfil.com/2026/12/03/trim/540/304/a-street-recycler-in-buenos-aires-2371803.jpg",
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T04:11:00+00:00",
-   "sources": [
-    {
-     "name": "Buenos Aires Times",
-     "link": "https://www.batimes.com.ar/news/economy/poverty-rose-to-434-in-third-quarter-of-2026-says-uca-observatory.phtml"
-    }
-   ]
-  },
-  {
-   "id": 129,
+   "id": 124,
    "headline": "Boca Juniors beat Platense to claim third trophy in less than a month",
    "bullets": [],
    "why_it_matters": null,
@@ -3274,7 +3153,7 @@
    ]
   },
   {
-   "id": 130,
+   "id": 125,
    "headline": "Milei’s approval rating tops 40% for first time since February",
    "bullets": [],
    "why_it_matters": null,
@@ -3295,7 +3174,7 @@
    ]
   },
   {
-   "id": 131,
+   "id": 126,
    "headline": "Kiwi woman has to spend $120 to tell British officials they lost her passport",
    "bullets": [],
    "why_it_matters": null,
@@ -3316,7 +3195,7 @@
    ]
   },
   {
-   "id": 132,
+   "id": 127,
    "headline": "Taylor Swift speaks out against AI - and the internet?",
    "bullets": [],
    "why_it_matters": null,
@@ -3337,7 +3216,7 @@
    ]
   },
   {
-   "id": 133,
+   "id": 128,
    "headline": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
    "bullets": [],
    "why_it_matters": null,
@@ -3358,7 +3237,7 @@
    ]
   },
   {
-   "id": 134,
+   "id": 129,
    "headline": "Strike in Kyiv kills 10, damages another European diplomatic building",
    "bullets": [],
    "why_it_matters": null,
@@ -3379,7 +3258,61 @@
    ]
   },
   {
-   "id": 135,
+   "id": 130,
+   "headline": "India Is About to Get a Bigger Parliament",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A pragmatic compromise averts conflict between the Hindi-speaking north and the less-populated south.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://opinion-images.wsj.net/im-68841595",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 8,
+   "published": "2026-12-02T21:39:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/opinion/india-is-about-to-get-a-bigger-parliament-82af0cbc?mod=rss_worldnews"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+    },
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "headline": "Xi and Kim agree to deepen cooperation between China and North Korea",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Relations between China and North Korea have warmed in recent months, following a period in which Kim focused more heavily on strengthening ties with Russia over its war in Ukraine.",
+    "source": "PBS NewsHour"
+   },
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T234409Z_53759955_RC2YZOAPPVAD_RTRMADP_3_CHINA-NORTHKOREA-1024x680.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-03T00:22:27+00:00",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+    }
+   ]
+  },
+  {
+   "id": 132,
    "headline": "Mexico’s floral carpet craftwork, a relatively new tradition, earns UNESCO designation",
    "bullets": [],
    "why_it_matters": null,
@@ -3400,7 +3333,7 @@
    ]
   },
   {
-   "id": 136,
+   "id": 133,
    "headline": "Humpback whales make their first appearance of the season off the Michoacán coast",
    "bullets": [],
    "why_it_matters": null,
@@ -3421,7 +3354,7 @@
    ]
   },
   {
-   "id": 137,
+   "id": 134,
    "headline": "US warns travelers of narcoblockades in Nayarit and Jalisco after the capture of ‘El Chino’",
    "bullets": [],
    "why_it_matters": null,
@@ -3442,7 +3375,7 @@
    ]
   },
   {
-   "id": 138,
+   "id": 135,
    "headline": "Remittances reach 2-year high in October as weaker peso boosts transfers",
    "bullets": [],
    "why_it_matters": null,
@@ -3463,7 +3396,7 @@
    ]
   },
   {
-   "id": 139,
+   "id": 136,
    "headline": "Recognition for the ‘hermit kingdom’: What Kim got from his China visit",
    "bullets": [],
    "why_it_matters": null,
@@ -3484,7 +3417,7 @@
    ]
   },
   {
-   "id": 140,
+   "id": 137,
    "headline": "Humanizing AI might dehumanize women, say experts. Why it pays to be a female chatbot.",
    "bullets": [],
    "why_it_matters": null,
@@ -3505,7 +3438,7 @@
    ]
   },
   {
-   "id": 141,
+   "id": 138,
    "headline": "It’s official: Putin announces candidacy, seeks another 6 years",
    "bullets": [],
    "why_it_matters": null,
@@ -3526,7 +3459,7 @@
    ]
   },
   {
-   "id": 142,
+   "id": 139,
    "headline": "Russia scans West’s shifting politics for opportunity as Ukraine war grinds on",
    "bullets": [],
    "why_it_matters": null,
@@ -3547,7 +3480,7 @@
    ]
   },
   {
-   "id": 143,
+   "id": 140,
    "headline": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
    "bullets": [],
    "why_it_matters": null,
@@ -3572,7 +3505,7 @@
    ]
   },
   {
-   "id": 144,
+   "id": 141,
    "headline": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
    "bullets": [],
    "why_it_matters": null,
@@ -3605,7 +3538,7 @@
    ]
   },
   {
-   "id": 145,
+   "id": 142,
    "headline": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
    "bullets": [],
    "why_it_matters": null,
@@ -3638,7 +3571,36 @@
    ]
   },
   {
-   "id": 146,
+   "id": 143,
+   "headline": "Moment drone strike hits near Kyiv Opera House",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/bf09/live/6ada4450-eed5-11f1-a64f-31cf57881c52.jpg",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 8,
+   "published": "2026-12-03T05:11:47+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
+    }
+   ]
+  },
+  {
+   "id": 144,
    "headline": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
    "bullets": [],
    "why_it_matters": null,
@@ -3667,36 +3629,36 @@
    ]
   },
   {
-   "id": 147,
-   "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "id": 145,
+   "headline": "Russian strikes kill at least 24 across Ukraine, damage German embassy",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-    "source": "BBC News"
+    "text": "Russia launched drone and missile attacks on Wednesday that killed at least 24 people across Ukraine while the German embassy became the latest diplomatic building hit in the capital.",
+    "source": "South China Morning Post"
    },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-   "region": "North America",
-   "topic": "Economics",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/9e3013a9-7162-42d0-8648-cf973d5d9c5e_324868e5.jpg?itok=hScdeTVJ&v=1796261651",
+   "region": "Europe",
+   "topic": "Conflict",
    "significance": 8,
-   "published": "2026-12-02T04:40:45+00:00",
+   "published": "2026-12-02T17:51:41+00:00",
    "sources": [
     {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit"
     },
     {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/future/technology/2026/12/02/jensen-huang-hearing-testimony-walk/"
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/02/russian-attack-near-german-embassy-in-kyiv-kills-8_6793869_4.html"
     },
     {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261201-nvidia-ceo-jensen-huang-to-face-us-congress-grilling-over-spy-scandal"
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss"
     }
    ]
   },
   {
-   "id": 148,
+   "id": 146,
    "headline": "Trump posthumously pardons boxing legend Joe Louis over tax debt",
    "bullets": [],
    "why_it_matters": null,
@@ -3721,7 +3683,32 @@
    ]
   },
   {
-   "id": 149,
+   "id": 147,
+   "headline": "US lawmaker says Nvidia chief explored job for Alice Huang",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Congressman Gregory Meeks said he found it 'incredible' that Jensen Huang had not disclosed the matter during his 12 hours of testimony given in a closed-door session Tuesday.",
+    "source": "Le Monde"
+   },
+   "image": "https://img.lemde.fr/2026/12/02/459/0/5500/2750/644/322/60/0/c60bd73_ftp-1-i37ac2kt06ra-2026-12-02t174535z-2116668824-rc2szoamoyv0-rtrmadp-3-nvidia-ai.JPG",
+   "region": "North America",
+   "topic": "Science & Technology",
+   "significance": 6,
+   "published": "2026-12-03T02:42:04+00:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/03/us-lawmaker-says-nvidia-chief-explored-job-for-alice-huang_6793878_4.html"
+    },
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-explored-job-alice-huang-tim-teter-testimony-6600941"
+    }
+   ]
+  },
+  {
+   "id": 148,
    "headline": "BBC launches independent review of its coverage of Israel and Palestine",
    "bullets": [],
    "why_it_matters": null,
@@ -3746,32 +3733,7 @@
    ]
   },
   {
-   "id": 150,
-   "headline": "Moment missile hits central Kyiv",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
-    "source": "Al Jazeera"
-   },
-   "image": "https://s.france24.com/media/display/f65d3de4-ee66-11f1-9f8f-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261202-160724-161120-CS.jpg",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-03T02:24:57+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
-    }
-   ]
-  },
-  {
-   "id": 151,
+   "id": 149,
    "headline": "‘Magnificent masterpiece’: Trump relishes gifted rug bearing his face",
    "bullets": [],
    "why_it_matters": null,
@@ -3796,7 +3758,7 @@
    ]
   },
   {
-   "id": 152,
+   "id": 150,
    "headline": "Israel’s Bennett says he won’t back Eisenkot government that relies on Arab Joint List",
    "bullets": [],
    "why_it_matters": null,
@@ -3821,7 +3783,7 @@
    ]
   },
   {
-   "id": 153,
+   "id": 151,
    "headline": "UN warns Yemen has entered 'a dangerous downward spiral' amid renewed fighting",
    "bullets": [],
    "why_it_matters": null,
@@ -3846,7 +3808,7 @@
    ]
   },
   {
-   "id": 154,
+   "id": 152,
    "headline": "Lead azide detonation in Iowa left no toxic dust, independent testing team says",
    "bullets": [],
    "why_it_matters": null,
@@ -3871,7 +3833,7 @@
    ]
   },
   {
-   "id": 155,
+   "id": 153,
    "headline": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
    "bullets": [],
    "why_it_matters": null,
@@ -3896,7 +3858,7 @@
    ]
   },
   {
-   "id": 156,
+   "id": 154,
    "headline": "Canada warns some public websites may go offline after AI cyber threats",
    "bullets": [],
    "why_it_matters": null,
@@ -3921,7 +3883,7 @@
    ]
   },
   {
-   "id": 157,
+   "id": 155,
    "headline": "Heavy rain floods tents, hospitals in war-battered Gaza",
    "bullets": [],
    "why_it_matters": null,
@@ -3946,32 +3908,32 @@
    ]
   },
   {
-   "id": 158,
-   "headline": "Nvidia CEO Jensen Huang gives unconvincing testimony to Congress behind closed doors",
+   "id": 156,
+   "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Reinstated on November 23 under pressure from Donald Trump, the head and founder of the microprocessor giant was questioned at length by two House committees on Tuesday.",
-    "source": "Le Monde"
+    "text": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+    "source": "BBC News"
    },
-   "image": "https://img.lemde.fr/2026/12/01/0/0/5893/2946/644/322/60/0/0fb1527_upload-1-3jpmcnijeiio-sipa-sipausa30590528-000002.jpg",
-   "region": "North America",
-   "topic": "Science & Technology",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg",
+   "region": "Europe",
+   "topic": "Politics",
    "significance": 6,
-   "published": "2026-12-02T11:52:54+00:00",
+   "published": "2026-12-02T13:50:57+00:00",
    "sources": [
     {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/02/nvidia-ceo-jensen-huang-gives-unconvincing-testimony-to-congress-behind-closed-doors_6793822_4.html"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/12/01/2026/nvidia-ceo-testifies-before-congress"
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/europe/2026/12/02/eu-naval-force-boards-russian-shadow-fleet-tanker-in-arabian-sea-for-first-time/"
     }
    ]
   },
   {
-   "id": 159,
+   "id": 157,
    "headline": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
    "bullets": [],
    "why_it_matters": null,
@@ -3996,7 +3958,7 @@
    ]
   },
   {
-   "id": 160,
+   "id": 158,
    "headline": "Nvidia’s general counsel faces Congress",
    "bullets": [],
    "why_it_matters": null,
@@ -4021,7 +3983,7 @@
    ]
   },
   {
-   "id": 161,
+   "id": 159,
    "headline": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia, China chip exports",
    "bullets": [],
    "why_it_matters": null,
@@ -4046,7 +4008,7 @@
    ]
   },
   {
-   "id": 162,
+   "id": 160,
    "headline": "U.K. Ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones, missiles",
    "bullets": [],
    "why_it_matters": null,
@@ -4071,91 +4033,277 @@
    ]
   },
   {
-   "id": 163,
-   "headline": "Major tree and hedgerow planting drive to begin",
+   "id": 161,
+   "headline": "Manchester United fans' misery: 'It's quite liberating having so little expectations'",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/XZKKBEHK26ABDMIDTS2L6S5H7Q.jpg?auth=7b7c5d4061558ef5d7856dc77e3ab35bbd6b443687042cc94afdf88461c883aa&smart=true&width=7315&height=4877",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 3,
+   "published": "2026-12-03T06:35:14+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/sport/football/2026/12/03/manchester-united-fans-misery-its-quite-liberating-having-so-little-expectations/"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "headline": "Spanish Police Ask to Investigate Pedro Sánchez",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
-    "source": "BBC News"
+    "text": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time.",
+    "source": "The New York Times"
    },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ef4d/live/f797c890-ea57-11f1-89b9-f318b11567ea.jpg",
-   "region": "Global",
-   "topic": "Environment",
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-spain-sanchez-01-zlwb/02int-spain-sanchez-01-zlwb-mediumSquareAt3X.jpg",
+   "region": "Europe",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T06:05:09+00:00",
+   "published": "2026-12-03T06:34:02+00:00",
    "sources": [
     {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o?at_medium=RSS&at_campaign=rss"
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "headline": "Supreme Court permits businessman accused in banking fraud to visit Singapore, Nepal for family functions",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The bench said the petitioner’s wife, who was present in the court, should file her passport before the Supreme Court registry while her husband travelled",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/ppq07/article71146034.ece/alternates/LANDSCAPE_1200/IMG_Indian_passport_2_1_V3BHQ7CM.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T06:29:33+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/supreme-court-permits-businessman-accused-in-banking-fraud-to-visit-singapore-nepal-for-family-functions/article71771971.ece"
     }
    ]
   },
   {
    "id": 164,
-   "headline": "EU and US revive China talks with roles reversed under Trump",
+   "headline": "The risks of selling your gold in 'Wild West' market",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Officials from the United States and European Union will meet in Brussels on Thursday for their first official talks on China for more than two years, against a geopolitical backdrop that could hardly be more different from when they last convened.",
-    "source": "South China Morning Post"
+    "text": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
+    "source": "BBC News"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/d2aedbef-27eb-4089-85d7-705ff40461e1_e7e05127.jpg?itok=ZFPv4d2q&v=1796276258",
-   "region": "Europe",
-   "topic": "Politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1cae/live/cf0d8690-ed76-11f1-85fa-2f5ea19ff05f.jpg",
+   "region": "Global",
+   "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-03T06:00:12+00:00",
+   "published": "2026-12-03T06:24:57+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
    "id": 165,
-   "headline": "Warning alerts of potential danger briefly activated in southwestern, southern Saudi Arabia",
+   "headline": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Saudi Civil Defense announces all-clear after warnings of potential danger in Jazan, Najran provinces",
-    "source": "Anadolu Agency"
+    "text": "Google and Cloudflare also among tech companies urging quick adoption of post-quantum cryptography in wake of AI threat A coalition of US tech companies has issued an extraordinary ⁠late-night call for organisations ⁠to “accelerate ​the migration” to advanced encryption “as soon as possible”, with one executive saying…",
+    "source": "The Guardian"
    },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Politics",
+   "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=700&quality=85&auto=format&fit=max&s=4e0fcb08f9580a9587be29b0239519d7",
+   "region": "North America",
+   "topic": "Science & Technology",
    "significance": 4,
-   "published": "2026-12-03T05:55:22+00:00",
+   "published": "2026-12-03T06:24:45+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/middle-east/warning-alerts-of-potential-danger-briefly-activated-in-southwestern-southern-saudi-arabia-/4146082"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
     }
    ]
   },
   {
    "id": 166,
-   "headline": "The overstated buzz for Bandipur’s melanistic leopard cubs",
+   "headline": "Call for water pollution plan to be approved",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Melanistic leopards, a.k.a. black panthers, make headlines whenever they are sighted in India, but they are less rare than believed",
-    "source": "The Hindu"
+    "text": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+    "source": "BBC News"
    },
-   "image": "https://th-i.thgim.com/public/incoming/avhys5/article71771961.ece/alternates/LANDSCAPE_1200/istockphoto-2291382219-612x612.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f470/live/b22bb590-eee0-11f1-8dc5-e9f9fd173bba.jpg",
+   "region": "Global",
+   "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-03T05:54:44+00:00",
+   "published": "2026-12-03T06:19:53+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
    "id": 167,
+   "headline": "Seoul’s Record Housing Rally Ends, Offering President Lee Relief",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Apartment prices in South Korea’s capital fell for the first time in about two years, ending a record rally and offering a reprieve to President Lee Jae Myung’s administration as it struggles to rein in soaring housing costs.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T06:18:49+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/seoul-s-record-housing-rally-ends-offering-president-lee-relief"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "headline": "Major US tech firms back government push for post-quantum encryption",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Amazon, Apple, Google, Microsoft, and 4 other companies pledge support following federal warnings over artificial intelligence breakthroughs",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-03T06:16:19+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/americas/major-us-tech-firms-back-government-push-for-post-quantum-encryption/4146103"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "headline": "Asia Stocks Get Tech Boost But Gains Look Fragile",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Asian equities markets got a lift from tech stocks, though shaky gains show lingering concerns about the artificial-intelligence trade and the prospect of higher interest rates.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-57833757",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T06:15:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "headline": "'Tantara' captures intense passion of underdogs chasing success in K-pop's early days",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 3 (Yonhap) -- Star screenwriter Noh Hee-kyung said Thursday her upco...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120308920001300_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T06:14:26+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261203007200315"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "headline": "Hong Kong rises to No 2 destination globally for mainland Chinese investment: report",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Hong Kong has become the second-most attractive market globally for mainland Chinese investment, climbing from fourth place last year, while Singapore claimed top spot for the second consecutive year, according to a ranking released on Thursday.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a3c95670-f286-4c90-9cf8-e91ae8e51d01_2592a19c.jpg?itok=3YpwKWey&v=1796278433",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T06:14:02+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/business/china-business/article/3376686/hong-kong-rises-no-2-destination-globally-mainland-chinese-investment-report"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "headline": "State Street's Paglia: AI Trade Alive and Well",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Anna Paglia, Executive VP & Chief Business Officer at State Street Investment Management, says the AI trade is alive and well and will continue to be strong in 2027. She speaks on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-03T06:03:33+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-03/state-street-s-paglia-ai-trade-alive-and-well-video"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "headline": "SafeWork inspects concrete plant after tank incident kills worker",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SafeWork NSW has visited a concrete plant in northern NSW where a man was fatally injured moving a tank on Wednesday morning.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/a3684782568f03159d2ced5f9b22813c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=469&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T05:56:31+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-03/workplace-death-industrial-accident-northern-nsw/107457094"
+    }
+   ]
+  },
+  {
+   "id": 174,
    "headline": "Australia looks for home heroes at flagship event after bruising year abroad",
    "bullets": [],
    "why_it_matters": null,
@@ -4173,133 +4321,28 @@
    ]
   },
   {
-   "id": 168,
-   "headline": "Indonesia’s Prabowo Signals He May Remove More Police Officers",
+   "id": 175,
+   "headline": "Nigeria Charges 8 Over Alleged US$1.1M Crude",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Indonesia President Prabowo Subianto said he might remove more senior police officers, signaling there could be a widening crackdown to come of the nation’s top law enforcement agency.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T05:52:17+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/indonesia-s-prabowo-signals-he-may-remove-more-police-officers"
-    }
-   ]
-  },
-  {
-   "id": 169,
-   "headline": "SK Group chairman's eldest daughter to join group's top advisory panel",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 3 (Yonhap) -- The eldest daughter of SK Group Chairman Chey Tae-won ...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/03/AEN20261203007000320_01_i_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:50:27+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261203007000320"
-    }
-   ]
-  },
-  {
-   "id": 170,
-   "headline": "China has not accepted North as nuclear weapons state, South Korea official says",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Analysts and media raised concerns the issue not being mentioned could signal Chinese acquiescence to North Korea's nuclear status, sidelining Seoul.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577361.JPG",
-   "region": "Asia-Pacific",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-03T05:40:00+00:00",
-   "sources": [
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/china-north-korea-nuclear-weapons-state/"
-    }
-   ]
-  },
-  {
-   "id": 171,
-   "headline": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comments",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Matt Handbury, nephew of Rupert Murdoch, resigns from Blueshyft and The Sydney Retreat after admitting comment was in ‘highly objectionable taste’ Grace Tame says “victim-survivors everywhere” have been vindicated after a former Murdoch media executive resigned as chair from an Australian tech company and from the…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/609aa74baabf4cf89f6b0e48550778cb228ddc5b/350_0_6613_5290/master/6613.jpg?width=700&quality=85&auto=format&fit=max&s=67e30e25be6ad9591103bfd14309592c",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-03T05:37:16+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb"
-    }
-   ]
-  },
-  {
-   "id": 172,
-   "headline": "Puerto Rico Senators Weigh Ending Gas Deal",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Puerto Rico senators questioned New Fortress Energy for more than four hours on whether to cancel the island's gas contract after supplies stopped.",
+    "text": "Eight defendants, including an oil services chairman, pleaded not guilty in Abuja to five counts over an alleged unlicensed crude cargo worth US$1.06 million.",
     "source": "The Rio Times"
    },
    "image": null,
-   "region": "Latin America",
-   "topic": "Politics",
+   "region": "North America",
+   "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-03T05:33:40+00:00",
+   "published": "2026-12-03T05:51:55+00:00",
    "sources": [
     {
      "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/puerto-rico-senate-new-fortress-contract-cancellation-hearing/"
+     "link": "https://www.riotimesonline.com/nigeria-oil-boss-charged-crude-cargo-bayelsa/"
     }
    ]
   },
   {
-   "id": 173,
-   "headline": "FirstFT: Arm CEO clinches pay deal worth hundreds of millions of dollars",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Also in today’s newsletter: Buffett’s philanthropy and ‘Made in Europe’ subsidies",
-    "source": "Financial Times"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T05:31:32+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 174,
+   "id": 176,
    "headline": "World Economic Forum projects 89 million more jobs by 2032 despite AI disruption",
    "bullets": [],
    "why_it_matters": null,
@@ -4320,28 +4363,7 @@
    ]
   },
   {
-   "id": 175,
-   "headline": "Senior SA public servant sacked after approving $150k in 'improper' overtime",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A South Australian public servant has been sacked for serious misconduct after an ICAC investigation found they approved more than $150,000 in \"excessive overtime payments\" to one employee.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/5f3e66d406440236d2aec1805821e65c?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:30:33+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-03/environment-department-employee-excessive-overtime-icac-says/107447570"
-    }
-   ]
-  },
-  {
-   "id": 176,
+   "id": 177,
    "headline": "THE INTERVIEW: Lee-ché Janecke — internationally acclaimed SA choreographer tells a story of self-discovery through dance",
    "bullets": [],
    "why_it_matters": null,
@@ -4362,44 +4384,23 @@
    ]
   },
   {
-   "id": 177,
-   "headline": "Chinese Data Storage Firm Memblaze Is Said to Mull Hong Kong IPO",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Beijing Memblaze Technology Co., a maker of solid-state drives used to store data, is considering an initial public offering in Hong Kong to raise at least $500 million, according to people familiar with the matter.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-03T05:20:43+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/chinese-data-storage-firm-memblaze-is-said-to-mull-hong-kong-ipo"
-    }
-   ]
-  },
-  {
    "id": 178,
-   "headline": "How Xi Gave Kim Jong Un the Same Red Carpet Treatment as Trump",
+   "headline": "China Ties Europe in African Youth Migrant Appeal, Survey Finds",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "North Korean leader Kim Jong Un strode onto Tiananmen Square on Tuesday as Donald Trump’s equal — or at least was treated as such.",
+    "text": "China has become an increasingly attractive destination for young Africans considering emigration and is now almost on a par with Western Europe, a new survey found.",
     "source": "Bloomberg"
    },
    "image": null,
-   "region": "North America",
+   "region": "Europe",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T05:06:39+00:00",
+   "published": "2026-12-03T05:16:42+00:00",
    "sources": [
     {
      "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/features/2026-12-03/how-xi-gave-kim-jong-un-the-same-red-carpet-treatment-as-trump"
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/china-ties-europe-in-african-youth-migrant-appeal-survey-finds"
     }
    ]
   },
@@ -4426,27 +4427,48 @@
   },
   {
    "id": 180,
-   "headline": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+   "headline": "Saku and Himari top this year’s most popular baby names list",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.",
-    "source": "The New York Times"
+    "text": "The most popular names reportedly highlight parents' hopes for their children to move forward on their own terms in the face of global instability.",
+    "source": "The Japan Times"
    },
-   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-skorea-opera-01-fmcj/03int-skorea-opera-01-fmcj-mediumSquareAt3X.jpg",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577363.jpg",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T05:01:08+00:00",
+   "published": "2026-12-03T05:02:00+00:00",
    "sources": [
     {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html"
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/03/japan/society/japan-popular-names-list/"
     }
    ]
   },
   {
    "id": 181,
+   "headline": "Most EVs sold in EU would not get ‘Made in Europe’ subsidies, study says",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules",
+    "source": "Financial Times"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-03T05:00:24+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "id": 182,
    "headline": "Hasina says will not return to Bangladesh on December 16, but later in month",
    "bullets": [],
    "why_it_matters": null,
@@ -4467,7 +4489,7 @@
    ]
   },
   {
-   "id": 182,
+   "id": 183,
    "headline": "Erling Haaland reaches 100 home goals as Man City cut Arsenal's lead in Premier League",
    "bullets": [],
    "why_it_matters": null,
@@ -4485,7 +4507,28 @@
    ]
   },
   {
-   "id": 183,
+   "id": 184,
+   "headline": "Ospreys announce Zeta-Jones and Prince Albert as patrons",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "West Wales region launch Ospreys International, with film star Catherine Zeta-Jones and Prince Albert II of Monaco as patrons.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/0147/live/9a927450-ee36-11f1-83a2-e1dbe21ba024.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-03T04:32:39+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c820qgd464v5o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 185,
    "headline": "'I am in prison because I never knew when to keep my mouth shut': Evgenia Berkovich, an emblematic figure among Russia's political prisoners",
    "bullets": [],
    "why_it_matters": null,
@@ -4506,7 +4549,28 @@
    ]
   },
   {
-   "id": 184,
+   "id": 186,
+   "headline": "Norway ousts Nobel Peace Prize chair in rare move",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f8fe/live/a7702510-eeb2-11f1-b6db-b10e6944dbb6.jpg",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T04:17:36+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 187,
    "headline": "'My seven siblings secretly left for Canary Islands, they all died'",
    "bullets": [],
    "why_it_matters": null,
@@ -4527,7 +4591,28 @@
    ]
   },
   {
-   "id": 185,
+   "id": 188,
+   "headline": "Nigerian businessman, seven others charged for allegedly transporting illegal crude worth N1.5 billion",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The defendants are accused of conspiring to deal in petroleum products without lawful authority or an appropriate licence, transporting crude oil without a licence and carrying out loading or trans-shipment operations at an unauthorised location.",
+    "source": "Premium Times"
+   },
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/12/73692384-b5b6-47aa-a01b-69386db4ee4d.jpeg?fit=960%2C540&ssl=1",
+   "region": "Africa",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T04:00:33+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/regional/south-south-regional/929640-nigerian-businessman-seven-others-charged-for-allegedly-transporting-illegal-crude-worth-n1-5-billion.html"
+    }
+   ]
+  },
+  {
+   "id": 189,
    "headline": "Saudi Arabia and Houthi rebels accuse each other of missile strikes",
    "bullets": [],
    "why_it_matters": null,
@@ -4548,8 +4633,8 @@
    ]
   },
   {
-   "id": 186,
-   "headline": "Nvidia CEO considered hiring suspected Chinese spy for government relations role",
+   "id": 190,
+   "headline": "Nvidia CEO considered hiring suspected Chinese spy for government relations role, US lawmaker says",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
@@ -4557,7 +4642,7 @@
     "source": "France 24"
    },
    "image": "https://s.france24.com/media/display/0592c266-e72d-11f1-b43c-6b451f569414/w:1024/p:16x9/AP26316456393208.jpg",
-   "region": "Asia-Pacific",
+   "region": "North America",
    "topic": "Politics",
    "significance": 4,
    "published": "2026-12-03T03:47:31+00:00",
@@ -4569,49 +4654,7 @@
    ]
   },
   {
-   "id": 187,
-   "headline": "Trump condemns decision to strip John Wayne's name from California airport",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T03:46:06+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 188,
-   "headline": "Afghans face deportation from US despite fears for their safety",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T03:32:31+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 189,
+   "id": 191,
    "headline": "Présidentielle : le gouvernement se prépare à faire face à la désinformation et aux ingérences dans la campagne",
    "bullets": [],
    "why_it_matters": null,
@@ -4632,7 +4675,7 @@
    ]
   },
   {
-   "id": 190,
+   "id": 192,
    "headline": "Dua Lipa and Callum Turner do Toronto | The Moment",
    "bullets": [],
    "why_it_matters": null,
@@ -4649,48 +4692,6 @@
     {
      "name": "CBC News",
      "link": "https://www.cbc.ca/player/play/9.7445975?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 191,
-   "headline": "Revs knock Union, Cavan Sullivan out of playoffs in Game 3 win",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The New England Revolution eliminated the Philadelphia Union from the MLS playoffs with a 2-1 victory on Wednesday night in Game 3 of the best-of-three first-round series.",
-    "source": "ESPN"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T03:02:57+00:00",
-   "sources": [
-    {
-     "name": "ESPN",
-     "link": "https://www.espn.com/soccer/report/_/gameId/401933719"
-    }
-   ]
-  },
-  {
-   "id": 192,
-   "headline": "European Leaders See New Dangers in U.S.-Owned Social-Media Companies",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Alleged Russian meddling and trans-Atlantic tensions are fueling calls for tighter regulation.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-95653771",
-   "region": "Europe",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T03:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/europe/european-leaders-see-new-dangers-in-u-s-owned-social-media-companies-09b9c6b5?mod=rss_worldnews"
     }
    ]
   },
@@ -4780,48 +4781,6 @@
   },
   {
    "id": 197,
-   "headline": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2776/live/696b2e50-eeb1-11f1-b6db-b10e6944dbb6.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T00:35:45+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 198,
-   "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/067d/live/69e8bf00-ee3e-11f1-83a2-e1dbe21ba024.jpg",
-   "region": "North America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T00:31:07+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 199,
    "headline": "Rubio warns Ukraine war risks spreading into other countries",
    "bullets": [],
    "why_it_matters": null,
@@ -4842,7 +4801,7 @@
    ]
   },
   {
-   "id": 200,
+   "id": 198,
    "headline": "Is AI finding a way to break encryption? | About That",
    "bullets": [],
    "why_it_matters": null,
@@ -4863,7 +4822,7 @@
    ]
   },
   {
-   "id": 201,
+   "id": 199,
    "headline": "UK stock index outperforms US counterparts",
    "bullets": [],
    "why_it_matters": null,
@@ -4884,7 +4843,7 @@
    ]
   },
   {
-   "id": 202,
+   "id": 200,
    "headline": "More than 200 people dead on migrant ship off West Africa, official says",
    "bullets": [],
    "why_it_matters": null,
@@ -4905,7 +4864,7 @@
    ]
   },
   {
-   "id": 203,
+   "id": 201,
    "headline": "Ukraine war: Viral ‘Flying Sword’ bladed drones are AI fakes",
    "bullets": [],
    "why_it_matters": null,
@@ -4926,7 +4885,28 @@
    ]
   },
   {
-   "id": 204,
+   "id": 202,
+   "headline": "US Senate passes bill to compel release of more Epstein documents",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "It comes after the House passed the legislation on Tuesday, but it still needs approval from President Donald Trump.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fe68/live/e82c7040-ee8a-11f1-99a1-253766e7ad8b.jpg",
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-02T21:31:29+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 203,
    "headline": "Extradition hearing in South Africa for former teacher Iain Wares postponed",
    "bullets": [],
    "why_it_matters": null,
@@ -4947,7 +4927,7 @@
    ]
   },
   {
-   "id": 205,
+   "id": 204,
    "headline": "In a Holidaze review – Netflix’s time-loop Christmas romcom is a surprise winner",
    "bullets": [],
    "why_it_matters": null,
@@ -4968,7 +4948,7 @@
    ]
   },
   {
-   "id": 206,
+   "id": 205,
    "headline": "Not all America’s new chip curbs on China are well-advised",
    "bullets": [],
    "why_it_matters": null,
@@ -4989,7 +4969,7 @@
    ]
   },
   {
-   "id": 207,
+   "id": 206,
    "headline": "El Jalapeño: Aeroméxico lets stopover passengers stay in Mexico City for seven days if they unload their own bags",
    "bullets": [],
    "why_it_matters": null,
@@ -5010,7 +4990,7 @@
    ]
   },
   {
-   "id": 208,
+   "id": 207,
    "headline": "Uganda: Ntungamo Commits Shs165m to Water Projects Amid Persistent Shortages",
    "bullets": [],
    "why_it_matters": null,
@@ -5031,7 +5011,7 @@
    ]
   },
   {
-   "id": 209,
+   "id": 208,
    "headline": "Uganda: V&amp;A Sherry Backs Ugandan Talent Ahead of Mariam Ndagire's Concert",
    "bullets": [],
    "why_it_matters": null,
@@ -5052,7 +5032,7 @@
    ]
   },
   {
-   "id": 210,
+   "id": 209,
    "headline": "‘Corralito’ – the bank freeze that brought down a government",
    "bullets": [],
    "why_it_matters": null,
@@ -5073,7 +5053,7 @@
    ]
   },
   {
-   "id": 211,
+   "id": 210,
    "headline": "A Mumbai slum exhibit brings broad lessons to Europe's museums",
    "bullets": [],
    "why_it_matters": null,
@@ -5094,7 +5074,7 @@
    ]
   },
   {
-   "id": 212,
+   "id": 211,
    "headline": "Warren Buffet:The billionaire investor has died at the age of 96",
    "bullets": [],
    "why_it_matters": null,
@@ -5115,7 +5095,7 @@
    ]
   },
   {
-   "id": 213,
+   "id": 212,
    "headline": "Nigeria: Over 700 Killed, 50 Villages Destroyed in Three Months in Taraba - Senator",
    "bullets": [],
    "why_it_matters": null,
@@ -5136,7 +5116,7 @@
    ]
   },
   {
-   "id": 214,
+   "id": 213,
    "headline": "Will India's election map reform tilt the political playing field?",
    "bullets": [],
    "why_it_matters": null,
@@ -5157,7 +5137,7 @@
    ]
   },
   {
-   "id": 215,
+   "id": 214,
    "headline": "Falklands, UK’s Iceland and local partner Kelper Stores opens branch in Stanley",
    "bullets": [],
    "why_it_matters": null,
@@ -5178,7 +5158,7 @@
    ]
   },
   {
-   "id": 216,
+   "id": 215,
    "headline": "Central African journalist who exposed Wagner propaganda wins asylum in France",
    "bullets": [],
    "why_it_matters": null,
@@ -5199,7 +5179,7 @@
    ]
   },
   {
-   "id": 217,
+   "id": 216,
    "headline": "'Capitalist' competition drives China's rise in research",
    "bullets": [],
    "why_it_matters": null,
@@ -5217,91 +5197,259 @@
    ]
   },
   {
-   "id": 218,
-   "headline": "Meet the people working to save NI's coastline from climate change",
+   "id": 217,
+   "headline": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
-    "source": "BBC News"
+    "text": "The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.",
+    "source": "The New York Times"
    },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/74d5/live/89426240-ecde-11f1-bea7-dbdff43ac2cf.jpg",
-   "region": "Europe",
-   "topic": "Environment",
+   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-tureen-mvth/02xp-tureen-mvth-mediumSquareAt3X.jpg",
+   "region": "Global",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T00:01:49+00:00",
+   "published": "2026-12-03T06:09:38+00:00",
    "sources": [
     {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss"
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html"
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "headline": "Special Parliament session on delimitation LIVE: Opposition protests Rijiju's remarks on Kapil Sibal; demands apology",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Independent MP Kapil Sibal demands apology from Union Parliamentary Affairs Minister Kiren Rijiju over the latter's remarks against him; Opposition protests over the remarks; Chairman says all objectionable remarks will be removed from the record",
+    "source": "The Hindu"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T06:29:21+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece"
     }
    ]
   },
   {
    "id": 219,
-   "headline": "16-year-old student among 7 arrested over HK$12m Rolex robbery at knifepoint",
+   "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Hong Kong police have arrested seven males, including a 16-year-old student, over the daylight knifepoint robbery of more than 200 Rolex watches.",
-    "source": "South China Morning Post"
+    "text": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+    "source": "BBC News"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/f65134a0-77a5-4a08-ac13-723350de0608_a2016ab7.jpg?itok=dqJHHFgj&v=1796276523",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/067d/live/69e8bf00-ee3e-11f1-83a2-e1dbe21ba024.jpg",
+   "region": "North America",
+   "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-03T05:42:06+00:00",
+   "published": "2026-12-03T00:31:07+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376681/16-year-old-student-among-7-arrested-over-hk12m-rolex-robbery-knifepoint"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
    "id": 220,
-   "headline": "Trump asks allies about possible replacements for Hegseth: Report",
+   "headline": "Queensland to limit public service workers’ compensation claims for psychological injury under proposed laws",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "CIA Director John Ratcliffe, Florida Gov. Ron DeSantis and Sen.",
-    "source": "Anadolu Agency"
+    "text": "Bill will also give minister powers to halt industrial action by public sector workers Queensland parliament is set to limit public sector workers’ ability to get compensation for psychological injury, and hand the state’s industrial relations minister the power to halt any industrial action they undertake.",
+    "source": "The Guardian"
    },
-   "image": null,
-   "region": "North America",
+   "image": "https://i.guim.co.uk/img/media/d4f97bbd1431b592b1b94a0175bdb9d78d2de28b/568_0_4944_3955/master/4944.jpg?width=700&quality=85&auto=format&fit=max&s=1ae5238c2614943ab138c8b8e2cfa44f",
+   "region": "Global",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T04:43:00+00:00",
+   "published": "2026-12-03T06:21:28+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/americas/trump-asks-allies-about-possible-replacements-for-hegseth-report/4146058"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws"
     }
    ]
   },
   {
    "id": 221,
-   "headline": "Kerala HC expresses dissatisfaction over ‘road safety plan’ in collaboration with IIT Madras",
+   "headline": "Major tree and hedgerow planting drive to begin",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The court was considering a suo motu petition initiated to monitor and implement road safety measures in the State",
-    "source": "The Hindu"
+    "text": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
+    "source": "BBC News"
    },
-   "image": "https://th-i.thgim.com/public/news/national/kerala/qsjrua/article71772049.ece/alternates/LANDSCAPE_1200/Kerala%20HC%20%20%20-%20R%20K%20Nithin.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ef4d/live/f797c890-ea57-11f1-89b9-f318b11567ea.jpg",
+   "region": "Global",
+   "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-03T05:52:42+00:00",
+   "published": "2026-12-03T06:05:09+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-expresses-dissatisfaction-over-road-safety-plan-in-collaboration-with-iit-madras/article71770805.ece"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
    "id": 222,
+   "headline": "Goldman's McClure on the Shift in M&A in Japan",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Matt McClure, Global Co-Head of Investment Banking at Goldman Sachs, discusses the historical shift behind the M&A boom in Japan and the mindset change around corporate governance.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T06:08:50+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-03/goldman-s-mcclure-on-the-shift-in-m-a-in-japan-video"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "headline": "Warning alerts of potential danger briefly activated in southwestern, southern Saudi Arabia",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Saudi Civil Defense announces all-clear after warnings of potential danger in Jazan, Najran provinces",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T05:55:22+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/middle-east/warning-alerts-of-potential-danger-briefly-activated-in-southwestern-southern-saudi-arabia-/4146082"
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "headline": "European Leaders See New Dangers in U.S.-Owned Social-Media Companies",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Alleged Russian meddling and trans-Atlantic tensions are fueling calls for tighter regulation.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-95653771",
+   "region": "Europe",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T03:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/europe/european-leaders-see-new-dangers-in-u-s-owned-social-media-companies-09b9c6b5?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "headline": "Land ministry sets record budget of 69.4 tln won for 2027",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 3 (Yonhap) -- The land ministry said Thursday its 2027 budget was se...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/photo/cms/2022/12/28/62/PCM20221228000062052_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T06:13:58+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261203007400320"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "headline": "EU and US revive China talks with roles reversed under Trump",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Officials from the United States and European Union will meet in Brussels on Thursday for their first official talks on China for more than two years, against a geopolitical backdrop that could hardly be more different from when they last convened.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/d2aedbef-27eb-4089-85d7-705ff40461e1_e7e05127.jpg?itok=ZFPv4d2q&v=1796276258",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T06:00:12+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "headline": "Chinese Data Storage Firm Memblaze Is Said to Mull Hong Kong IPO",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Beijing Memblaze Technology Co., a maker of solid-state drives used to store data, is considering an initial public offering in Hong Kong to raise at least $500 million, according to people familiar with the matter.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-03T05:20:43+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-03/chinese-data-storage-firm-memblaze-is-said-to-mull-hong-kong-ipo"
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "headline": "Black Hawk helicopter joins Flinders Island bushfire containment effort",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A Black Hawk helicopter has been enlisted in the fight against a large bushfire that has forced evacuations and burned across 17,000 hectares on Flinders Island, off Tasmania's north-east coast.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/3942b1f41745d3eea4277a09b7a23669?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T05:32:48+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-03/black-hawk-joins-flinders-island-bushfire-effort/107457680"
+    }
+   ]
+  },
+  {
+   "id": 229,
    "headline": "‘Betrayal against country’: Malaysia Education Minister condemns exam paper leak affecting over 420,000 students",
    "bullets": [],
    "why_it_matters": null,
@@ -5322,133 +5470,28 @@
    ]
   },
   {
-   "id": 223,
-   "headline": "Japan’s Sumitomo CEO Says Profit Could Exceed November Forecast",
+   "id": 230,
+   "headline": "Egypt Moves Closer to Stock Short Selling",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Japanese trading house Sumitomo Corp. could exceed its latest profit forecast as its business continues to grow strongly, Chief Executive Officer Shingo Ueno said on Thursday.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-03T05:33:57+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-sumitomo-ceo-says-profit-could-exceed-november-forecast"
-    }
-   ]
-  },
-  {
-   "id": 224,
-   "headline": "(LEAD) Households' net assets up 5.6 pct in 2026; disposable income up 2 pct: report",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 3 (Yonhap) -- South Korean households' average net assets rose 5.6 p...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617360001300_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:49:01+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261203003751320"
-    }
-   ]
-  },
-  {
-   "id": 225,
-   "headline": "Saku and Himari top this year’s most popular baby names list",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The most popular names reportedly highlight parents' hopes for their children to move forward on their own terms in the face of global instability.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577363.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:02:00+00:00",
-   "sources": [
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/03/japan/society/japan-popular-names-list/"
-    }
-   ]
-  },
-  {
-   "id": 226,
-   "headline": "AI boom in Europe could create as much annual pollution as Belgium",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution by 2035 Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=c73480fb840d6687b34f6792d237b9df",
-   "region": "Europe",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-03T05:00:44+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution"
-    }
-   ]
-  },
-  {
-   "id": 227,
-   "headline": "Detained Ex-Mayor Wins Manta Mayoral Vote",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A former Manta mayor held in Panama won Ecuador’s port-city vote with about 36%. Councillors may have to pick a vice mayor to act in his place.",
+    "text": "Egypt's regulator reportedly accepted three brokerages' status changes for short selling, but no start date is published for the Egyptian Exchange.",
     "source": "The Rio Times"
    },
    "image": null,
-   "region": "Latin America",
+   "region": "Middle East",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T05:28:09+00:00",
+   "published": "2026-12-03T05:49:48+00:00",
    "sources": [
     {
      "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/detained-ex-mayor-wins-manta-mayoral-vote-ecuador/"
+     "link": "https://www.riotimesonline.com/egypt-short-selling-brokers-fra-resolution-155-december/"
     }
    ]
   },
   {
-   "id": 228,
-   "headline": "Most EVs sold in EU would not get ‘Made in Europe’ subsidies, study says",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules",
-    "source": "Financial Times"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-03T05:00:24+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 229,
+   "id": 231,
    "headline": "'Remarkable responsibility’: Lawyers demand OpenAI be held to account for climate damage",
    "bullets": [],
    "why_it_matters": null,
@@ -5469,28 +5512,7 @@
    ]
   },
   {
-   "id": 230,
-   "headline": "Jess Wilson says new ministry will deliver on 'strong mandate' in Victoria",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Victoria's new parliament will be called to sit on the Monday before Christmas to deal with the Coalition's tough-on-crime proposal, Premier Jess Wilson has confirmed as she unveiled her new cabinet.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/4196d3696059d0f9e309918620edee06?impolicy=wcms_crop_resize&cropH=2811&cropW=4997&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-03T05:24:14+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-03/jess-wilson-unveils-cabinet-greens-one-nation-plan-opposition/107455624"
-    }
-   ]
-  },
-  {
-   "id": 231,
+   "id": 232,
    "headline": "FROM THE ARCHIVES: How Cape Town families discovered their loved ones in paupers’ graves",
    "bullets": [],
    "why_it_matters": null,
@@ -5511,44 +5533,23 @@
    ]
   },
   {
-   "id": 232,
-   "headline": "AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "For James Noll, scrolling through LinkedIn with an AI-detection tool installed is like wearing “magic glasses.”",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Global",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-03T05:01:00+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown"
-    }
-   ]
-  },
-  {
    "id": 233,
-   "headline": "Malaysia Court Clears Ex-PM Muhyiddin of Sedition, The Edge Says",
+   "headline": "How Xi Gave Kim Jong Un the Same Red Carpet Treatment as Trump",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "A Malaysian court acquitted former Prime Minister Muhyiddin Yassin of sedition after prosecutors withdrew the charge against him, according to The Edge.",
+    "text": "North Korean leader Kim Jong Un strode onto Tiananmen Square on Tuesday as Donald Trump’s equal — or at least was treated as such.",
     "source": "Bloomberg"
    },
    "image": null,
-   "region": "Asia-Pacific",
+   "region": "North America",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-03T05:05:07+00:00",
+   "published": "2026-12-03T05:06:39+00:00",
    "sources": [
     {
      "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-03/malaysia-court-clears-ex-pm-muhyiddin-of-sedition-the-edge-says"
+     "link": "https://www.bloomberg.com/news/features/2026-12-03/how-xi-gave-kim-jong-un-the-same-red-carpet-treatment-as-trump"
     }
    ]
   },
@@ -5575,27 +5576,48 @@
   },
   {
    "id": 235,
-   "headline": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
+   "headline": "Bare-knuckle boxing turning to TikTok and social media to target younger fans",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The sale price was more than double what the auction house had expected for the serving bowl, which was sculpted during the 1730s and weighs about 44 pounds.",
-    "source": "The New York Times"
+    "text": "Fighters' social media reach is becoming almost as important as their records.",
+    "source": "The Japan Times"
    },
-   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-tureen-mvth/02xp-tureen-mvth-mediumSquareAt3X.jpg",
-   "region": "Global",
-   "topic": "Politics",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/03/577293.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-02T23:30:15+00:00",
+   "published": "2026-12-03T04:08:00+00:00",
    "sources": [
     {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html"
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/03/more-sports/bare-knuckle-boxing-technology/"
     }
    ]
   },
   {
    "id": 236,
+   "headline": "UK pension funds’ exposure to British stocks falls to record low",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Defined benefit schemes’ allocation to London-listed equities drops to 0.65% of total assets despite government calls for greater domestic investment",
+    "source": "Financial Times"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T05:00:15+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2"
+    }
+   ]
+  },
+  {
+   "id": 237,
    "headline": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
    "bullets": [],
    "why_it_matters": null,
@@ -5616,7 +5638,7 @@
    ]
   },
   {
-   "id": 237,
+   "id": 238,
    "headline": "Man United player ratings v Newcastle: Dorgu 3, Fernandes 4, Shaw 7",
    "bullets": [],
    "why_it_matters": null,
@@ -5634,7 +5656,28 @@
    ]
   },
   {
-   "id": 238,
+   "id": 239,
+   "headline": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-03T00:36:57+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 240,
    "headline": "War in Ukraine: By sowing terror in Kyiv's embassy district, Moscow challenges Zelensky's allies",
    "bullets": [],
    "why_it_matters": null,
@@ -5655,33 +5698,75 @@
    ]
   },
   {
-   "id": 239,
-   "headline": "Caf shifting focus from 'extraordinary situation' in Afcon final",
+   "id": 241,
+   "headline": "Trump condemns decision to strip John Wayne's name from California airport",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
+    "text": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
     "source": "BBC News"
    },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/6145/live/a576f0f0-ee61-11f1-b48a-a788ca38e8ae.jpg",
-   "region": "Africa",
-   "topic": "Sport",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+   "region": "North America",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-02T15:54:46+00:00",
+   "published": "2026-12-03T03:46:06+00:00",
    "sources": [
     {
      "name": "BBC News",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss"
+     "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": 240,
+   "id": 242,
+   "headline": "Malawi motorists spend days in queues as shortages drive up prices",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9bf1/live/1c9f5240-ee25-11f1-99a1-253766e7ad8b.jpg",
+   "region": "Africa",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-03T00:31:39+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "headline": "2027: INEC receives over 847 accreditation applications – Amupitan",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Mr Amupitan says accreditation of journalists comes with a responsibility to uphold accuracy, fairness, professional ethics and security protocols, particularly on election days when public reliance on credible journalism is highest",
+    "source": "Premium Times"
+   },
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/10/HS6GbrSXQAAVO7r-e1791292319271.jpg?fit=644%2C403&ssl=1",
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-03T03:46:07+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/news/more-news/929717-2027-inec-receives-over-847-accreditation-applications-amupitan.html"
+    }
+   ]
+  },
+  {
+   "id": 244,
    "headline": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party. The ultimatum threatens to derail coalition talks as a Sunday deadline approaches.",
+    "text": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat caretaker Prime Minister Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party.",
     "source": "France 24"
    },
    "image": "https://s.france24.com/media/display/71177c3e-ee6c-11f1-8b1a-7f8fe5b7a3f8/w:1024/p:16x9/2a5b097598e4f0ae2c04326d40aa9df07314039c.jpg",
@@ -5697,7 +5782,7 @@
    ]
   },
   {
-   "id": 241,
+   "id": 245,
    "headline": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
    "bullets": [],
    "why_it_matters": null,
@@ -5718,49 +5803,7 @@
    ]
   },
   {
-   "id": 242,
-   "headline": "Two children and police officer killed by man in New Jersey",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/64d1/live/b3d49d50-ee61-11f1-b48a-a788ca38e8ae.jpg",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-02T16:11:27+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 243,
-   "headline": "US Senate passes bill to compel release of more Epstein documents",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "It comes after the House passed the legislation on Tuesday, but it still needs approval from President Donald Trump.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/fe68/live/e82c7040-ee8a-11f1-99a1-253766e7ad8b.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-02T21:31:29+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 244,
+   "id": 246,
    "headline": "Andy Burnham keeps starting ‘national conversations.’ This is what he needs to do next.",
    "bullets": [],
    "why_it_matters": null,
@@ -5781,7 +5824,7 @@
    ]
   },
   {
-   "id": 245,
+   "id": 247,
    "headline": "New B.C. gov't cancels former senator's contract as Downtown Eastside adviser",
    "bullets": [],
    "why_it_matters": null,
@@ -5798,48 +5841,6 @@
     {
      "name": "CBC News",
      "link": "https://www.cbc.ca/news/canada/british-columbia/larry-campbell-downtown-eastside-contract-cancelled-9.7445871?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 246,
-   "headline": "Simeone wonders 'what would happen' if Yamal played for Atlético",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Madrid team \"can't bring in those [kind of] players.\"",
-    "source": "ESPN"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-03T03:02:57+00:00",
-   "sources": [
-    {
-     "name": "ESPN",
-     "link": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid"
-    }
-   ]
-  },
-  {
-   "id": 247,
-   "headline": "The Elite Soldiers Chasing Mexico’s Most Dangerous Cartel Kingpins",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "‘The Bats,’ an elite special-forces unit behind stealth raids, are Mexico’s best defense against U.S. military intervention.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-78501592",
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-03T01:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda?mod=rss_worldnews"
     }
    ]
   },
