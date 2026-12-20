@@ -1,22 +1,22 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T03:10:18+00:00",
+ "generated_at": "2026-12-20T03:40:34+00:00",
  "top_ids": [
   17,
-  54,
-  1,
+  53,
   15,
+  1,
   18,
   142,
-  55,
-  40,
+  54,
+  39,
   2,
   29
  ],
  "stats": {
-  "feeds_ok": 69,
-  "feeds_failed": 1,
-  "items": 2880,
+  "feeds_ok": 68,
+  "feeds_failed": 2,
+  "items": 2871,
   "stories": 250,
   "input_tokens": 0,
   "output_tokens": 0,
@@ -153,31 +153,6 @@
   },
   {
    "id": 5,
-   "headline": "Magnitude 5.7 earthquake strikes eastern Türkiye",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Disaster management agency reports 39 aftershocks as emergency teams continue field assessments",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Environment",
-   "significance": 6,
-   "published": "2026-12-20T00:16:28+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/turkiye/magnitude-57-earthquake-strikes-eastern-turkiye/4164858"
-    },
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan"
-    }
-   ]
-  },
-  {
-   "id": 6,
    "headline": "Wales' longest drought in 20 years comes to an end",
    "bullets": [],
    "why_it_matters": null,
@@ -194,6 +169,27 @@
     {
      "name": "BBC News",
      "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "headline": "Storm Diane batters western Europe as Spain braces for 12-metre waves",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Spanish weather service AEMET warned locals to expect \"very strong wind gusts, rough sea conditions, and widespread precipitation\" over the weekend.",
+    "source": "Euronews"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-19T15:20:35+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves"
     }
    ]
   },
@@ -383,22 +379,26 @@
   },
   {
    "id": 15,
-   "headline": "Release of new Epstein files faces long legal battle despite veto override",
+   "headline": "Trump’s grip on Republicans weakened by Epstein veto",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Donald Trump's administration is laying the groundwork for a court battle that could delay or block the release of further files on Jeffrey Epstein, even though Congress overrode the president's veto to pass a law requiring their disclosure, legal experts told the BBC.",
-    "source": "MercoPress"
+    "text": "The unpopular, 80-year-old was already weakened by the Republican Party's crushing loss to the Democrats in November's U.S. midterm elections.",
+    "source": "The Japan Times"
    },
-   "image": "https://en.mercopress.com/data/cache/noticias/112499/100x80/djt.jpg",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580046.jpg",
    "region": "North America",
    "topic": "Politics",
    "significance": 10,
-   "published": "2026-12-19T13:27:00+00:00",
+   "published": "2026-12-19T02:38:00+00:00",
    "sources": [
     {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/"
+    },
+    {
+     "name": "Daily Maverick",
+     "link": "https://www.dailymaverick.co.za/article/2026-12-18-defying-trump-republican-congress-quickly-overrides-his-epstein-veto/"
     },
     {
      "name": "France 24",
@@ -617,6 +617,27 @@
   },
   {
    "id": 21,
+   "headline": "SpaceX aims again for double catch on Starship rocket launch",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/sci-tech/science/a4yug/article71837405.ece/alternates/LANDSCAPE_1200/SpaceX.jpg",
+   "region": "North America",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-20T03:33:22+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece"
+    }
+   ]
+  },
+  {
+   "id": 22,
    "headline": "COVID-19 virus spreading quickly through Alberta, health data shows",
    "bullets": [],
    "why_it_matters": null,
@@ -633,27 +654,6 @@
     {
      "name": "CBC News",
      "link": "https://www.cbc.ca/news/canada/edmonton/alberta-covid-19-sars-cov-2-tests-9.7469009?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 22,
-   "headline": "US Chip Export Controls Face Mounting Scrutiny",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-19T17:20:38+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video"
     }
    ]
   },
@@ -771,6 +771,27 @@
   },
   {
    "id": 27,
+   "headline": "No. 11 Iowa stuns No. 6 Tennessee in first round of College Football Playoff",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Iowa (11-2) advanced to the College Football Playoff quarterfinals, where it will face No. 3 seed Notre Dame in the Cotton Bowl on Jan. 1 in Arlington, Texas.",
+    "source": "The Japan Times"
+   },
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580098.JPG",
+   "region": "North America",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-20T03:05:00+00:00",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iowa-edges-tennessee-cfp/"
+    }
+   ]
+  },
+  {
+   "id": 28,
    "headline": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
    "bullets": [],
    "why_it_matters": null,
@@ -787,27 +808,6 @@
     {
      "name": "CBC News",
      "link": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 28,
-   "headline": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/336472e8-fbff-11f1-8b5f-dda51d11c6f2/w:1024/p:16x9/Anglais-2026-12-19T22-17-31-888Z.jpg",
-   "region": "North America",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-19T22:59:05+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out"
     }
    ]
   },
@@ -846,22 +846,22 @@
   },
   {
    "id": 30,
-   "headline": "Cuba’s Leader Vows ‘Hell’ If US Invades",
+   "headline": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Cuba’s president told parliament on 19 December that Havana wants dialogue, not confrontation, but would make any US invasion “hell on earth”.",
-    "source": "The Rio Times"
+    "text": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+    "source": "Al Jazeera"
    },
    "image": null,
    "region": "Latin America",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-19T23:49:47+00:00",
+   "published": "2026-12-20T03:14:20+00:00",
    "sources": [
     {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/cuba-diaz-canel-hell-on-earth-us-invader/"
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss"
     }
    ]
   },
@@ -984,27 +984,6 @@
   },
   {
    "id": 36,
-   "headline": "Google's Uruguay data centre goes live, its second in Latin America",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Google announced on Thursday that its data centre in Uruguay's Canelones department is now operational, the company's second of its kind in Latin America.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112476/100x80/google.jpg",
-   "region": "Latin America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-17T21:42:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/17/google-s-uruguay-data-centre-goes-live-its-second-in-latin-america?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 37,
    "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
    "bullets": [],
    "why_it_matters": null,
@@ -1033,7 +1012,7 @@
    ]
   },
   {
-   "id": 38,
+   "id": 37,
    "headline": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
    "bullets": [],
    "why_it_matters": null,
@@ -1058,7 +1037,7 @@
    ]
   },
   {
-   "id": 39,
+   "id": 38,
    "headline": "8 Brazilian cities to discover during the 2027 Women’s World Cup",
    "bullets": [],
    "why_it_matters": null,
@@ -1079,7 +1058,7 @@
    ]
   },
   {
-   "id": 40,
+   "id": 39,
    "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
    "bullets": [],
    "why_it_matters": null,
@@ -1116,7 +1095,7 @@
    ]
   },
   {
-   "id": 41,
+   "id": 40,
    "headline": "China pulls ‘Dune’ screenings in reported Dalai Lama furor",
    "bullets": [],
    "why_it_matters": null,
@@ -1149,7 +1128,7 @@
    ]
   },
   {
-   "id": 42,
+   "id": 41,
    "headline": "Japan overhauls defence strategy citing 'strong sense of crisis'",
    "bullets": [],
    "why_it_matters": null,
@@ -1174,7 +1153,7 @@
    ]
   },
   {
-   "id": 43,
+   "id": 42,
    "headline": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
    "bullets": [],
    "why_it_matters": null,
@@ -1195,19 +1174,19 @@
    ]
   },
   {
-   "id": 44,
-   "headline": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+   "id": 43,
+   "headline": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the prestigious environmental award founded by Prince William.",
+    "text": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the…",
     "source": "The Guardian"
    },
    "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=700&quality=85&auto=format&fit=max&s=b1b14cf0e0e0bd75ef8335bc9598ad78",
    "region": "Asia-Pacific",
    "topic": "Environment",
    "significance": 6,
-   "published": "2026-12-19T23:39:51+00:00",
+   "published": "2026-12-20T03:07:36+00:00",
    "sources": [
     {
      "name": "The Guardian",
@@ -1220,7 +1199,7 @@
    ]
   },
   {
-   "id": 45,
+   "id": 44,
    "headline": "Hong Kong records 10.3-degree winter low amid strong monsoon signal",
    "bullets": [],
    "why_it_matters": null,
@@ -1241,7 +1220,7 @@
    ]
   },
   {
-   "id": 46,
+   "id": 45,
    "headline": "Trump labels Taiwan-made chips as ‘made in China’",
    "bullets": [],
    "why_it_matters": null,
@@ -1266,7 +1245,7 @@
    ]
   },
   {
-   "id": 47,
+   "id": 46,
    "headline": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
    "bullets": [],
    "why_it_matters": null,
@@ -1287,7 +1266,7 @@
    ]
   },
   {
-   "id": 48,
+   "id": 47,
    "headline": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
    "bullets": [],
    "why_it_matters": null,
@@ -1312,7 +1291,7 @@
    ]
   },
   {
-   "id": 49,
+   "id": 48,
    "headline": "News In Frames: A mine of misery",
    "bullets": [],
    "why_it_matters": null,
@@ -1333,7 +1312,7 @@
    ]
   },
   {
-   "id": 50,
+   "id": 49,
    "headline": "Why your Japanese friends never invite you over",
    "bullets": [],
    "why_it_matters": null,
@@ -1354,7 +1333,7 @@
    ]
   },
   {
-   "id": 51,
+   "id": 50,
    "headline": "Top pizza chef Pier Daniele Seu brings a slice of Rome to Tokyo",
    "bullets": [],
    "why_it_matters": null,
@@ -1375,7 +1354,7 @@
    ]
   },
   {
-   "id": 52,
+   "id": 51,
    "headline": "Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis",
    "bullets": [],
    "why_it_matters": null,
@@ -1396,7 +1375,7 @@
    ]
   },
   {
-   "id": 53,
+   "id": 52,
    "headline": "India's Kumar extends Asia record as Aspinall shines",
    "bullets": [],
    "why_it_matters": null,
@@ -1417,7 +1396,7 @@
    ]
   },
   {
-   "id": 54,
+   "id": 53,
    "headline": "Thousands join Israel’s biggest protest yet against new government",
    "bullets": [],
    "why_it_matters": null,
@@ -1466,7 +1445,7 @@
    ]
   },
   {
-   "id": 55,
+   "id": 54,
    "headline": "Trump administration moves to send Israel nearly $7 billion in arms",
    "bullets": [],
    "why_it_matters": null,
@@ -1507,7 +1486,7 @@
    ]
   },
   {
-   "id": 56,
+   "id": 55,
    "headline": "Israel imposes sweeping movement restrictions across West Bank",
    "bullets": [],
    "why_it_matters": null,
@@ -1528,7 +1507,7 @@
    ]
   },
   {
-   "id": 57,
+   "id": 56,
    "headline": "Gensler Sees Office Demand Returning in 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -1549,7 +1528,7 @@
    ]
   },
   {
-   "id": 58,
+   "id": 57,
    "headline": "War in Gaza: Displaced families face flooding and risk of disease",
    "bullets": [],
    "why_it_matters": null,
@@ -1570,7 +1549,7 @@
    ]
   },
   {
-   "id": 59,
+   "id": 58,
    "headline": "UAE weather warning: 40kph winds with rain expected in Abu Dhabi next week",
    "bullets": [],
    "why_it_matters": null,
@@ -1588,7 +1567,7 @@
    ]
   },
   {
-   "id": 60,
+   "id": 59,
    "headline": "Olympus to exit Iran as turmoil hampers medical device business",
    "bullets": [],
    "why_it_matters": null,
@@ -1606,7 +1585,7 @@
    ]
   },
   {
-   "id": 61,
+   "id": 60,
    "headline": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
    "bullets": [],
    "why_it_matters": null,
@@ -1627,7 +1606,7 @@
    ]
   },
   {
-   "id": 62,
+   "id": 61,
    "headline": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
    "bullets": [],
    "why_it_matters": null,
@@ -1660,7 +1639,7 @@
    ]
   },
   {
-   "id": 63,
+   "id": 62,
    "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
    "bullets": [],
    "why_it_matters": null,
@@ -1681,6 +1660,24 @@
     {
      "name": "Anadolu Agency",
      "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-targets-houthi-resources-at-yemen-s-port-of-ras-isa-acts-against-3-ships/4164790"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "headline": "UAE art guide: 24 exhibitions to see, from Guggenheim Abu Dhabi to Zayed National Museum",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/7I5PXTD2B5DY3PK7VRR3JW6BYQ.jpg?auth=12a0bac58b732cb7903cfcd682528f7bcb8cac4d0dbce0ca601894d9d4fc8846&smart=true&width=8192&height=5464",
+   "region": "Middle East",
+   "topic": "Culture",
+   "significance": 3,
+   "published": "2026-12-20T03:20:29+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/arts-culture/art-design/2026/12/20/uae-guide-museum-gallery-exhibitions-to-see-abu-dhabi-dubai/"
     }
    ]
   },
@@ -1707,24 +1704,6 @@
   },
   {
    "id": 65,
-   "headline": "How Giles Martin decides what a Beatles remix should sound like",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/QQMQ3DFZHFBVDKLTGN6GHWOG6A.jpg?auth=47a5cb469198822f9a4d553231f22c2090c14f686ea754b540a45a932fb4c303&smart=true&width=1667&height=1250",
-   "region": "Middle East",
-   "topic": "Culture",
-   "significance": 3,
-   "published": "2026-12-19T03:03:00+00:00",
-   "sources": [
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/19/how-giles-martin-decides-what-a-beatles-remix-should-sound-like/"
-    }
-   ]
-  },
-  {
-   "id": 66,
    "headline": "13 year old Iranian girl invades pitch to hug favourite player",
    "bullets": [],
    "why_it_matters": null,
@@ -1745,7 +1724,7 @@
    ]
   },
   {
-   "id": 67,
+   "id": 66,
    "headline": "ILT20 final: Abu Dhabi Knight Riders to be without UAE's Alishan Sharafu",
    "bullets": [],
    "why_it_matters": null,
@@ -1763,7 +1742,7 @@
    ]
   },
   {
-   "id": 68,
+   "id": 67,
    "headline": "Snipers Reported at Baidoa Camp in Somalia",
    "bullets": [],
    "why_it_matters": null,
@@ -1784,7 +1763,7 @@
    ]
   },
   {
-   "id": 69,
+   "id": 68,
    "headline": "Tinubu thanks Kano residents after cancelled visit; promises return",
    "bullets": [],
    "why_it_matters": null,
@@ -1805,7 +1784,7 @@
    ]
   },
   {
-   "id": 70,
+   "id": 69,
    "headline": "Why has Nigeria’s national power grid crashed again?",
    "bullets": [],
    "why_it_matters": null,
@@ -1826,7 +1805,7 @@
    ]
   },
   {
-   "id": 71,
+   "id": 70,
    "headline": "Abiodun to bolster fight against land grabbing, strengthen task force in Ogun",
    "bullets": [],
    "why_it_matters": null,
@@ -1847,7 +1826,7 @@
    ]
   },
   {
-   "id": 72,
+   "id": 71,
    "headline": "Tanzania flood death toll rises to seven after heavy rains",
    "bullets": [],
    "why_it_matters": null,
@@ -1872,7 +1851,7 @@
    ]
   },
   {
-   "id": 73,
+   "id": 72,
    "headline": "Five people die after eating anthrax-infected hippo meat in Kenya",
    "bullets": [],
    "why_it_matters": null,
@@ -1897,7 +1876,7 @@
    ]
   },
   {
-   "id": 74,
+   "id": 73,
    "headline": "Dataphyte launches KolaBit to help African publishers track, monetise, claim compensation for web crawlers",
    "bullets": [],
    "why_it_matters": null,
@@ -1918,7 +1897,7 @@
    ]
   },
   {
-   "id": 75,
+   "id": 74,
    "headline": "Soyinka, AI, NAN and the burden of verification in Nigerian Press, By Oladeinde Olawoyin",
    "bullets": [],
    "why_it_matters": null,
@@ -1939,7 +1918,7 @@
    ]
   },
   {
-   "id": 76,
+   "id": 75,
    "headline": "Nigeria faces widespread electricity outage",
    "bullets": [],
    "why_it_matters": null,
@@ -1964,7 +1943,7 @@
    ]
   },
   {
-   "id": 77,
+   "id": 76,
    "headline": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
    "bullets": [],
    "why_it_matters": null,
@@ -1989,7 +1968,7 @@
    ]
   },
   {
-   "id": 78,
+   "id": 77,
    "headline": "UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night",
    "bullets": [],
    "why_it_matters": null,
@@ -2010,7 +1989,7 @@
    ]
   },
   {
-   "id": 79,
+   "id": 78,
    "headline": "Matthew Hassan Kukah’s 50 years of priesthood, By Samuel Aruwan",
    "bullets": [],
    "why_it_matters": null,
@@ -2031,7 +2010,7 @@
    ]
   },
   {
-   "id": 80,
+   "id": 79,
    "headline": "Brook defended after ugly dismissal in first Test",
    "bullets": [],
    "why_it_matters": null,
@@ -2052,7 +2031,7 @@
    ]
   },
   {
-   "id": 81,
+   "id": 80,
    "headline": "From Dakar to the World Cup: Africa’s defining sporting moments in 2026 [Sports Review]",
    "bullets": [],
    "why_it_matters": null,
@@ -2073,7 +2052,7 @@
    ]
   },
   {
-   "id": 82,
+   "id": 81,
    "headline": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
    "bullets": [],
    "why_it_matters": null,
@@ -2102,7 +2081,7 @@
    ]
   },
   {
-   "id": 83,
+   "id": 82,
    "headline": "China protests Japan’s new security documents",
    "bullets": [],
    "why_it_matters": null,
@@ -2131,7 +2110,7 @@
    ]
   },
   {
-   "id": 84,
+   "id": 83,
    "headline": "SNU student council to hold general assembly over chief justice's impeachment",
    "bullets": [],
    "why_it_matters": null,
@@ -2152,7 +2131,7 @@
    ]
   },
   {
-   "id": 85,
+   "id": 84,
    "headline": "Cyberattacks on large Korean firms surge nearly 10-fold in Dec.",
    "bullets": [],
    "why_it_matters": null,
@@ -2173,7 +2152,7 @@
    ]
   },
   {
-   "id": 86,
+   "id": 85,
    "headline": "France deploys 70,000 police to stanch protests over high costs",
    "bullets": [],
    "why_it_matters": null,
@@ -2206,7 +2185,7 @@
    ]
   },
   {
-   "id": 87,
+   "id": 86,
    "headline": "US moves to deport more than 4,400 Somali refugees",
    "bullets": [],
    "why_it_matters": null,
@@ -2231,7 +2210,7 @@
    ]
   },
   {
-   "id": 88,
+   "id": 87,
    "headline": "With little progress breaking U.S. blockade, Iran escalates attacks",
    "bullets": [],
    "why_it_matters": null,
@@ -2252,7 +2231,7 @@
    ]
   },
   {
-   "id": 89,
+   "id": 88,
    "headline": "Japan approves record defense budget after U.S. urges it to ‘pull its weight’",
    "bullets": [],
    "why_it_matters": null,
@@ -2273,7 +2252,7 @@
    ]
   },
   {
-   "id": 90,
+   "id": 89,
    "headline": "Flights cancelled as QantasLink pilots begin week of industrial action",
    "bullets": [],
    "why_it_matters": null,
@@ -2294,7 +2273,7 @@
    ]
   },
   {
-   "id": 91,
+   "id": 90,
    "headline": "JD Vance faces hostile reception at Turning Point USA gathering",
    "bullets": [],
    "why_it_matters": null,
@@ -2315,7 +2294,7 @@
    ]
   },
   {
-   "id": 92,
+   "id": 91,
    "headline": "Cemetery volunteer named Graves discovers war veterans in unmarked plots",
    "bullets": [],
    "why_it_matters": null,
@@ -2336,7 +2315,7 @@
    ]
   },
   {
-   "id": 93,
+   "id": 92,
    "headline": "Jetski exclusion zones may be expanded to more Adelaide beaches",
    "bullets": [],
    "why_it_matters": null,
@@ -2357,7 +2336,7 @@
    ]
   },
   {
-   "id": 94,
+   "id": 93,
    "headline": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
    "bullets": [],
    "why_it_matters": null,
@@ -2378,7 +2357,7 @@
    ]
   },
   {
-   "id": 95,
+   "id": 94,
    "headline": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
    "bullets": [],
    "why_it_matters": null,
@@ -2399,7 +2378,7 @@
    ]
   },
   {
-   "id": 96,
+   "id": 95,
    "headline": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
    "bullets": [],
    "why_it_matters": null,
@@ -2420,7 +2399,7 @@
    ]
   },
   {
-   "id": 97,
+   "id": 96,
    "headline": "In Defense of the House of Lords",
    "bullets": [],
    "why_it_matters": null,
@@ -2441,7 +2420,7 @@
    ]
   },
   {
-   "id": 98,
+   "id": 97,
    "headline": "Death toll rises to 19 after migrant boat hits rocks off Italy's Lampedusa Island",
    "bullets": [],
    "why_it_matters": null,
@@ -2470,7 +2449,7 @@
    ]
   },
   {
-   "id": 99,
+   "id": 98,
    "headline": "LG pivots to physical AI as Chinese rivals surge in appliances",
    "bullets": [],
    "why_it_matters": null,
@@ -2488,7 +2467,7 @@
    ]
   },
   {
-   "id": 100,
+   "id": 99,
    "headline": "Calvert-Lewin hitting his peak and getting better - Dublin",
    "bullets": [],
    "why_it_matters": null,
@@ -2509,7 +2488,7 @@
    ]
   },
   {
-   "id": 101,
+   "id": 100,
    "headline": "'He's forcing it' - What went wrong with Donnarumma blunder?",
    "bullets": [],
    "why_it_matters": null,
@@ -2530,7 +2509,7 @@
    ]
   },
   {
-   "id": 102,
+   "id": 101,
    "headline": "São Paulo Flood Residents Say They Lack Food",
    "bullets": [],
    "why_it_matters": null,
@@ -2547,6 +2526,27 @@
     {
      "name": "The Rio Times",
      "link": "https://www.riotimesonline.com/sao-paulo-flood-victims-jardim-pantanal-food-water/"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "headline": "Cuba’s Leader Vows ‘Hell’ If US Invades",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Cuba’s president told parliament on 19 December that Havana wants dialogue, not confrontation, but would make any US invasion “hell on earth”.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-19T23:49:47+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/cuba-diaz-canel-hell-on-earth-us-invader/"
     }
    ]
   },
@@ -3428,94 +3428,6 @@
   },
   {
    "id": 143,
-   "headline": "Ancap races against clock to save Uruguay's 2027 hydrocarbon exploration",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Uruguay's state oil company Ancap plans to file its appeal on Wednesday 23 December against the precautionary order that suspended hydrocarbon exploration in Uruguayan waters, in a race against the start of the judicial recess on 25 December.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112497/100x80/ancap.jpg",
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-19T13:20:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/19/ancap-races-against-clock-to-save-uruguay-s-2027-hydrocarbon-exploration?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 144,
-   "headline": "UK responds after Argentine MP tears British flag in Congress",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The British embassy in Buenos Aires described as \"inappropriate and offensive\" the action of Argentine congressman Aldo Leiva, who tore up a United Kingdom flag during the debate on the National Sovereignty Defence bill.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112495/100x80/uk-flag-argentina.jpg",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-18T15:27:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 145,
-   "headline": "Why the UN may be without a secretary-general on 1 January",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A standoff among the major powers threatens to leave the United Nations without a secretary-general from 1 January, when António Guterres's term expires.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112489/100x80/united-nations.jpg",
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-18T14:46:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/18/why-the-un-may-be-without-a-secretary-general-on-1-january?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 146,
-   "headline": "Trump’s grip on Republicans weakened by Epstein veto",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The unpopular, 80-year-old was already weakened by the Republican Party's crushing loss to the Democrats in November's U.S. midterm elections.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/580046.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 6,
-   "published": "2026-12-19T02:38:00+00:00",
-   "sources": [
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/"
-    },
-    {
-     "name": "Daily Maverick",
-     "link": "https://www.dailymaverick.co.za/article/2026-12-18-defying-trump-republican-congress-quickly-overrides-his-epstein-veto/"
-    }
-   ]
-  },
-  {
-   "id": 147,
    "headline": "THE INTERVIEW: Nik Rabinowitz brings his mountain messiah complex down to earth",
    "bullets": [],
    "why_it_matters": null,
@@ -3536,7 +3448,7 @@
    ]
   },
   {
-   "id": 148,
+   "id": 144,
    "headline": "India coal mine blast kills 42, few hopes left for trapped workers",
    "bullets": [],
    "why_it_matters": null,
@@ -3561,7 +3473,7 @@
    ]
   },
   {
-   "id": 149,
+   "id": 145,
    "headline": "CASH CRUNCH: Joburg’s cash buffer rises to nearly 14 days after R200m collection drive",
    "bullets": [],
    "why_it_matters": null,
@@ -3582,7 +3494,7 @@
    ]
   },
   {
-   "id": 150,
+   "id": 146,
    "headline": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
    "bullets": [],
    "why_it_matters": null,
@@ -3607,7 +3519,7 @@
    ]
   },
   {
-   "id": 151,
+   "id": 147,
    "headline": "Tanzania: Tanzania's Economy Gains Momentum as Government Turns to Private Investment to Sustain Growth",
    "bullets": [],
    "why_it_matters": null,
@@ -3628,7 +3540,7 @@
    ]
   },
   {
-   "id": 152,
+   "id": 148,
    "headline": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
    "bullets": [],
    "why_it_matters": null,
@@ -3649,7 +3561,7 @@
    ]
   },
   {
-   "id": 153,
+   "id": 149,
    "headline": "Ukrainian family with one-year-old write to every MP in bid to move to New Zealand",
    "bullets": [],
    "why_it_matters": null,
@@ -3670,7 +3582,7 @@
    ]
   },
   {
-   "id": 154,
+   "id": 150,
    "headline": "US says Somali refugees without permanent residence can be deported",
    "bullets": [],
    "why_it_matters": null,
@@ -3703,7 +3615,7 @@
    ]
   },
   {
-   "id": 155,
+   "id": 151,
    "headline": "Three people survive strike on drug boat in Pacific, U.S. military says",
    "bullets": [],
    "why_it_matters": null,
@@ -3732,7 +3644,32 @@
    ]
   },
   {
-   "id": 156,
+   "id": 152,
+   "headline": "Heavy police presence squeeze France pre-Christmas protests",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "While the day was “extremely complicated” with violent acts recorded in major cities, the security measures “worked perfectly,” said Interior Minister Laurent Nuñez",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/news/international/44lqf3/article71837396.ece/alternates/LANDSCAPE_1200/FrancePolice.jpg",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 6,
+   "published": "2026-12-20T03:22:37+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/heavy-police-presence-squeeze-france-pre-christmas-protests/article71837394.ece"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+    }
+   ]
+  },
+  {
+   "id": 153,
    "headline": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
    "bullets": [],
    "why_it_matters": null,
@@ -3757,7 +3694,7 @@
    ]
   },
   {
-   "id": 157,
+   "id": 154,
    "headline": "Melania Trump demands apology from US lawmaker over Epstein comments",
    "bullets": [],
    "why_it_matters": null,
@@ -3782,7 +3719,7 @@
    ]
   },
   {
-   "id": 158,
+   "id": 155,
    "headline": "Zelenskyy rival quits with eye on Ukrainian presidential run",
    "bullets": [],
    "why_it_matters": null,
@@ -3807,7 +3744,7 @@
    ]
   },
   {
-   "id": 159,
+   "id": 156,
    "headline": "Death toll in migrant shipwreck off Italy rises to 19, including nine children",
    "bullets": [],
    "why_it_matters": null,
@@ -3832,7 +3769,7 @@
    ]
   },
   {
-   "id": 160,
+   "id": 157,
    "headline": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
    "bullets": [],
    "why_it_matters": null,
@@ -3857,7 +3794,7 @@
    ]
   },
   {
-   "id": 161,
+   "id": 158,
    "headline": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
    "bullets": [],
    "why_it_matters": null,
@@ -3882,7 +3819,7 @@
    ]
   },
   {
-   "id": 162,
+   "id": 159,
    "headline": "French parliament passes 2027 budget as no-confidence measures fail",
    "bullets": [],
    "why_it_matters": null,
@@ -3907,7 +3844,49 @@
    ]
   },
   {
-   "id": 163,
+   "id": 160,
+   "headline": "US has no justification for military intervention in Cuba: President Diaz-Canel",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Cuban leader says any such intervention would be ‘completely illegal’ and should be considered a crime against humanity",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-20T03:34:38+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/americas/us-has-no-justification-for-military-intervention-in-cuba-president-diaz-canel/4164884"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "headline": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the…",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/386c9b677bb6a2b6c0e213913f673f0aee7e8e16/0_701_5933_4749/master/5933.jpg?width=700&quality=85&auto=format&fit=max&s=5744453bf269df411a246ef9a699cb72",
+   "region": "Global",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-20T03:19:54+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+    }
+   ]
+  },
+  {
+   "id": 162,
    "headline": "Cyberattack hits online services at Australia’s Home Affairs Department",
    "bullets": [],
    "why_it_matters": null,
@@ -3928,7 +3907,7 @@
    ]
   },
   {
-   "id": 164,
+   "id": 163,
    "headline": "Can a US military aircraft sale to Libya unite its rival forces?",
    "bullets": [],
    "why_it_matters": null,
@@ -3949,7 +3928,7 @@
    ]
   },
   {
-   "id": 165,
+   "id": 164,
    "headline": "West Bengal mine explosion LIVE: Power restoration underway to drain water and rescue trapped workers, says Union MoS Satish Chandra Dubey",
    "bullets": [],
    "why_it_matters": null,
@@ -3970,28 +3949,7 @@
    ]
   },
   {
-   "id": 166,
-   "headline": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=795e507900d7f6fbbd52eb923bb00617",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-20T02:27:23+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
-    }
-   ]
-  },
-  {
-   "id": 167,
+   "id": 165,
    "headline": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
    "bullets": [],
    "why_it_matters": null,
@@ -4012,28 +3970,7 @@
    ]
   },
   {
-   "id": 168,
-   "headline": "Syria hails UN Security Council condemnation of Israeli attack on peacekeepers",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Damascus stresses need to halt military activities threatening stability in area of separation, southern Syria",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-20T02:15:07+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/middle-east/syria-hails-un-security-council-condemnation-of-israeli-attack-on-peacekeepers/4164880"
-    }
-   ]
-  },
-  {
-   "id": 169,
+   "id": 166,
    "headline": "My Own Home: Irish entrepreneur fell in love with Dh1.9m Dubai Marina apartment",
    "bullets": [],
    "why_it_matters": null,
@@ -4051,7 +3988,7 @@
    ]
   },
   {
-   "id": 170,
+   "id": 167,
    "headline": "Video of assault on GSDF member who died found on smartphone",
    "bullets": [],
    "why_it_matters": null,
@@ -4072,7 +4009,7 @@
    ]
   },
   {
-   "id": 171,
+   "id": 168,
    "headline": "Two people charged over shooting in Victoria's Gippsland region",
    "bullets": [],
    "why_it_matters": null,
@@ -4093,7 +4030,7 @@
    ]
   },
   {
-   "id": 172,
+   "id": 169,
    "headline": "Lee heads home after G20 summit, talks with Fujimori, Trump",
    "bullets": [],
    "why_it_matters": null,
@@ -4114,7 +4051,7 @@
    ]
   },
   {
-   "id": 173,
+   "id": 170,
    "headline": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
    "bullets": [],
    "why_it_matters": null,
@@ -4135,7 +4072,7 @@
    ]
   },
   {
-   "id": 174,
+   "id": 171,
    "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
    "bullets": [],
    "why_it_matters": null,
@@ -4156,7 +4093,7 @@
    ]
   },
   {
-   "id": 175,
+   "id": 172,
    "headline": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
    "bullets": [],
    "why_it_matters": null,
@@ -4177,7 +4114,7 @@
    ]
   },
   {
-   "id": 176,
+   "id": 173,
    "headline": "I asked an AI bot to make my phone calls. Here's what happened",
    "bullets": [],
    "why_it_matters": null,
@@ -4198,7 +4135,7 @@
    ]
   },
   {
-   "id": 177,
+   "id": 174,
    "headline": "Discovering birdsong's secret language during my painful year",
    "bullets": [],
    "why_it_matters": null,
@@ -4219,7 +4156,7 @@
    ]
   },
   {
-   "id": 178,
+   "id": 175,
    "headline": "Donnarumma slips up again to leave questions over Man City keeper",
    "bullets": [],
    "why_it_matters": null,
@@ -4240,7 +4177,7 @@
    ]
   },
   {
-   "id": 179,
+   "id": 176,
    "headline": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
    "bullets": [],
    "why_it_matters": null,
@@ -4261,7 +4198,7 @@
    ]
   },
   {
-   "id": 180,
+   "id": 177,
    "headline": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
    "bullets": [],
    "why_it_matters": null,
@@ -4282,7 +4219,7 @@
    ]
   },
   {
-   "id": 181,
+   "id": 178,
    "headline": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
    "bullets": [],
    "why_it_matters": null,
@@ -4303,7 +4240,7 @@
    ]
   },
   {
-   "id": 182,
+   "id": 179,
    "headline": "How a Russian company recruits and spies on Africans to fight in Ukraine",
    "bullets": [],
    "why_it_matters": null,
@@ -4324,7 +4261,28 @@
    ]
   },
   {
-   "id": 183,
+   "id": 180,
+   "headline": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/336472e8-fbff-11f1-8b5f-dda51d11c6f2/w:1024/p:16x9/Anglais-2026-12-19T22-17-31-888Z.jpg",
+   "region": "North America",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-19T22:59:05+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out"
+    }
+   ]
+  },
+  {
+   "id": 181,
    "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
    "bullets": [],
    "why_it_matters": null,
@@ -4345,7 +4303,7 @@
    ]
   },
   {
-   "id": 184,
+   "id": 182,
    "headline": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
    "bullets": [],
    "why_it_matters": null,
@@ -4366,7 +4324,7 @@
    ]
   },
   {
-   "id": 185,
+   "id": 183,
    "headline": "Bangladesh Clashes Leave Seven Dead as Violence Spreads",
    "bullets": [],
    "why_it_matters": null,
@@ -4387,7 +4345,7 @@
    ]
   },
   {
-   "id": 186,
+   "id": 184,
    "headline": "Israel PM decries 'violent witch hunt' against Arabs as anti-government unrest intensifies",
    "bullets": [],
    "why_it_matters": null,
@@ -4408,7 +4366,7 @@
    ]
   },
   {
-   "id": 187,
+   "id": 185,
    "headline": "Violence erupts in Tirana as anti-government protesters target ruling party headquarters",
    "bullets": [],
    "why_it_matters": null,
@@ -4429,7 +4387,7 @@
    ]
   },
   {
-   "id": 188,
+   "id": 186,
    "headline": "Arsenal vs Man United: Tiger Beer takes match-day events to Enugu, Owerri",
    "bullets": [],
    "why_it_matters": null,
@@ -4450,7 +4408,7 @@
    ]
   },
   {
-   "id": 189,
+   "id": 187,
    "headline": "Argentina Has Half Its January Debt Cash",
    "bullets": [],
    "why_it_matters": null,
@@ -4471,7 +4429,7 @@
    ]
   },
   {
-   "id": 190,
+   "id": 188,
    "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
    "bullets": [],
    "why_it_matters": null,
@@ -4492,25 +4450,7 @@
    ]
   },
   {
-   "id": 191,
-   "headline": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": null,
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-19T18:25:32+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
-    }
-   ]
-  },
-  {
-   "id": 192,
+   "id": 189,
    "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "bullets": [],
    "why_it_matters": null,
@@ -4531,7 +4471,7 @@
    ]
   },
   {
-   "id": 193,
+   "id": 190,
    "headline": "Haiti violence drives thousands from their homes as school becomes emergency shelter",
    "bullets": [],
    "why_it_matters": null,
@@ -4552,7 +4492,7 @@
    ]
   },
   {
-   "id": 194,
+   "id": 191,
    "headline": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
    "bullets": [],
    "why_it_matters": null,
@@ -4573,7 +4513,7 @@
    ]
   },
   {
-   "id": 195,
+   "id": 192,
    "headline": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
    "bullets": [],
    "why_it_matters": null,
@@ -4594,7 +4534,7 @@
    ]
   },
   {
-   "id": 196,
+   "id": 193,
    "headline": "Is Sheinbaum’s Morena party buying votes? A perspective from our CEO",
    "bullets": [],
    "why_it_matters": null,
@@ -4615,7 +4555,7 @@
    ]
   },
   {
-   "id": 197,
+   "id": 194,
    "headline": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
    "bullets": [],
    "why_it_matters": null,
@@ -4636,7 +4576,7 @@
    ]
   },
   {
-   "id": 198,
+   "id": 195,
    "headline": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
    "bullets": [],
    "why_it_matters": null,
@@ -4657,7 +4597,7 @@
    ]
   },
   {
-   "id": 199,
+   "id": 196,
    "headline": "Late Christmas shopping surge 'essential' says retail association",
    "bullets": [],
    "why_it_matters": null,
@@ -4678,7 +4618,7 @@
    ]
   },
   {
-   "id": 200,
+   "id": 197,
    "headline": "From the archive: ‘Tell them I’m not a bad guy’",
    "bullets": [],
    "why_it_matters": null,
@@ -4699,7 +4639,7 @@
    ]
   },
   {
-   "id": 201,
+   "id": 198,
    "headline": "France tightens security in crackdown on final pre-Christmas protests",
    "bullets": [],
    "why_it_matters": null,
@@ -4720,7 +4660,7 @@
    ]
   },
   {
-   "id": 202,
+   "id": 199,
    "headline": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
    "bullets": [],
    "why_it_matters": null,
@@ -4741,7 +4681,7 @@
    ]
   },
   {
-   "id": 203,
+   "id": 200,
    "headline": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
    "bullets": [],
    "why_it_matters": null,
@@ -4762,7 +4702,7 @@
    ]
   },
   {
-   "id": 204,
+   "id": 201,
    "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
    "bullets": [],
    "why_it_matters": null,
@@ -4783,7 +4723,7 @@
    ]
   },
   {
-   "id": 205,
+   "id": 202,
    "headline": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
    "bullets": [],
    "why_it_matters": null,
@@ -4804,7 +4744,7 @@
    ]
   },
   {
-   "id": 206,
+   "id": 203,
    "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
    "bullets": [],
    "why_it_matters": null,
@@ -4825,70 +4765,7 @@
    ]
   },
   {
-   "id": 207,
-   "headline": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his friendship with the late convicted sex offender Jeffrey Epstein.",
-    "source": "CBC News"
-   },
-   "image": "https://i.cbc.ca/ais/1a8b537f-9052-403c-afb3-439338cc4690,1797551849579/full/max/0/default.jpg?im=Crop%2Crect%3D%2823%2C296%2C4640%2C2610%29%3B",
-   "region": "Global",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-18T21:40:10+00:00",
-   "sources": [
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 208,
-   "headline": "Stories that caught our eye: December 11 to 18",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A selection of the stories that caught our eye over the last seven days in Argentina. Leer más",
-    "source": "Buenos Aires Times"
-   },
-   "image": "https://fotos.perfil.com/2026/12/18/trim/540/304/protest-outside-congress-2378073.jpg",
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-18T21:30:00+00:00",
-   "sources": [
-    {
-     "name": "Buenos Aires Times",
-     "link": "https://www.batimes.com.ar/news/argentina/stories-that-caught-our-eye-december-11-to-18.phtml"
-    }
-   ]
-  },
-  {
-   "id": 209,
-   "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-18T21:18:24+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 210,
+   "id": 204,
    "headline": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
    "bullets": [],
    "why_it_matters": null,
@@ -4906,7 +4783,49 @@
    ]
   },
   {
-   "id": 211,
+   "id": 205,
+   "headline": "Cyberattack on government systems may affect 350,000 people in Canada’s Alberta: Authorities",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Exposed data may include names, birthdates, addresses, healthcare and social insurance numbers, provincial government says",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-20T03:29:49+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/americas/cyberattack-on-government-systems-may-affect-350-000-people-in-canada-s-alberta-authorities/4164883"
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "headline": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing…",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=795e507900d7f6fbbd52eb923bb00617",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-20T02:27:23+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+    }
+   ]
+  },
+  {
+   "id": 207,
    "headline": "China’s 'most handsome cleaner', who looks like actor Hu Ge, lands Luckin Coffee ad deal",
    "bullets": [],
    "why_it_matters": null,
@@ -4927,7 +4846,7 @@
    ]
   },
   {
-   "id": 212,
+   "id": 208,
    "headline": "Why are US servicemen leaving the military?",
    "bullets": [],
    "why_it_matters": null,
@@ -4948,7 +4867,7 @@
    ]
   },
   {
-   "id": 213,
+   "id": 209,
    "headline": "Delta force: When community steps up to secure water",
    "bullets": [],
    "why_it_matters": null,
@@ -4969,28 +4888,7 @@
    ]
   },
   {
-   "id": 214,
-   "headline": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=700&quality=85&auto=format&fit=max&s=97feab5aecf5a97ae780e32f11d53f32",
-   "region": "Asia-Pacific",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-20T00:29:45+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
-    }
-   ]
-  },
-  {
-   "id": 215,
+   "id": 210,
    "headline": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
    "bullets": [],
    "why_it_matters": null,
@@ -5011,28 +4909,7 @@
    ]
   },
   {
-   "id": 216,
-   "headline": "US first lady demands apology from Republican lawmaker over Epstein files remarks",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Melania Trump challenges Thomas Massie to provide evidence supporting his claim that unreleased Epstein files may contain embarrassing information about her",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-20T01:55:50+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/americas/us-first-lady-demands-apology-from-republican-lawmaker-over-epstein-files-remarks/4164879"
-    }
-   ]
-  },
-  {
-   "id": 217,
+   "id": 211,
    "headline": "Kataib Hezbollah downplays claims it has been brought under Iraqi state control",
    "bullets": [],
    "why_it_matters": null,
@@ -5050,7 +4927,7 @@
    ]
   },
   {
-   "id": 218,
+   "id": 212,
    "headline": "U.S. adds three Japanese companies to export control list",
    "bullets": [],
    "why_it_matters": null,
@@ -5071,7 +4948,7 @@
    ]
   },
   {
-   "id": 219,
+   "id": 213,
    "headline": "Aussie Molly Picklum wins back-to-back surfing world titles",
    "bullets": [],
    "why_it_matters": null,
@@ -5092,7 +4969,7 @@
    ]
   },
   {
-   "id": 220,
+   "id": 214,
    "headline": "Proposed retirement age extension to benefit 610,000 workers in 10 yrs: research report",
    "bullets": [],
    "why_it_matters": null,
@@ -5113,7 +4990,7 @@
    ]
   },
   {
-   "id": 221,
+   "id": 215,
    "headline": "Doral Declaration | No consensus",
    "bullets": [],
    "why_it_matters": null,
@@ -5134,7 +5011,7 @@
    ]
   },
   {
-   "id": 222,
+   "id": 216,
    "headline": "This family share a home with young offenders - and say it's tougher than regular prison",
    "bullets": [],
    "why_it_matters": null,
@@ -5155,7 +5032,7 @@
    ]
   },
   {
-   "id": 223,
+   "id": 217,
    "headline": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
    "bullets": [],
    "why_it_matters": null,
@@ -5176,7 +5053,7 @@
    ]
   },
   {
-   "id": 224,
+   "id": 218,
    "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "bullets": [],
    "why_it_matters": null,
@@ -5197,7 +5074,7 @@
    ]
   },
   {
-   "id": 225,
+   "id": 219,
    "headline": "Designs sought for new public art trail",
    "bullets": [],
    "why_it_matters": null,
@@ -5218,7 +5095,7 @@
    ]
   },
   {
-   "id": 226,
+   "id": 220,
    "headline": "Could Valdimarsson have saved Barnes' free-kick?",
    "bullets": [],
    "why_it_matters": null,
@@ -5239,7 +5116,7 @@
    ]
   },
   {
-   "id": 227,
+   "id": 221,
    "headline": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
    "bullets": [],
    "why_it_matters": null,
@@ -5260,7 +5137,7 @@
    ]
   },
   {
-   "id": 228,
+   "id": 222,
    "headline": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
    "bullets": [],
    "why_it_matters": null,
@@ -5281,7 +5158,7 @@
    ]
   },
   {
-   "id": 229,
+   "id": 223,
    "headline": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
    "bullets": [],
    "why_it_matters": null,
@@ -5302,7 +5179,7 @@
    ]
   },
   {
-   "id": 230,
+   "id": 224,
    "headline": "Netanyahu vows to fight new Israeli government 'everywhere'",
    "bullets": [],
    "why_it_matters": null,
@@ -5323,7 +5200,25 @@
    ]
   },
   {
-   "id": 231,
+   "id": 225,
+   "headline": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-19T18:25:32+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+    }
+   ]
+  },
+  {
+   "id": 226,
    "headline": "Ukrainian journalists risk conscription as tensions with government mount",
    "bullets": [],
    "why_it_matters": null,
@@ -5344,7 +5239,7 @@
    ]
   },
   {
-   "id": 232,
+   "id": 227,
    "headline": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
    "bullets": [],
    "why_it_matters": null,
@@ -5365,7 +5260,7 @@
    ]
   },
   {
-   "id": 233,
+   "id": 228,
    "headline": "Ukraine Says It Struck Ilsky Refinery in Southern Russia",
    "bullets": [],
    "why_it_matters": null,
@@ -5386,7 +5281,7 @@
    ]
   },
   {
-   "id": 234,
+   "id": 229,
    "headline": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
    "bullets": [],
    "why_it_matters": null,
@@ -5407,7 +5302,7 @@
    ]
   },
   {
-   "id": 235,
+   "id": 230,
    "headline": "Spectacular judo and golden moments at the Dushanbe World Judo Masters",
    "bullets": [],
    "why_it_matters": null,
@@ -5428,7 +5323,7 @@
    ]
   },
   {
-   "id": 236,
+   "id": 231,
    "headline": "PFN speaks on Pastor Bolaji Idowu controversy",
    "bullets": [],
    "why_it_matters": null,
@@ -5449,7 +5344,7 @@
    ]
   },
   {
-   "id": 237,
+   "id": 232,
    "headline": "Santiago Utility Says Water Safe After Spill",
    "bullets": [],
    "why_it_matters": null,
@@ -5470,28 +5365,7 @@
    ]
   },
   {
-   "id": 238,
-   "headline": "The beloved Intermarché Christmas advert featuring the vegetarian wolf is back",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Intermarché’s beloved vegetarian wolf returns in a heartwarming Christmas advert.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/e42b6f96-fba0-11f1-bf87-c96e65c7c051/w:1024/p:16x9/EN-20261219-110847-111043-CS.jpg",
-   "region": "Global",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-19T11:47:12+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261219-the-beloved-intermarch%C3%A9-christmas-advert-featuring-the-vegetarian-wolf-is-back"
-    }
-   ]
-  },
-  {
-   "id": 239,
+   "id": 233,
    "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
    "bullets": [],
    "why_it_matters": null,
@@ -5512,7 +5386,7 @@
    ]
   },
   {
-   "id": 240,
+   "id": 234,
    "headline": "Cameroon’s Constitutional Council invalidates Maurice Kamto’s candidacy",
    "bullets": [],
    "why_it_matters": null,
@@ -5533,7 +5407,7 @@
    ]
   },
   {
-   "id": 241,
+   "id": 235,
    "headline": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
    "bullets": [],
    "why_it_matters": null,
@@ -5554,7 +5428,7 @@
    ]
   },
   {
-   "id": 242,
+   "id": 236,
    "headline": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
    "bullets": [],
    "why_it_matters": null,
@@ -5575,7 +5449,7 @@
    ]
   },
   {
-   "id": 243,
+   "id": 237,
    "headline": "Puebla unveils its electric Ecobús system to complement the planned Ecocable cars",
    "bullets": [],
    "why_it_matters": null,
@@ -5596,7 +5470,7 @@
    ]
   },
   {
-   "id": 244,
+   "id": 238,
    "headline": "Is it still affordable to study in Bristol?",
    "bullets": [],
    "why_it_matters": null,
@@ -5617,7 +5491,7 @@
    ]
   },
   {
-   "id": 245,
+   "id": 239,
    "headline": "The BBC’s real problem is with the public",
    "bullets": [],
    "why_it_matters": null,
@@ -5638,7 +5512,7 @@
    ]
   },
   {
-   "id": 246,
+   "id": 240,
    "headline": "Arrest of Uganda's former army chief exposes succession tensions",
    "bullets": [],
    "why_it_matters": null,
@@ -5659,70 +5533,7 @@
    ]
   },
   {
-   "id": 247,
-   "headline": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Lawmakers from Marine Le Pen’s far-right party kept the government afloat, allowing €47 billion in spending cuts and tax increases to pass before year-end",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-17581659",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-18T21:37:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 248,
-   "headline": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2829/live/bf2e7e20-fb1b-11f1-83aa-1be806eb3ef7.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-18T21:40:14+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 249,
-   "headline": "Argentina’s unemployment rate hits 8.3%, highest since 2021",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Nearly 1.9 million people are out of work nationwide; Unemployment stood at 6.6 percent a year ago. Leer más",
-    "source": "Buenos Aires Times"
-   },
-   "image": "https://fotos.perfil.com/2026/12/18/trim/540/304/job-seekers-stock-unemployment-2378298.jpg",
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-18T21:16:21+00:00",
-   "sources": [
-    {
-     "name": "Buenos Aires Times",
-     "link": "https://www.batimes.com.ar/news/economy/argentinas-unemployment-rate-hits-83-highest-since-2021.phtml"
-    }
-   ]
-  },
-  {
-   "id": 250,
+   "id": 241,
    "headline": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
    "bullets": [],
    "why_it_matters": null,
@@ -5736,6 +5547,192 @@
     {
      "name": "Nikkei Asia",
      "link": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "headline": "Syria hails UN Security Council condemnation of Israeli attack on peacekeepers",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Damascus stresses need to halt military activities threatening stability in area of separation, southern Syria",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-20T02:15:07+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/middle-east/syria-hails-un-security-council-condemnation-of-israeli-attack-on-peacekeepers/4164880"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "headline": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and…",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=700&quality=85&auto=format&fit=max&s=97feab5aecf5a97ae780e32f11d53f32",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-20T00:29:45+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "headline": "One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Architect Sim Boon Yang and his son Aidan Sim, bar manager at Prada’s Mi Shang in Shanghai, share more than a taste for adventure. Despite their very different professions, both believe that creativity thrives within limitations.",
+    "source": "CNA"
+   },
+   "image": "https://dam.mediacorp.sg/image/upload/s--bqGkUISq--/c_crop,h_843,w_1500,x_0,y_267/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/16/boonaidan-1.jpg?itok=K8IHBa09",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-19T23:00:02+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/luxury/people/sim-boon-yang-aidan-sim-architect-bartender-6719746"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "headline": "Iraqi militias protest government disarmament order",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+    "source": "Al Jazeera"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-20T01:00:05+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "headline": "On Vijay Diwas, Avadi names park after martyr",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Paruthipattu is the ancestral place of the martyred Indian soldier, Major Mukund Varadarajan",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/news/cities/chennai/8qji3p/article71834823.ece/alternates/LANDSCAPE_1200/20dcangr%20avd%20park%201%20icddd.png",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-20T01:38:34+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/cities/chennai/on-vijay-diwas-avadi-names-park-after-martyr/article71834825.ece"
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "headline": "Saved at birth, denied a family? Japan’s infant-care subsidies draw fire",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Child welfare campaigners are challenging Japan’s long-held practice of placing unwanted infants in institutions rather than with foster or adoptive families, after a city in Osaka prefecture announced in July plans to build a new care facility for children under three.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/98a72062-33e2-4eeb-b766-fa67a48bc11b_21216ebd.jpg?itok=ZDTnjqNz&v=1797573315",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-20T02:00:10+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/week-asia/people/article/3378578/saved-birth-denied-family-japans-infant-care-subsidies-draw-fire"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "headline": "Syria offers to help Nepal seek justice for peacekeepers killed in Golan Heights",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/EJ6REHLLCXL43NSS5BWRYE2J6A.jpg?auth=e35825766bbf3c6fc394de57e5d819b94d28dfb231cd2cfef579c94b6341cd10&smart=true&width=2012&height=1342",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 3,
+   "published": "2026-12-19T14:13:36+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/mena/2026/12/19/syria-nepal-golan/"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "headline": "MLB teams no longer allowed to wear special Pride Night uniforms",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Los Angeles Dodgers and San Francisco Giants had been permitted to do so since 2023.",
+    "source": "The Japan Times"
+   },
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580065.jpg",
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-19T23:47:00+00:00",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/20/baseball/mlb/mlb-pride-night-uniforms/"
+    }
+   ]
+  },
+  {
+   "id": 250,
+   "headline": "The 89-year-old knitter defying gender roles",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Jim Woods learned to knit as a young boy. He now uses his needle skills to make colourful quilts for sick children.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/66394d3fc529778c86fb596d96d0a94d?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-20T00:33:08+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026"
     }
    ]
   }
