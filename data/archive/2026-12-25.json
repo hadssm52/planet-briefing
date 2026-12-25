@@ -1,22 +1,22 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T06:42:56+00:00",
+ "generated_at": "2026-12-25T07:13:10+00:00",
  "top_ids": [
-  11,
-  43,
-  44,
-  49,
+  9,
+  45,
+  46,
+  51,
   3,
-  69,
+  11,
+  71,
   23,
-  67,
-  19,
-  1
+  69,
+  111
  ],
  "stats": {
   "feeds_ok": 68,
   "feeds_failed": 2,
-  "items": 2816,
+  "items": 2839,
   "stories": 250,
   "input_tokens": 0,
   "output_tokens": 0,
@@ -25,39 +25,6 @@
  "stories": [
   {
    "id": 1,
-   "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-    "source": "Al Jazeera"
-   },
-   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T151500Z_1107498336_RC2AEPAJTV35_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x667.jpg",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 10,
-   "published": "2026-12-25T03:58:01+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
-    },
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-    }
-   ]
-  },
-  {
-   "id": 2,
    "headline": "Macron calls on Iranian president to stop 'hostile actions' against France",
    "bullets": [],
    "why_it_matters": null,
@@ -82,6 +49,27 @@
     {
      "name": "Le Monde",
      "link": "https://www.lemonde.fr/en/international/article/2026/12/24/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france_6811972_4.html"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "headline": "Family dinners may curb teen drinking — unless parents get drunk in front of them",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Having dinners together with the family can be beneficial for preventing teen drinking, unless parents get drunk during them.",
+    "source": "Euronews"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T05:46:06+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/25/family-dinners-may-curb-teen-drinking-unless-parents-get-drunk-in-front-of-them"
     }
    ]
   },
@@ -249,6 +237,79 @@
   },
   {
    "id": 9,
+   "headline": "Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire, Putin says it holds",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Kyiv accused Moscow of frontline drone and artillery attacks despite halting long-range strikes, reporting unconfirmed casualties. The Kremlin blamed Ukrainian troops for hitting its positions, though President Putin claimed the truce is holding.",
+    "source": "Euronews"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/fc17c99f8a92466603c8d2828f152781?impolicy=wcms_crop_resize&cropH=2528&cropW=4494&xPos=0&yPos=0&width=862&height=485",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 10,
+   "published": "2026-12-25T06:51:42+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss"
+    },
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"
+    },
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    },
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+    },
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/24/russia-batters-ukraine-s-zaporizhzhia-ahead-of-christmas-truce_6811841_4.html"
+    },
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+    },
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/"
+    },
+    {
+     "name": "RFI",
+     "link": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire"
+    },
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": 10,
    "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
    "bullets": [],
    "why_it_matters": null,
@@ -281,31 +342,6 @@
    ]
   },
   {
-   "id": 10,
-   "headline": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/fc17c99f8a92466603c8d2828f152781?impolicy=wcms_crop_resize&cropH=2528&cropW=4494&xPos=0&yPos=0&width=862&height=485",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-24T18:55:23+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"
-    },
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
    "id": 11,
    "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "bullets": [],
@@ -329,52 +365,20 @@
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss"
     },
     {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+     "name": "France 24",
+     "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
     },
     {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
     },
     {
      "name": "CBC News",
      "link": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss"
     },
     {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
-    },
-    {
      "name": "Semafor",
      "link": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire"
-    },
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
-    },
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/24/russia-batters-ukraine-s-zaporizhzhia-ahead-of-christmas-truce_6811841_4.html"
-    },
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire"
-    },
-    {
-     "name": "RFI",
-     "link": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire"
-    },
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss"
     }
    ]
   },
@@ -501,6 +505,27 @@
   },
   {
    "id": 17,
+   "headline": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
+    "source": "The New York Times"
+   },
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg",
+   "region": "North America",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-25T06:48:42+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
+    }
+   ]
+  },
+  {
+   "id": 18,
    "headline": "US stocks close higher in shortened pre-Christmas session",
    "bullets": [],
    "why_it_matters": null,
@@ -521,27 +546,6 @@
    ]
   },
   {
-   "id": 18,
-   "headline": "Trump signs documents imposing 100% tariff on anthracite coal imports",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "US president cites national security concerns and need to protect domestic anthracite coal producers",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T01:48:48+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/economy/trump-signs-documents-imposing-100-tariff-on-anthracite-coal-imports/4170528"
-    }
-   ]
-  },
-  {
    "id": 19,
    "headline": "Wretched weather in U.S. prompts holiday travel chaos",
    "bullets": [],
@@ -553,7 +557,7 @@
    "image": "https://th-i.thgim.com/public/incoming/az71ym/article71855660.ece/alternates/LANDSCAPE_1200/2026-12-22T175146Z_47470830_RC2WCPA8PGPJ_RTRMADP_3_CHRISTMAS-SEASON-USA-TRAVEL.JPG",
    "region": "North America",
    "topic": "Environment",
-   "significance": 10,
+   "significance": 8,
    "published": "2026-12-25T05:13:50+00:00",
    "sources": [
     {
@@ -567,10 +571,6 @@
     {
      "name": "South China Morning Post",
      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
     }
    ]
   },
@@ -777,64 +777,64 @@
   },
   {
    "id": 28,
-   "headline": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+   "headline": "Vancouver's glory, Messi MVP and Cavan Sullivan: 2026 MLS season in review",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital.",
-    "source": "CBC News"
+    "text": "The 2026 MLS season ended with the Vancouver Whitecaps taking home the cup, though it has been a campaign to remember for a number of reasons.",
+    "source": "ESPN"
    },
-   "image": "https://i.cbc.ca/ais/174b0763-3944-443e-87ba-c40ce3d40c41,1797981521292/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C4500%2C2531%29%3B",
+   "image": null,
    "region": "North America",
    "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-22T23:19:47+00:00",
+   "published": "2026-12-23T09:30:28+00:00",
    "sources": [
     {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss"
+     "name": "ESPN",
+     "link": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps"
     }
    ]
   },
   {
    "id": 29,
-   "headline": "Enrique Piñeyro: ‘Giving money is easy – getting involved is harder’",
+   "headline": "What Peru Charges Tourists Who Overstay",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Pilot, filmmaker and entrepreneur explains why he founded Solidaire, an NGO that uses private aircraft and ships to deliver humanitarian aid, evacuate refugees and rescue migrants. Leer más",
-    "source": "Buenos Aires Times"
-   },
-   "image": "https://fotos.perfil.com/2026/12/23/trim/540/304/enrique-pineyro-2380157.jpg",
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T03:21:00+00:00",
-   "sources": [
-    {
-     "name": "Buenos Aires Times",
-     "link": "https://www.batimes.com.ar/news/culture/enrique-pineyro-giving-money-is-easy-getting-involved-is-harder.phtml"
-    }
-   ]
-  },
-  {
-   "id": 30,
-   "headline": "Trinidad Withdraws Diplomats From Cuba",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Port of Spain says it is downgrading relations and withdrawing diplomats from Havana but keeping consular ties. Cuba's Foreign Ministry rejects the move.",
+    "text": "Peru fines tourists S/5.50 (about US$1.58) a day for overstaying in 2026, and the 2027 amount is not set yet. Here is how to check your days and pay.",
     "source": "The Rio Times"
    },
    "image": null,
    "region": "Latin America",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-25T01:51:10+00:00",
+   "published": "2026-12-25T05:47:17+00:00",
    "sources": [
     {
      "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/trinidad-and-tobago-withdraws-diplomats-from-cuba/"
+     "link": "https://www.riotimesonline.com/peru-tourist-overstay-fine-2026/"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "headline": "New Covid Variant Now Dominant in Brazil",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Brazil’s Fiocruz institute says the PJ.2.1 covid lineage now leads in the country, and officials say vaccines and tests still work against it.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T04:24:09+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/brazil-covid-variant-pj21-dominant-fiocruz/"
     }
    ]
   },
@@ -869,56 +869,27 @@
   },
   {
    "id": 32,
-   "headline": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+   "headline": "US Buyer of Brazil Mine Sees Shares Fall 70%",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.",
-    "source": "Bloomberg"
+    "text": "The US firm that bought a Brazilian rare earth mine is down about 71% since the deal price, while Brazil's Supreme Court left Uber drivers' status undecided.",
+    "source": "The Rio Times"
    },
    "image": null,
    "region": "Latin America",
    "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-24T22:48:39+00:00",
+   "published": "2026-12-25T06:19:37+00:00",
    "sources": [
     {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects"
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/the-big-read-brazil-25-december-2026/"
     }
    ]
   },
   {
    "id": 33,
-   "headline": "Death toll in Peru landslide climbs to 64 as rescue operations continue",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "At least 61 people were injured and are receiving medical treatment, authorities say",
-    "source": "Anadolu Agency"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
-   "region": "Latin America",
-   "topic": "Environment",
-   "significance": 8,
-   "published": "2026-12-24T21:36:58+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/americas/death-toll-in-peru-landslide-climbs-to-64-as-rescue-operations-continue/4170490"
-    },
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece"
-    }
-   ]
-  },
-  {
-   "id": 34,
    "headline": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
    "bullets": [],
    "why_it_matters": null,
@@ -943,6 +914,31 @@
     {
      "name": "BBC News",
      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "headline": "Peru landslide death toll jumps as rescue efforts continue",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+   "region": "Latin America",
+   "topic": "Environment",
+   "significance": 6,
+   "published": "2026-12-24T13:07:54+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece"
     }
    ]
   },
@@ -1011,27 +1007,48 @@
   },
   {
    "id": 38,
-   "headline": "Firm Estimates 34,800 Venezuela Quake Deaths",
+   "headline": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "A Venezuelan consulting firm estimates the June earthquakes killed about 34,800, using a model rather than a body count. No government reply was reported.",
-    "source": "The Rio Times"
+    "text": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”",
+    "source": "The Wall Street Journal"
    },
-   "image": null,
+   "image": "https://images.wsj.net/im-56445709",
    "region": "Latin America",
    "topic": "Conflict",
    "significance": 4,
-   "published": "2026-12-24T23:41:04+00:00",
+   "published": "2026-12-24T04:29:00+00:00",
    "sources": [
     {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/venezuela-quake-deaths-study-34800-estimate/"
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews"
     }
    ]
   },
   {
    "id": 39,
+   "headline": "Lula Promises Free Weekend Transit Next Year",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Lula used his Christmas address to promise free weekend public transport and cheaper food, but both depend on a Congress that has yet to vote.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T04:21:51+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/lula-christmas-address-free-weekend-transit/"
+    }
+   ]
+  },
+  {
+   "id": 40,
    "headline": "Solidaire: Actor’s NGO turns private wealth into humanitarian action",
    "bullets": [],
    "why_it_matters": null,
@@ -1052,28 +1069,49 @@
    ]
   },
   {
-   "id": 40,
-   "headline": "Venezuelans Brace for Christmas Power Cuts",
+   "id": 41,
+   "headline": "Brazil's clubs rule South America. Why is the national team so far behind Argentina?",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Venezuela heads into Christmas after months of rolling power cuts, with a reservoir down seven metres and a fake blackout notice the utility denied.",
-    "source": "The Rio Times"
+    "text": "Why can't Brazil translate its club-team success to international competitions like the World Cup?",
+    "source": "ESPN"
    },
    "image": null,
    "region": "Latin America",
-   "topic": "Culture",
+   "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-24T23:40:40+00:00",
+   "published": "2026-12-25T05:05:52+00:00",
    "sources": [
     {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/venezuela-christmas-power-cuts-guri-reservoir/"
+     "name": "ESPN",
+     "link": "https://www.espn.com/soccer/story/_/id/50863824/brazil-argentina-club-vs-country-world-cup-success"
     }
    ]
   },
   {
-   "id": 41,
+   "id": 42,
+   "headline": "Latin America Sports Daily for Friday, December 25, 2026",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Latin America sports on Christmas Day: no official matches confirmed, so we recap Palmeiras, Boca, Flamengo and Cruz Azul and what comes in 2027.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-25T04:14:40+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/latin-america-sports-daily-friday-december-25-2026/"
+    }
+   ]
+  },
+  {
+   "id": 43,
    "headline": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
    "bullets": [],
    "why_it_matters": null,
@@ -1110,28 +1148,28 @@
    ]
   },
   {
-   "id": 42,
-   "headline": "Malaysia’s Johari shrugs off Umno membership dispute, holds firm on cabinet role",
+   "id": 44,
+   "headline": "GMO abandons hacked Onamae.com desktop cloud service",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Malaysia’s trade minister Johari Abdul Ghani insisted on Friday that he remained a vice-president of Umno despite accusations that he had forfeited his party membership by heeding the king’s decree to stay in Prime Minister Anwar Ibrahim’s cabinet.",
-    "source": "South China Morning Post"
+    "text": "The service, which catered to users conducting foreign exchange trades, had been suspended since October following a major cyberattack.",
+    "source": "The Japan Times"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/a76add4d-a5e6-4d09-9fd3-acd691340f4d_61913ca3.jpg?itok=aAhEXORh&v=1798180832",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581151.jpg",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-25T06:40:42+00:00",
+   "published": "2026-12-25T07:04:00+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/week-asia/politics/article/3379323/malaysias-johari-shrugs-umno-membership-dispute-holds-firm-cabinet-role"
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/gmo-cloud-service-shutdown/"
     }
    ]
   },
   {
-   "id": 43,
+   "id": 45,
    "headline": "Asian markets mixed as US-China trade truce offsets chip tensions",
    "bullets": [],
    "why_it_matters": null,
@@ -1188,7 +1226,7 @@
    ]
   },
   {
-   "id": 44,
+   "id": 46,
    "headline": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
    "bullets": [],
    "why_it_matters": null,
@@ -1245,29 +1283,29 @@
    ]
   },
   {
-   "id": 45,
-   "headline": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+   "id": 47,
+   "headline": "Hong Kong hikers welcome Po Pin Chau no-show ban but urge weather flexibility",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra",
-    "source": "The Hindu"
+    "text": "Some hikers have welcomed a Hong Kong government policy to penalise no-shows at a popular Unesco geological site, but called for more flexible cancellation rules in bad weather.",
+    "source": "South China Morning Post"
    },
-   "image": "https://th-i.thgim.com/public/incoming/rwtl18/article71854300.ece/alternates/LANDSCAPE_1200/9911_19_12_2026_10_15_9_4_KONDAHALLICATTLES18.JPG",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/2bd6f6ea-f161-4bf7-9fac-bc6c708e3cd1_c95f5225.jpg?itok=261U7UIk&v=1798182229",
    "region": "Asia-Pacific",
    "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-25T06:39:04+00:00",
+   "published": "2026-12-25T07:04:01+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece"
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility"
     }
    ]
   },
   {
-   "id": 46,
-   "headline": "Fresh snowfall in Kashmir hits Srinagar airport operations",
+   "id": 48,
+   "headline": "Fresh snowfall in Kashmir hits Srinagar airport operations; brings road, rail traffic to halt",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
@@ -1278,7 +1316,7 @@
    "region": "Asia-Pacific",
    "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-25T06:03:53+00:00",
+   "published": "2026-12-25T06:44:03+00:00",
    "sources": [
     {
      "name": "The Hindu",
@@ -1287,7 +1325,28 @@
    ]
   },
   {
-   "id": 47,
+   "id": 49,
+   "headline": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Cabinet minister Ajay Poddar told PTI that the identification and handover of 34 bodies are complete and the process of handover for the remaining two bodies is expected soon",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/7tn0wa/article71855605.ece/alternates/LANDSCAPE_1200/AFP__20261214__E2FR4KU__v1__HighRes__IndiaAccidentMining.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-25T06:41:44+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece"
+    }
+   ]
+  },
+  {
+   "id": 50,
    "headline": "Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
    "bullets": [],
    "why_it_matters": null,
@@ -1308,28 +1367,7 @@
    ]
   },
   {
-   "id": 48,
-   "headline": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T06:14:39+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
-    }
-   ]
-  },
-  {
-   "id": 49,
+   "id": 51,
    "headline": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
    "bullets": [],
    "why_it_matters": null,
@@ -1382,7 +1420,7 @@
    ]
   },
   {
-   "id": 50,
+   "id": 52,
    "headline": "Beyond retaliation: China’s export curbs",
    "bullets": [],
    "why_it_matters": null,
@@ -1407,7 +1445,7 @@
    ]
   },
   {
-   "id": 51,
+   "id": 53,
    "headline": "Pope hopes 'peace of Christmas' will spread around the world",
    "bullets": [],
    "why_it_matters": null,
@@ -1440,7 +1478,7 @@
    ]
   },
   {
-   "id": 52,
+   "id": 54,
    "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
    "bullets": [],
    "why_it_matters": null,
@@ -1469,20 +1507,24 @@
    ]
   },
   {
-   "id": 53,
-   "headline": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
+   "id": 55,
+   "headline": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
-    "source": "CNA"
+    "text": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
+    "source": "Al Jazeera"
    },
    "image": "https://dam.mediacorp.sg/image/upload/s--M5HnnGIH--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T030809Z_1_LYNXMPEMBO03K_RTROPTP_3_CRICKET-TEST-ZAF-AUS.JPG?itok=bQ5PWT9m",
    "region": "Asia-Pacific",
    "topic": "Sport",
-   "significance": 6,
-   "published": "2026-12-25T03:08:09+00:00",
+   "significance": 8,
+   "published": "2026-12-25T06:37:03+00:00",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss"
+    },
     {
      "name": "CNA",
      "link": "https://www.channelnewsasia.com/sport/cummins-hazlewood-return-bolster-australia-boxing-day-test-against-new-zealand-6736706"
@@ -1494,7 +1536,7 @@
    ]
   },
   {
-   "id": 54,
+   "id": 56,
    "headline": "Draper won't make injury comeback in Australia",
    "bullets": [],
    "why_it_matters": null,
@@ -1515,7 +1557,7 @@
    ]
   },
   {
-   "id": 55,
+   "id": 57,
    "headline": "Will Eisenkot improve Israel’s souring relationship with the US?",
    "bullets": [],
    "why_it_matters": null,
@@ -1540,7 +1582,7 @@
    ]
   },
   {
-   "id": 56,
+   "id": 58,
    "headline": "Why undertaking and hogging the fast lane are putting UAE motorists in danger",
    "bullets": [],
    "why_it_matters": null,
@@ -1558,7 +1600,7 @@
    ]
   },
   {
-   "id": 57,
+   "id": 59,
    "headline": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
    "bullets": [],
    "why_it_matters": null,
@@ -1583,7 +1625,7 @@
    ]
   },
   {
-   "id": 58,
+   "id": 60,
    "headline": "Alarm at US building new Jerusalem embassy on Palestinian land",
    "bullets": [],
    "why_it_matters": null,
@@ -1604,7 +1646,7 @@
    ]
   },
   {
-   "id": 59,
+   "id": 61,
    "headline": "Cairo tops global pollution ranking as thick haze blankets capital",
    "bullets": [],
    "why_it_matters": null,
@@ -1625,7 +1667,7 @@
    ]
   },
   {
-   "id": 60,
+   "id": 62,
    "headline": "Earthquake of 3.2-magnitude recorded in Abu Dhabi's Al Sila",
    "bullets": [],
    "why_it_matters": null,
@@ -1643,7 +1685,7 @@
    ]
   },
   {
-   "id": 61,
+   "id": 63,
    "headline": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
    "bullets": [],
    "why_it_matters": null,
@@ -1664,7 +1706,7 @@
    ]
   },
   {
-   "id": 62,
+   "id": 64,
    "headline": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
    "bullets": [],
    "why_it_matters": null,
@@ -1685,7 +1727,7 @@
    ]
   },
   {
-   "id": 63,
+   "id": 65,
    "headline": "Lebanon on the brink: On the protests by Hezbollah",
    "bullets": [],
    "why_it_matters": null,
@@ -1714,25 +1756,28 @@
    ]
   },
   {
-   "id": 64,
-   "headline": "Former commander criticises US 'hubris' over Iran war",
+   "id": 66,
+   "headline": "Saudi-led coalition releases footage of alleged airstrikes on Houthi supplies in Taiz",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/AF7CIOT7NNBPJEBXSQXMBGWON4.jpg?auth=f81ac5d707ae0ae4fa45a5016e266640d1f42f08af1a0213541fa2a2c34c4c44&smart=true&width=4928&height=3280",
+   "excerpt": {
+    "text": "Video released day after Yemeni army claimed 140 Houthis were killed and 296 wounded in battles in southwestern province",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
    "region": "Middle East",
    "topic": "Conflict",
-   "significance": 3,
-   "published": "2026-12-25T06:00:01+00:00",
+   "significance": 4,
+   "published": "2026-12-25T06:46:32+00:00",
    "sources": [
     {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-releases-footage-of-alleged-airstrikes-on-houthi-supplies-in-taiz/4170578"
     }
    ]
   },
   {
-   "id": 65,
+   "id": 67,
    "headline": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
    "bullets": [],
    "why_it_matters": null,
@@ -1757,7 +1802,7 @@
    ]
   },
   {
-   "id": 66,
+   "id": 68,
    "headline": "Christmas traditions bring Bethlehem's Manger Square to life",
    "bullets": [],
    "why_it_matters": null,
@@ -1782,7 +1827,7 @@
    ]
   },
   {
-   "id": 67,
+   "id": 69,
    "headline": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
    "bullets": [],
    "why_it_matters": null,
@@ -1815,25 +1860,32 @@
    ]
   },
   {
-   "id": 68,
-   "headline": "Asian football in 2026: Al Nassr end trophy drought, Ronaldo chases 1,000 goals and UAE turn to Dalic",
+   "id": 70,
+   "headline": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/LMIUEZSLWNAD7HULXOZPSXVXTE?auth=44aea880fed4f702531ad8939f3fca5f28e9ed87844da05653528247daf42b48&smart=true&width=3375&height=1898",
+   "excerpt": {
+    "text": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday.",
+    "source": "ESPN"
+   },
+   "image": "https://www.thenationalnews.com/resizer/v2/NXZY3LKAINAYRM6ZSUN33G5T5Q.JPG?auth=10e987b07094a56180423c82ceadcba853f7d858bffcf660f486a65742f701fc&smart=true&width=7539&height=5282",
    "region": "Middle East",
    "topic": "Sport",
-   "significance": 3,
-   "published": "2026-12-25T04:04:00+00:00",
+   "significance": 6,
+   "published": "2026-12-24T22:11:08+00:00",
    "sources": [
     {
+     "name": "ESPN",
+     "link": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup"
+    },
+    {
      "name": "The National",
-     "link": "https://www.thenationalnews.com/sport/football/2026/12/25/asian-football-in-2026-al-nassr-end-trophy-drought-ronaldo-chases-1000-goals-and-uae-turn-to-dalic/"
+     "link": "https://www.thenationalnews.com/sport/2026/12/24/cristiano-ronaldo-saudi-super-cup/"
     }
    ]
   },
   {
-   "id": 69,
+   "id": 71,
    "headline": "Catherine Pollard sworn in caretaker UN secretary-general",
    "bullets": [],
    "why_it_matters": null,
@@ -1874,7 +1926,7 @@
    ]
   },
   {
-   "id": 70,
+   "id": 72,
    "headline": "Nigeria: Nigerian Court Upholds Annulment of Opposition Figure Atiku's Presidential Nomination",
    "bullets": [],
    "why_it_matters": null,
@@ -1903,28 +1955,7 @@
    ]
   },
   {
-   "id": 71,
-   "headline": "Nigeria Adds Face Checks to Domestic Flights",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "From 1 January 2027 Nigerian airlines may not board passengers who skip the new V-PASS face check, starting in Lagos and Abuja.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T01:57:54+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/nigeria-vpass-domestic-flights-id-check-january-2027/"
-    }
-   ]
-  },
-  {
-   "id": 72,
+   "id": 73,
    "headline": "Tinubu approves cheaper air travel for corps members after Imo kidnapping",
    "bullets": [],
    "why_it_matters": null,
@@ -1945,20 +1976,45 @@
    ]
   },
   {
-   "id": 73,
-   "headline": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+   "id": 74,
+   "headline": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
-    "source": "Al Jazeera"
+    "text": "What can Africa learn from Latin America in its quest for economic resilience and in the Sahel, Mauritania is fighting desertification and rebuilding livelihoods by restoring degraded farmland.",
+    "source": "Africanews"
+   },
+   "image": "https://images.euronews.com/articles/stories/10/02/85/79/640x360_cmsv2_0a8972e3-8077-5fd8-b931-4c18defeae38-10028579.jpg?1796898577",
+   "region": "Africa",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-24T17:12:17+00:00",
+   "sources": [
+    {
+     "name": "Africanews",
+     "link": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "headline": "Floods kill 115 in DR Congo, 12 remain missing",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "More than 5,600 households affected after 4 days of heavy rains in capital",
+    "source": "Anadolu Agency"
    },
    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
    "region": "Africa",
    "topic": "Environment",
-   "significance": 6,
-   "published": "2026-12-25T03:31:33+00:00",
+   "significance": 8,
+   "published": "2026-12-25T07:05:46+00:00",
    "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/africa/floods-kill-115-in-dr-congo-12-remain-missing/4170593"
+    },
     {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss"
@@ -1970,7 +2026,7 @@
    ]
   },
   {
-   "id": 74,
+   "id": 76,
    "headline": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
    "bullets": [],
    "why_it_matters": null,
@@ -1991,7 +2047,7 @@
    ]
   },
   {
-   "id": 75,
+   "id": 77,
    "headline": "Healthcare workers and patients fleeing fighting in DRC's South Kivu",
    "bullets": [],
    "why_it_matters": null,
@@ -2012,7 +2068,7 @@
    ]
   },
   {
-   "id": 76,
+   "id": 78,
    "headline": "AI-generated newspaper front pages fuel disinformation ahead of Nigerian election",
    "bullets": [],
    "why_it_matters": null,
@@ -2033,7 +2089,7 @@
    ]
   },
   {
-   "id": 77,
+   "id": 79,
    "headline": "At least 115 people killed in Congo during days of flooding in Kinshasa",
    "bullets": [],
    "why_it_matters": null,
@@ -2058,7 +2114,7 @@
    ]
   },
   {
-   "id": 78,
+   "id": 80,
    "headline": "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
    "bullets": [],
    "why_it_matters": null,
@@ -2083,7 +2139,7 @@
    ]
   },
   {
-   "id": 79,
+   "id": 81,
    "headline": "South Africa: Families left homeless in Cape Town ahead of Christmas",
    "bullets": [],
    "why_it_matters": null,
@@ -2108,7 +2164,7 @@
    ]
   },
   {
-   "id": 80,
+   "id": 82,
    "headline": "South Africa: J. Cole's R100m Concert Boom Reveals SA's Live-Music Gap Crippling Mega Tours",
    "bullets": [],
    "why_it_matters": null,
@@ -2133,20 +2189,24 @@
    ]
   },
   {
-   "id": 81,
-   "headline": "Six dead after lightning strikes South Africa football tournament",
+   "id": 83,
+   "headline": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa, municipal officials said Thursday.",
-    "source": "Africanews"
+    "text": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.",
+    "source": "ESPN"
    },
    "image": "https://images.euronews.com/articles/stories/10/04/77/95/640x360_cmsv2_984e4ba6-777e-5130-99df-740718851f2f-10047795.jpg?1798130747",
    "region": "Africa",
    "topic": "Sport",
-   "significance": 6,
-   "published": "2026-12-24T19:10:52+00:00",
+   "significance": 8,
+   "published": "2026-12-24T22:11:08+00:00",
    "sources": [
+    {
+     "name": "ESPN",
+     "link": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa"
+    },
     {
      "name": "Africanews",
      "link": "http://www.africanews.com/2026/12/24/six-dead-after-lightning-strikes-south-africa-football-tournament/"
@@ -2158,7 +2218,7 @@
    ]
   },
   {
-   "id": 82,
+   "id": 84,
    "headline": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
    "bullets": [],
    "why_it_matters": null,
@@ -2183,95 +2243,7 @@
    ]
   },
   {
-   "id": 83,
-   "headline": "2 tankers collide off South Korea's southwestern coast",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Collision results in heavy oil spill into sea, no injuries reported",
-    "source": "Anadolu Agency"
-   },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122500970005400_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 6,
-   "published": "2026-12-25T03:30:33+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/asia-pacific/2-tankers-collide-off-south-koreas-southwestern-coast/4170534"
-    },
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261225001200315"
-    }
-   ]
-  },
-  {
-   "id": 84,
-   "headline": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to S...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/photo/cms/2016/10/30/01/C0A8CA3C0000015812C81E040004F60D_P2.jpeg",
-   "region": "Asia-Pacific",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-25T06:29:59+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261225002200315"
-    }
-   ]
-  },
-  {
    "id": 85,
-   "headline": "Today in Korean history",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Dec. 26",
-    "source": "Yonhap"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T05:00:00+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261225001300320"
-    }
-   ]
-  },
-  {
-   "id": 86,
-   "headline": "'Tender Gaze' brings together candid self-portraits of 72 artists",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "JEJU, South Korea, Dec. 25 (Yonhap) -- As British painter Celia Paul was quoted ...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224008400315_03_i_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T01:00:01+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261224008400315"
-    }
-   ]
-  },
-  {
-   "id": 87,
    "headline": "China and US agree to extend trade truce by six months",
    "bullets": [],
    "why_it_matters": null,
@@ -2308,28 +2280,7 @@
    ]
   },
   {
-   "id": 88,
-   "headline": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "An arrest and an extradition advanced the long, slow battle against a network whose alleged mastermind remains out of reach.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-92699680",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T03:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 89,
+   "id": 86,
    "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
    "bullets": [],
    "why_it_matters": null,
@@ -2350,7 +2301,28 @@
    ]
   },
   {
-   "id": 90,
+   "id": 87,
+   "headline": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators.",
+    "source": "NPR"
+   },
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
+    }
+   ]
+  },
+  {
+   "id": 88,
    "headline": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
    "bullets": [],
    "why_it_matters": null,
@@ -2371,53 +2343,221 @@
    ]
   },
   {
-   "id": 91,
-   "headline": "Holiday parties are on the decline in the US",
+   "id": 89,
+   "headline": "India and Pakistan close 2026 with old rows, new accusations",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Fewer than a fifth of Americans had either hosted or planned to host a holiday party, confirming a long-term trend of increasingly smaller social circles in the US.",
-    "source": "Semafor"
+    "text": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
+    "source": "DW"
    },
-   "image": "https://img.semafor.com/a9eda7d8ae65f2ad6e90ce6d746c80deafde0917-5608x3739.jpg",
-   "region": "North America",
+   "image": null,
+   "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-24T22:34:44+00:00",
+   "published": "2026-12-24T12:56:00+00:00",
    "sources": [
     {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/12/24/2026/holiday-hosting-on-the-decline-in-the-us"
+     "name": "DW",
+     "link": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "headline": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
+    "source": "DW"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T12:55:00+00:00",
+   "sources": [
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "headline": "Why are Iran's top universities slipping in the rankings?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
+    "source": "DW"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T12:47:00+00:00",
+   "sources": [
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-xml-mrss"
     }
    ]
   },
   {
    "id": 92,
-   "headline": "Imperial Brands warms to takeover bid by Altria Group and Japan Tobacco",
+   "headline": "Falkland Islands’ dispute, a barometer of Anglo American relations",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The British company said a Christmas Eve \"put up or shut up\" deadline for a firm offer was extended to Jan. 15, to allow time for a deal to be struck.",
-    "source": "The Japan Times"
+    "text": "By Michelle D. Paranzino, Director, Latin America Studies Group; Associate Professor of Strategy & Policy, - U.S.",
+    "source": "MercoPress"
    },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581074.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 6,
-   "published": "2026-12-25T01:39:00+00:00",
+   "image": "https://en.mercopress.com/data/cache/noticias/112546/100x80/regan-thtcher.jpg",
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T06:45:00+00:00",
    "sources": [
     {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/"
-    },
-    {
-     "name": "Nikkei Asia",
-     "link": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria"
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/25/falkland-islands-dispute-a-barometer-of-anglo-american-relations?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ]
   },
   {
    "id": 93,
+   "headline": "Kicillof and Milei in statistical tie ahead of 2027, Zentrix poll finds",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A Zentrix Consultora poll shows Buenos Aires Governor Axel Kicillof and President Javier Milei in a statistical tie for 2027.",
+    "source": "MercoPress"
+   },
+   "image": "https://en.mercopress.com/data/cache/noticias/112544/100x80/milei-kicilof.jpg",
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/24/kicillof-and-milei-in-statistical-tie-ahead-of-2027-zentrix-poll-finds?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "headline": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz.",
+    "source": "MercoPress"
+   },
+   "image": "https://en.mercopress.com/data/cache/noticias/112539/100x80/bolivia.jpg",
+   "region": "Latin America",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-24T15:44:00+00:00",
+   "sources": [
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "headline": "2 tankers collide off South Korea's southwestern coast",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Collision results in heavy oil spill into sea, no injuries reported",
+    "source": "Anadolu Agency"
+   },
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122500970005400_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 6,
+   "published": "2026-12-25T03:30:33+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/asia-pacific/2-tankers-collide-off-south-koreas-southwestern-coast/4170534"
+    },
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261225001200315"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "headline": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to S...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/photo/cms/2016/10/30/01/C0A8CA3C0000015812C81E040004F60D_P2.jpeg",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T06:29:59+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261225002200315"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "headline": "Today in Korean history",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Dec. 26",
+    "source": "Yonhap"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T05:00:00+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261225001300320"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "headline": "'Tender Gaze' brings together candid self-portraits of 72 artists",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "JEJU, South Korea, Dec. 25 (Yonhap) -- As British painter Celia Paul was quoted ...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224008400315_03_i_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T01:00:01+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261224008400315"
+    }
+   ]
+  },
+  {
+   "id": 99,
    "headline": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -2442,7 +2582,53 @@
    ]
   },
   {
-   "id": 94,
+   "id": 100,
+   "headline": "Holiday parties are on the decline in the US",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Fewer than a fifth of Americans had either hosted or planned to host a holiday party, confirming a long-term trend of increasingly smaller social circles in the US.",
+    "source": "Semafor"
+   },
+   "image": "https://img.semafor.com/a9eda7d8ae65f2ad6e90ce6d746c80deafde0917-5608x3739.jpg",
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T22:34:44+00:00",
+   "sources": [
+    {
+     "name": "Semafor",
+     "link": "https://www.semafor.com/article/12/24/2026/holiday-hosting-on-the-decline-in-the-us"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "headline": "Imperial Brands warms to takeover bid by Altria Group and Japan Tobacco",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The British company said a Christmas Eve \"put up or shut up\" deadline for a firm offer was extended to Jan. 15, to allow time for a deal to be struck.",
+    "source": "The Japan Times"
+   },
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581074.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 6,
+   "published": "2026-12-25T01:39:00+00:00",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/"
+    },
+    {
+     "name": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria"
+    }
+   ]
+  },
+  {
+   "id": 102,
    "headline": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
    "bullets": [],
    "why_it_matters": null,
@@ -2460,7 +2646,7 @@
    ]
   },
   {
-   "id": 95,
+   "id": 103,
    "headline": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
    "bullets": [],
    "why_it_matters": null,
@@ -2478,7 +2664,7 @@
    ]
   },
   {
-   "id": 96,
+   "id": 104,
    "headline": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -2499,70 +2685,28 @@
    ]
   },
   {
-   "id": 97,
-   "headline": "India and Pakistan close 2026 with old rows, new accusations",
+   "id": 105,
+   "headline": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
-    "source": "DW"
+    "text": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.",
+    "source": "ESPN"
    },
    "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
+   "region": "Global",
+   "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-24T12:56:00+00:00",
+   "published": "2026-12-24T22:11:08+00:00",
    "sources": [
     {
-     "name": "DW",
-     "link": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-xml-mrss"
+     "name": "ESPN",
+     "link": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns"
     }
    ]
   },
   {
-   "id": 98,
-   "headline": "Why Japan's LGBTQ+ campaigners see resistance as progress",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T12:55:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 99,
-   "headline": "Why are Iran's top universities slipping in the rankings?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T12:47:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 100,
+   "id": 106,
    "headline": "As the judiciary votes out the people, By Jibrin Ibrahim",
    "bullets": [],
    "why_it_matters": null,
@@ -2583,7 +2727,7 @@
    ]
   },
   {
-   "id": 101,
+   "id": 107,
    "headline": "Plateau Violence: Displaced families celebrate Christmas away from home",
    "bullets": [],
    "why_it_matters": null,
@@ -2604,7 +2748,7 @@
    ]
   },
   {
-   "id": 102,
+   "id": 108,
    "headline": "Kebbi: A government of big budgets and poor delivery, By Bashir Jelani",
    "bullets": [],
    "why_it_matters": null,
@@ -2625,7 +2769,7 @@
    ]
   },
   {
-   "id": 103,
+   "id": 109,
    "headline": "Nigeria election: What Bloomberg and the pollsters missed, By Azu Ishiekwene",
    "bullets": [],
    "why_it_matters": null,
@@ -2646,7 +2790,28 @@
    ]
   },
   {
-   "id": 104,
+   "id": 110,
+   "headline": "Enrique Piñeyro: ‘Giving money is easy – getting involved is harder’",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Pilot, filmmaker and entrepreneur explains why he founded Solidaire, an NGO that uses private aircraft and ships to deliver humanitarian aid, evacuate refugees and rescue migrants. Leer más",
+    "source": "Buenos Aires Times"
+   },
+   "image": "https://fotos.perfil.com/2026/12/23/trim/540/304/enrique-pineyro-2380157.jpg",
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T03:21:00+00:00",
+   "sources": [
+    {
+     "name": "Buenos Aires Times",
+     "link": "https://www.batimes.com.ar/news/culture/enrique-pineyro-giving-money-is-easy-getting-involved-is-harder.phtml"
+    }
+   ]
+  },
+  {
+   "id": 111,
    "headline": "Maradona's medical team sentenced to up to 10 years over his death",
    "bullets": [],
    "why_it_matters": null,
@@ -2679,70 +2844,7 @@
    ]
   },
   {
-   "id": 105,
-   "headline": "Kicillof and Milei in statistical tie ahead of 2027, Zentrix poll finds",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A Zentrix Consultora poll shows Buenos Aires Governor Axel Kicillof and President Javier Milei in a statistical tie for 2027.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112544/100x80/milei-kicilof.jpg",
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T16:00:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/24/kicillof-and-milei-in-statistical-tie-ahead-of-2027-zentrix-poll-finds?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 106,
-   "headline": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112539/100x80/bolivia.jpg",
-   "region": "Latin America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-24T15:44:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 107,
-   "headline": "Opposition Crowd Occupies Nigerian Courtroom",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Supporters of a Nigerian opposition party entered a federal court in Kano to demand the judgment that removed their ticket, and security agents cleared them.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T23:53:52+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/kwankwaso-son-supporters-kano-court-ndc-judgment/"
-    }
-   ]
-  },
-  {
-   "id": 108,
+   "id": 112,
    "headline": "China shares lab findings on MERS cases: WHO",
    "bullets": [],
    "why_it_matters": null,
@@ -2775,7 +2877,7 @@
    ]
   },
   {
-   "id": 109,
+   "id": 113,
    "headline": "CHRISTMAS EVE KILLING: Police follow leads after Shauwn Mkhize’s influencer stepdaughter is murdered in Joburg",
    "bullets": [],
    "why_it_matters": null,
@@ -2796,7 +2898,7 @@
    ]
   },
   {
-   "id": 110,
+   "id": 114,
    "headline": "CHILDREN FROM THE ASHES OP-ED: Holocaust centre should have courage of Jewish hero it honours and speak on Gaza",
    "bullets": [],
    "why_it_matters": null,
@@ -2817,7 +2919,7 @@
    ]
   },
   {
-   "id": 111,
+   "id": 115,
    "headline": "Paul knocked out before farcical KSI confrontation",
    "bullets": [],
    "why_it_matters": null,
@@ -2838,7 +2940,7 @@
    ]
   },
   {
-   "id": 112,
+   "id": 116,
    "headline": "Briton Cameron outpoints Mayer in enthralling title rematch",
    "bullets": [],
    "why_it_matters": null,
@@ -2859,7 +2961,7 @@
    ]
   },
   {
-   "id": 113,
+   "id": 117,
    "headline": "MND Local San Miguel de Allende: New Costco, highway and airport projects advance",
    "bullets": [],
    "why_it_matters": null,
@@ -2880,7 +2982,7 @@
    ]
   },
   {
-   "id": 114,
+   "id": 118,
    "headline": "Interoceanic Train will reopen to passengers in mid-2027, Sheinbaum says",
    "bullets": [],
    "why_it_matters": null,
@@ -2901,7 +3003,7 @@
    ]
   },
   {
-   "id": 115,
+   "id": 119,
    "headline": "Oaxaca’s humble radish gets its big Christmas moment",
    "bullets": [],
    "why_it_matters": null,
@@ -2922,7 +3024,7 @@
    ]
   },
   {
-   "id": 116,
+   "id": 120,
    "headline": "Mexico in Numbers: The rising cost of Christmas dinner",
    "bullets": [],
    "why_it_matters": null,
@@ -2943,7 +3045,7 @@
    ]
   },
   {
-   "id": 117,
+   "id": 121,
    "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
    "bullets": [],
    "why_it_matters": null,
@@ -2968,7 +3070,7 @@
    ]
   },
   {
-   "id": 118,
+   "id": 122,
    "headline": "In south Lebanon, Santa arrives in a tank",
    "bullets": [],
    "why_it_matters": null,
@@ -2989,7 +3091,7 @@
    ]
   },
   {
-   "id": 119,
+   "id": 123,
    "headline": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
    "bullets": [],
    "why_it_matters": null,
@@ -3010,7 +3112,7 @@
    ]
   },
   {
-   "id": 120,
+   "id": 124,
    "headline": "China has an anaconda strategy for unifying with Taiwan",
    "bullets": [],
    "why_it_matters": null,
@@ -3031,7 +3133,7 @@
    ]
   },
   {
-   "id": 121,
+   "id": 125,
    "headline": "Cartoon: Silent night?",
    "bullets": [],
    "why_it_matters": null,
@@ -3052,7 +3154,7 @@
    ]
   },
   {
-   "id": 122,
+   "id": 126,
    "headline": "Why China loves “Turandot”, an opera that paints it as barbaric",
    "bullets": [],
    "why_it_matters": null,
@@ -3073,7 +3175,7 @@
    ]
   },
   {
-   "id": 123,
+   "id": 127,
    "headline": "Harry Potter and the economist's nightmare",
    "bullets": [],
    "why_it_matters": null,
@@ -3094,7 +3196,7 @@
    ]
   },
   {
-   "id": 124,
+   "id": 128,
    "headline": "Why Britons pull Christmas crackers",
    "bullets": [],
    "why_it_matters": null,
@@ -3115,7 +3217,7 @@
    ]
   },
   {
-   "id": 125,
+   "id": 129,
    "headline": "The Senate's new Instagram celebrities",
    "bullets": [],
    "why_it_matters": null,
@@ -3136,7 +3238,7 @@
    ]
   },
   {
-   "id": 126,
+   "id": 130,
    "headline": "Superintelligence is here, and we're not ready",
    "bullets": [],
    "why_it_matters": null,
@@ -3157,7 +3259,7 @@
    ]
   },
   {
-   "id": 127,
+   "id": 131,
    "headline": "Santa's new helpers: Robots, AI and autonomous trucks",
    "bullets": [],
    "why_it_matters": null,
@@ -3178,7 +3280,7 @@
    ]
   },
   {
-   "id": 128,
+   "id": 132,
    "headline": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
    "bullets": [],
    "why_it_matters": null,
@@ -3207,7 +3309,7 @@
    ]
   },
   {
-   "id": 129,
+   "id": 133,
    "headline": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
    "bullets": [],
    "why_it_matters": null,
@@ -3228,7 +3330,7 @@
    ]
   },
   {
-   "id": 130,
+   "id": 134,
    "headline": "Gift for a US reporter: The inside scoop on Ukraine’s Christmas Eve special",
    "bullets": [],
    "why_it_matters": null,
@@ -3249,7 +3351,7 @@
    ]
   },
   {
-   "id": 131,
+   "id": 135,
    "headline": "In southeastern Turkey, dengbêj singers give voice to Kurdish history",
    "bullets": [],
    "why_it_matters": null,
@@ -3270,7 +3372,7 @@
    ]
   },
   {
-   "id": 132,
+   "id": 136,
    "headline": "Austria has been neutral for 70 years. Russia is forcing a rethink.",
    "bullets": [],
    "why_it_matters": null,
@@ -3291,7 +3393,32 @@
    ]
   },
   {
-   "id": 133,
+   "id": 137,
+   "headline": "Australia's Sydney shivers through coldest Christmas in years",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A rare summer chill swept through Sydney, after Christmas Eve rain and a coastal low pressure system made 17°C feel like 13°C.",
+    "source": "CNA"
+   },
+   "image": "https://dam.mediacorp.sg/image/upload/s--oro9fRRb--/c_crop,h_449,w_799,x_1,y_42/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-25T001415Z_1_LYNXMPEMBO00H_RTROPTP_3_AUSTRALIA-WEATHER.JPG?itok=sdFSiQF-",
+   "region": "Asia-Pacific",
+   "topic": "Culture",
+   "significance": 6,
+   "published": "2026-12-25T06:55:00+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631"
+    },
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years"
+    }
+   ]
+  },
+  {
+   "id": 138,
    "headline": "Libya reopens Tripoli International Airport after more than 12-year closure",
    "bullets": [],
    "why_it_matters": null,
@@ -3316,7 +3443,7 @@
    ]
   },
   {
-   "id": 134,
+   "id": 139,
    "headline": "‘Dunesday’ Boosts Holiday Box Office",
    "bullets": [],
    "why_it_matters": null,
@@ -3341,7 +3468,7 @@
    ]
   },
   {
-   "id": 135,
+   "id": 140,
    "headline": "Iran: Christmas traditions transcend religious boundaries in Tehran",
    "bullets": [],
    "why_it_matters": null,
@@ -3366,7 +3493,7 @@
    ]
   },
   {
-   "id": 136,
+   "id": 141,
    "headline": "Peru: Rescuers search for 60 missing after landslide kills 61",
    "bullets": [],
    "why_it_matters": null,
@@ -3391,32 +3518,7 @@
    ]
   },
   {
-   "id": 137,
-   "headline": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Only two Russian vessels involved in arms transfers have called over the past four months at a port in North Korea that's at the center of the trade.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/580922.jpg",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-24T05:56:00+00:00",
-   "sources": [
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/kim-arms-pipeline-putin/"
-    },
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts"
-    }
-   ]
-  },
-  {
-   "id": 138,
+   "id": 142,
    "headline": "Power shifts: A look back at the elections of 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -3441,70 +3543,133 @@
    ]
   },
   {
-   "id": 139,
-   "headline": "China pledges to accelerate government spending in 2027 to bolster economic growth",
+   "id": 143,
+   "headline": "Christmas has religious, secular significance, should not be boycotted: Bengal FM",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Beijing vows to boost household consumption, private investment and infrastructure spending while tackling local government debt",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T06:34:49+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/economy/china-pledges-to-accelerate-government-spending-in-2027-to-bolster-economic-growth/4170568"
-    }
-   ]
-  },
-  {
-   "id": 140,
-   "headline": "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case",
+    "text": "His remarks came amid growing concerns within the Christian community over alleged attempts by right-wing groups to impose restrictions on Christmas celebrations",
     "source": "The Hindu"
    },
-   "image": "https://th-i.thgim.com/public/incoming/5kvxq3/article71855771.ece/alternates/LANDSCAPE_1200/iStock-2009359107.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T06:34:34+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/uttar-pradesh/former-bjp-mla-11-other-hindu-activists-acquitted-in-2006-muzaffarnagar-vandalism-case/article71855763.ece"
-    }
-   ]
-  },
-  {
-   "id": 141,
-   "headline": "Chinese Princeton student freed; Christmas in Hong Kong: SCMP’s 7 highlights",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1.",
-    "source": "South China Morning Post"
-   },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/55f3212e-69ba-47e5-86bf-886388be8934_94b140d9.jpg?itok=gsuO4tSC&v=1798179954",
+   "image": "https://th-i.thgim.com/public/incoming/6awwz6/article71855812.ece/alternates/LANDSCAPE_1200/BJP-Minister-SwG4HGTVL8C.3.jpg.jpg",
    "region": "Asia-Pacific",
    "topic": "Culture",
    "significance": 4,
-   "published": "2026-12-25T06:29:15+00:00",
+   "published": "2026-12-25T07:07:07+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/world/article/3379319/chinese-princeton-student-freed-christmas-hong-kong-scmps-7-highlights"
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/west-bengal/christmas-has-religious-secular-significance-should-not-be-boycotted-bengal-fm/article71855798.ece"
     }
    ]
   },
   {
-   "id": 142,
+   "id": 144,
+   "headline": "Bird diversity linked to greater happiness in Europe, German study finds",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Birdsong has an enormous impact on people's mental wellbeing. A study found that bird diversity and their song affect life satisfaction as much as higher income.",
+    "source": "Euronews"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-25T07:05:48+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "headline": "Russia says it foiled alleged plot targeting high-ranking military official in Moscow",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Federal Security Service claims Ukrainian involvement, Kyiv has not responded",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T07:04:30+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/eurasia/russia-says-it-foiled-alleged-plot-targeting-high-ranking-military-official-in-moscow/4170592"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "headline": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "This week, Citadel Securities CEO Peng Zhao joined prominent finance and technology titans of Chinese descent to back a US$25 million safety fund following the killing of Jacky Liang in New York City.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/5bdffd24-a76d-4751-893c-d1b4fb42ddaf_943cc3b8.jpg?itok=xWeYeA78&v=1798181081",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-25T07:00:11+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "headline": "Iraq’s prime minister says army to be deployed across country",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "This is a breaking news story.",
+    "source": "Al Jazeera"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T06:40:04+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "headline": "Lagos is buzzing with excitement as \"Detty December\" kicks off",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The festivities have helped cement Lagos' reputation as a global entertainment destination, drawing members of the Nigerian diaspora and foreign visitors eager to experience the city's vibrant nightlife and music culture",
+    "source": "Africanews"
+   },
+   "image": "https://images.euronews.com/articles/stories/10/04/72/39/640x360_cmsv2_a769ba5d-8fd7-5a7c-b690-04d9d9b15d92-10047239.jpg?1798105905",
+   "region": "Africa",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T06:26:04+00:00",
+   "sources": [
+    {
+     "name": "Africanews",
+     "link": "http://www.africanews.com/2026/12/25/lagos-is-buzzing-with-excitement-as-detty-december-kicks-off/"
+    }
+   ]
+  },
+  {
+   "id": 149,
    "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
    "bullets": [],
    "why_it_matters": null,
@@ -3525,28 +3690,49 @@
    ]
   },
   {
-   "id": 143,
-   "headline": "Moment building collapses in Egypt’s Assiut governorate",
+   "id": 150,
+   "headline": "Mexico Picks 12 Clean Power Plants, US$3.5B",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
-    "source": "Al Jazeera"
+    "text": "Mexico's state utility picked 12 solar and wind projects worth US$3.5 billion, and INEGI said unemployment eased to 2.8% in November from 3.0%.",
+    "source": "The Rio Times"
    },
    "image": null,
-   "region": "Middle East",
-   "topic": "Politics",
+   "region": "Latin America",
+   "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-25T06:17:18+00:00",
+   "published": "2026-12-25T06:18:00+00:00",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss"
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/the-big-read-mexico-25-december-2026/"
     }
    ]
   },
   {
-   "id": 144,
+   "id": 151,
+   "headline": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-25T06:14:39+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+    }
+   ]
+  },
+  {
+   "id": 152,
    "headline": "Government group mulls hundreds of hours of education for those moving to Japan",
    "bullets": [],
    "why_it_matters": null,
@@ -3567,28 +3753,7 @@
    ]
   },
   {
-   "id": 145,
-   "headline": "Lighting a fire this Christmas? These simple steps could help everyone breathe a little easier",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "As European cities tighten restrictions on wood-burning fireplaces, a few simple steps can help curb the environmental impact of a favourite Christmas tradition.",
-    "source": "Euronews"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T06:02:52+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/25/lighting-a-fire-this-christmas-these-simple-steps-could-help-everyone-breathe-a-little-eas"
-    }
-   ]
-  },
-  {
-   "id": 146,
+   "id": 153,
    "headline": "Most Britons uncomfortable over use of smart glasses, poll finds",
    "bullets": [],
    "why_it_matters": null,
@@ -3609,25 +3774,25 @@
    ]
   },
   {
-   "id": 147,
-   "headline": "President Sheikh Mohamed calls for peace in Christmas greeting",
+   "id": 154,
+   "headline": "Former commander criticises US 'hubris' over Iran war",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/2J454FMLJJB5FGDIVS7UQUYHOA.jpg?auth=7a98a5e8c01f8033d30ba66b740744ce53b6db2645fa0a77e1290a800d6a2818&smart=true&width=1856&height=1044",
+   "image": "https://www.thenationalnews.com/resizer/v2/AF7CIOT7NNBPJEBXSQXMBGWON4.jpg?auth=f81ac5d707ae0ae4fa45a5016e266640d1f42f08af1a0213541fa2a2c34c4c44&smart=true&width=4928&height=3280",
    "region": "Middle East",
-   "topic": "Culture",
+   "topic": "Conflict",
    "significance": 3,
-   "published": "2026-12-25T05:52:49+00:00",
+   "published": "2026-12-25T06:00:01+00:00",
    "sources": [
     {
      "name": "The National",
-     "link": "https://www.thenationalnews.com/news/uae/2026/12/25/president-sheikh-mohamed-calls-for-peace-in-christmas-greeting/"
+     "link": "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/"
     }
    ]
   },
   {
-   "id": 148,
+   "id": 155,
    "headline": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
    "bullets": [],
    "why_it_matters": null,
@@ -3648,28 +3813,7 @@
    ]
   },
   {
-   "id": 149,
-   "headline": "Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/72f8a43530f16fed0e01bf5ffb4d8309?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T05:47:37+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642"
-    }
-   ]
-  },
-  {
-   "id": 150,
+   "id": 156,
    "headline": "EQT-backed AI services firm Straive files for IPO in India",
    "bullets": [],
    "why_it_matters": null,
@@ -3687,7 +3831,7 @@
    ]
   },
   {
-   "id": 151,
+   "id": 157,
    "headline": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
    "bullets": [],
    "why_it_matters": null,
@@ -3708,7 +3852,7 @@
    ]
   },
   {
-   "id": 152,
+   "id": 158,
    "headline": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
    "bullets": [],
    "why_it_matters": null,
@@ -3729,7 +3873,7 @@
    ]
   },
   {
-   "id": 153,
+   "id": 159,
    "headline": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
    "bullets": [],
    "why_it_matters": null,
@@ -3750,7 +3894,7 @@
    ]
   },
   {
-   "id": 154,
+   "id": 160,
    "headline": "There’s a reason we return to old films at Christmas",
    "bullets": [],
    "why_it_matters": null,
@@ -3771,7 +3915,7 @@
    ]
   },
   {
-   "id": 155,
+   "id": 161,
    "headline": "Being a correspondent in Jerusalem: 'A journalist shouldn't feel this way'",
    "bullets": [],
    "why_it_matters": null,
@@ -3792,7 +3936,7 @@
    ]
   },
   {
-   "id": 156,
+   "id": 162,
    "headline": "Bank of India Halts Fund Transfers After Suspected Data Breach",
    "bullets": [],
    "why_it_matters": null,
@@ -3813,28 +3957,28 @@
    ]
   },
   {
-   "id": 157,
-   "headline": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+   "id": 163,
+   "headline": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Tehran uses public hangings, threats and forced confessions to stamp out opposition and prevent another uprising.",
+    "text": "An arrest and an extradition advanced the long, slow battle against a network whose alleged mastermind remains out of reach.",
     "source": "The Wall Street Journal"
    },
-   "image": "https://images.wsj.net/im-89336048",
-   "region": "Middle East",
-   "topic": "Conflict",
+   "image": "https://images.wsj.net/im-92699680",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-25T02:00:00+00:00",
+   "published": "2026-12-25T03:00:00+00:00",
    "sources": [
     {
      "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews"
+     "link": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b?mod=rss_worldnews"
     }
    ]
   },
   {
-   "id": 158,
+   "id": 164,
    "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "bullets": [],
    "why_it_matters": null,
@@ -3855,7 +3999,7 @@
    ]
   },
   {
-   "id": 159,
+   "id": 165,
    "headline": "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
    "bullets": [],
    "why_it_matters": null,
@@ -3876,7 +4020,7 @@
    ]
   },
   {
-   "id": 160,
+   "id": 166,
    "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
    "bullets": [],
    "why_it_matters": null,
@@ -3897,7 +4041,7 @@
    ]
   },
   {
-   "id": 161,
+   "id": 167,
    "headline": "The Nairobi roundabout home to 50 churches",
    "bullets": [],
    "why_it_matters": null,
@@ -3918,7 +4062,7 @@
    ]
   },
   {
-   "id": 162,
+   "id": 168,
    "headline": "Why the world's seemingly unshakeable powers may be more fragile than they look",
    "bullets": [],
    "why_it_matters": null,
@@ -3939,28 +4083,7 @@
    ]
   },
   {
-   "id": 163,
-   "headline": "Ruling Party Local Leader Shot Dead in Ghana",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A ruling-party chairman was shot dead on his way home from his farm near Tatale, and rival family lines then traded gunfire, leaving two more people dead.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T23:53:40+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/sangban-tatale-ndc-chairman-killed-chieftaincy-violence/"
-    }
-   ]
-  },
-  {
-   "id": 164,
+   "id": 169,
    "headline": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
    "bullets": [],
    "why_it_matters": null,
@@ -3981,7 +4104,7 @@
    ]
   },
   {
-   "id": 165,
+   "id": 170,
    "headline": "Abiodun urges compassion, love, modesty at Christmas",
    "bullets": [],
    "why_it_matters": null,
@@ -4002,7 +4125,7 @@
    ]
   },
   {
-   "id": 166,
+   "id": 171,
    "headline": "No turkey and a dip in the hot tub - living off-grid over the festive season",
    "bullets": [],
    "why_it_matters": null,
@@ -4023,7 +4146,7 @@
    ]
   },
   {
-   "id": 167,
+   "id": 172,
    "headline": "Russia unveils monument marking N. Korean troops' participation in war with Ukraine: KCNA",
    "bullets": [],
    "why_it_matters": null,
@@ -4044,7 +4167,7 @@
    ]
   },
   {
-   "id": 168,
+   "id": 173,
    "headline": "OpenAI says its model helped solve another major math problem",
    "bullets": [],
    "why_it_matters": null,
@@ -4065,7 +4188,28 @@
    ]
   },
   {
-   "id": 169,
+   "id": 174,
+   "headline": "Pochettino demands 'warriors' in Man United January transfer push",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+    "source": "ESPN"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-24T22:11:08+00:00",
+   "sources": [
+    {
+     "name": "ESPN",
+     "link": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+    }
+   ]
+  },
+  {
+   "id": 175,
    "headline": "Why are tensions high between the US and Cuba right now?",
    "bullets": [],
    "why_it_matters": null,
@@ -4086,7 +4230,7 @@
    ]
   },
   {
-   "id": 170,
+   "id": 176,
    "headline": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
    "bullets": [],
    "why_it_matters": null,
@@ -4104,7 +4248,7 @@
    ]
   },
   {
-   "id": 171,
+   "id": 177,
    "headline": "Arsenal back in for Vinicius Jr - Friday's gossip",
    "bullets": [],
    "why_it_matters": null,
@@ -4125,28 +4269,7 @@
    ]
   },
   {
-   "id": 172,
-   "headline": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "At least 30 civilians, including women and children, were killed on Monday by unidentified \"armed men\" in a village in eastern Burkina Faso, local sources said on Thursday.",
-    "source": "Africanews"
-   },
-   "image": "https://images.euronews.com/articles/stories/10/04/77/74/640x360_cmsv2_2b5f1e7b-a778-507a-a5bb-f52fe537457a-10047774.jpg?1798128524",
-   "region": "Africa",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T18:52:50+00:00",
-   "sources": [
-    {
-     "name": "Africanews",
-     "link": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
-    }
-   ]
-  },
-  {
-   "id": 173,
+   "id": 178,
    "headline": "Jalisco drops charges against novelist accused of inspiring a murder after outcry",
    "bullets": [],
    "why_it_matters": null,
@@ -4167,7 +4290,7 @@
    ]
   },
   {
-   "id": 174,
+   "id": 179,
    "headline": "Christmas: What do Ukrainians and Russians think about the truce?",
    "bullets": [],
    "why_it_matters": null,
@@ -4188,7 +4311,7 @@
    ]
   },
   {
-   "id": 175,
+   "id": 180,
    "headline": "Chile: Thousands protest in Santiago against Anglo American over Mapocho river pollution",
    "bullets": [],
    "why_it_matters": null,
@@ -4209,7 +4332,7 @@
    ]
   },
   {
-   "id": 176,
+   "id": 181,
    "headline": "Zimbabweans face renewed xenophobic attacks in South Africa",
    "bullets": [],
    "why_it_matters": null,
@@ -4230,7 +4353,7 @@
    ]
   },
   {
-   "id": 177,
+   "id": 182,
    "headline": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
    "bullets": [],
    "why_it_matters": null,
@@ -4251,7 +4374,7 @@
    ]
   },
   {
-   "id": 178,
+   "id": 183,
    "headline": "Tanzania: Tanzania's Tourism Industry Prepares for a Cashless Future As Payment Rules Take Effect",
    "bullets": [],
    "why_it_matters": null,
@@ -4272,7 +4395,7 @@
    ]
   },
   {
-   "id": 179,
+   "id": 184,
    "headline": "Tanzania: El Niño Is Still Here, Stop Taking Chances",
    "bullets": [],
    "why_it_matters": null,
@@ -4293,7 +4416,7 @@
    ]
   },
   {
-   "id": 180,
+   "id": 185,
    "headline": "Tanzania: Tanzania, China Advance Their Cultural Ties Through Arts, Music and Traditional Cuisine",
    "bullets": [],
    "why_it_matters": null,
@@ -4314,7 +4437,7 @@
    ]
   },
   {
-   "id": 181,
+   "id": 186,
    "headline": "IN THEIR OWN WORDS: She named her cancer Rabaki and told him to leave: readers share their stories",
    "bullets": [],
    "why_it_matters": null,
@@ -4335,7 +4458,7 @@
    ]
   },
   {
-   "id": 182,
+   "id": 187,
    "headline": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
    "bullets": [],
    "why_it_matters": null,
@@ -4356,1009 +4479,7 @@
    ]
   },
   {
-   "id": 183,
-   "headline": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators.",
-    "source": "NPR"
-   },
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T10:00:00+00:00",
-   "sources": [
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
-    }
-   ]
-  },
-  {
-   "id": 184,
-   "headline": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The United Nations on Wednesday warned that about 340,000 people in Haiti need \"urgent assistance\" in the wake of a massive offensive launched against gangs three weeks ago, sparking widespread displacement.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1024/p:16x9/AP26352100284598-1.jpg",
-   "region": "Latin America",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-24T09:34:10+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance"
-    }
-   ]
-  },
-  {
-   "id": 185,
-   "headline": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
-    "source": "CBC News"
-   },
-   "image": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T09:00:00+00:00",
-   "sources": [
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 186,
-   "headline": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T06:01:20+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 187,
-   "headline": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1024/p:16x9/000-C98C8ZQ.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T04:19:44+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
-    }
-   ]
-  },
-  {
    "id": 188,
-   "headline": "Visual investigation: How location data is siphoned in Japan",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 3,
-   "published": null,
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "link": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
-    }
-   ]
-  },
-  {
-   "id": 189,
-   "headline": "Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Total crypto market value climbs 3.45% to $1.8T",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Global",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T06:31:26+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/economy/bitcoin-nears-50-000-in-holiday-rebound-as-oil-prices-slip-tech-fears-ease/4170566"
-    }
-   ]
-  },
-  {
-   "id": 190,
-   "headline": "Another encounter in West Bengal, Kaliganj accident accused shot dead",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "This is the seventh incident of an accused being shot dead in a police encounter since the Bharatiya Janata Party (BJP) government came to power in West Bengal",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/oxv78w/article71855612.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000270A.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T06:32:50+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/west-bengal/bengal-school-van-crash-accused-truck-driver-killed-in-police-encounter/article71855611.ece"
-    }
-   ]
-  },
-  {
-   "id": 191,
-   "headline": "What summer? Sydney shivers through chilliest Christmas in years",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Residents of Australia’s largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain.",
-    "source": "South China Morning Post"
-   },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/e6f286eb-7fe9-4607-a7b2-73415d1c469e_7753852d.jpg?itok=73qqlFh_&v=1798179798",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T06:23:28+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years"
-    }
-   ]
-  },
-  {
-   "id": 192,
-   "headline": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T17:03:38+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
-    }
-   ]
-  },
-  {
-   "id": 193,
-   "headline": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
-    "source": "Al Jazeera"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-25T05:28:55+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": 194,
-   "headline": "C.J. Stroud throws late touchdown pass to help Texans sink Eagles",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Neither offense clicked in the midst of a major winter storm as the teams combined for 17 punts before Marvin Harrison Jr. made a touchdown reception with 46 seconds left.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581130.JPG",
-   "region": "Asia-Pacific",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-25T05:46:00+00:00",
-   "sources": [
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/sports/2026/12/25/more-sports/texans-beat-eagles-nfl/"
-    }
-   ]
-  },
-  {
-   "id": 195,
-   "headline": "Family dinners may curb teen drinking — unless parents get drunk in front of them",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Having dinners together with the family can be beneficial for preventing teen drinking, unless parents get drunk during them.",
-    "source": "Euronews"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T05:46:06+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/25/family-dinners-may-curb-teen-drinking-unless-parents-get-drunk-in-front-of-them"
-    }
-   ]
-  },
-  {
-   "id": 196,
-   "headline": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/de6401ede9c4b837424b52caea231b1503235cb4/337_0_3373_2699/master/3373.jpg?width=700&quality=85&auto=format&fit=max&s=61b799f242ff447f6b97446c567387e5",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T05:24:13+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
-    }
-   ]
-  },
-  {
-   "id": 197,
-   "headline": "Oman tanker attack kills sailors, Hezbollah pauses protests and UAE sets rules for event coverage",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/7XKAJTLWBQK4ZPZXFLBHPDLAPA.jpg?auth=453597ac79d64afafc77a9671755b8ed911cf8afd9bc0b450c2f7dc8c69037c5&smart=true&width=7395&height=4930",
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 3,
-   "published": "2026-12-25T05:52:42+00:00",
-   "sources": [
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/25/oman-tanker-attack-kills-sailors-hezbollah-pauses-protests-and-uae-sets-rules-for-event-coverage/"
-    }
-   ]
-  },
-  {
-   "id": 198,
-   "headline": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Between calls, he used comments to reporters to threaten Tehran: “If they don't behave, they're not gonna be around too long. Terrible thing to say at Christmas time”",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/3el033/article71855688.ece/alternates/LANDSCAPE_1200/2026-12-25T025405Z_126133006_RC2MEPAZSTQ8_RTRMADP_3_USA-TRUMP.JPG",
-   "region": "Middle East",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T05:30:02+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece"
-    }
-   ]
-  },
-  {
-   "id": 199,
-   "headline": "Man drowns at Phillip Island in Christmas Day tragedy",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/6ddad970a6409a9569f1e25cfe548fbf?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T05:03:54+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948"
-    }
-   ]
-  },
-  {
-   "id": 200,
-   "headline": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The 151.7 trillion yen budget underscores Sanae Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
-    "source": "CNA"
-   },
-   "image": "https://dam.mediacorp.sg/image/upload/s--2ncHJDyf--/c_crop,h_1125,w_2000,x_0,y_104/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/22/000_b64996h.jpg?itok=Q2ATu24Y",
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T04:03:00+00:00",
-   "sources": [
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641"
-    }
-   ]
-  },
-  {
-   "id": 201,
-   "headline": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
-    "source": "The New York Times"
-   },
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
-   "region": "Europe",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T05:01:31+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html"
-    }
-   ]
-  },
-  {
-   "id": 202,
-   "headline": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T05:08:12+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow"
-    }
-   ]
-  },
-  {
-   "id": 203,
-   "headline": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=700&quality=85&auto=format&fit=max&s=a41e65ed3e82f83de60d7cae8f0673e1",
-   "region": "Latin America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-24T15:23:55+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
-    }
-   ]
-  },
-  {
-   "id": 204,
-   "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
-    "source": "Financial Times"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-25T05:00:18+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 205,
-   "headline": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Originally from Odesa, 30-year-old photographer Daria Svertilova has been documenting Tuzly Lagoons National Park in southwestern Ukraine since 2024. Her photographs capture the environmental damage the conflict has inflicted on this unique natural sanctuary.",
-    "source": "Le Monde"
-   },
-   "image": "https://img.lemde.fr/2026/12/10/341/0/1500/750/644/322/60/0/25ee9e3_ftp-1-z74m4sylxtlu-455000-3548819.jpg",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-25T02:04:44+00:00",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html"
-    }
-   ]
-  },
-  {
-   "id": 206,
-   "headline": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The Chinese Communist Party’s flagship newspaper sought to rally public resolve against tougher US semiconductor restrictions, arguing that Washington’s efforts to contain Beijing would backfire by spurring domestic innovation while alienating allies.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T03:35:34+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs"
-    }
-   ]
-  },
-  {
-   "id": 207,
-   "headline": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Across the island, there is anxiety, uncertainty and, in some cases, optimism about the prospect of U.S. military action.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-80018340",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-25T01:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 208,
-   "headline": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png",
-   "region": "Global",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-24T22:02:12+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 209,
-   "headline": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "On today’s edition of Balance of Power, Bloomberg Washington Correspondent Joe Mathieu discusses the latest from DC.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T19:52:43+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video"
-    }
-   ]
-  },
-  {
-   "id": 210,
-   "headline": "Australian mainland set for first white Christmas in 20 years",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-24T23:45:25+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 211,
-   "headline": "Ghana's police deploy drones to tackle festive-season pickpockets",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/441f/live/194408f0-ffa2-11f1-ac92-95e673322aa2.png",
-   "region": "Africa",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T14:44:39+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 212,
-   "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T19:53:56+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 213,
-   "headline": "Nigeria Buys 12.26M Tonnes of Food in 2026",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Nigeria imports 12.26 million tonnes of food a year and loses 29 million tonnes after harvest, the finance ministry says, with wheat the widest gap.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-24T23:47:10+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/nigeria-food-imports-12-26-million-tonnes-ministry-update-2026/"
-    }
-   ]
-  },
-  {
-   "id": 214,
-   "headline": "Federal hemp THC ban puts popular products and businesses at risk",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that space.",
-    "source": "PBS NewsHour"
-   },
-   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hemp-1024x768.jpg",
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-24T23:40:51+00:00",
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk"
-    }
-   ]
-  },
-  {
-   "id": 215,
-   "headline": "Christmas: Wike deploys security agencies across FCT area councils",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Mr Wike urged FCT residents to remain law-abiding, security-conscious and cooperative with security authorities by promptly reporting any suspicious activity.",
-    "source": "Premium Times"
-   },
-   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/08/676676867_1480550464117375_269344729488066168_n.jpg?fit=2048%2C1365&ssl=1",
-   "region": "Africa",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-24T21:18:17+00:00",
-   "sources": [
-    {
-     "name": "Premium Times",
-     "link": "https://www.premiumtimesng.com/news/more-news/934630-christmas-wike-deploys-security-agencies-across-fct-area-councils.html"
-    }
-   ]
-  },
-  {
-   "id": 216,
-   "headline": "Demand for cash jumps in Canada after cyber-attack warning",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-   "region": "North America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-24T19:16:27+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 217,
-   "headline": "S. Korea welcomes appointment of caretaker U.N. chief, stresses leadership continuity",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "WASHINGTON, Dec. 24 (Yonhap) -- South Korea has welcomed the appointment of Cath...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225000400315_01_i_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T22:10:46+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261225000400315"
-    }
-   ]
-  },
-  {
-   "id": 218,
-   "headline": "Mental health of young people is improving",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "While some English-speaking countries have reported improvement in rates of mental distress, the evidence for cases of self-harm is less clear.",
-    "source": "Semafor"
-   },
-   "image": "https://img.semafor.com/2cc8294beaa7af138ee849c75d021bfa57fea39f-5212x3475.jpg",
-   "region": "Europe",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-24T22:20:33+00:00",
-   "sources": [
-    {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/12/24/2026/mental-health-of-young-people-is-improving"
-    }
-   ]
-  },
-  {
-   "id": 219,
-   "headline": "AI chatbots abandon sound medical advice when patients push back, study finds",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "When AI chatbots answer health queries, how good are they at sticking to safe medical advice if users don’t like what they hear? A new study found the leading models cave under pressure from patients who disagree with their medical advice, with some reversing their position after only one or two messages of pushback.",
-    "source": "CBC News"
-   },
-   "image": "https://i.cbc.ca/ais/1531be01-587b-47db-9524-e47ef4647134,1798125453589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C180%2C3000%2C1687%29%3B",
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-24T19:00:00+00:00",
-   "sources": [
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 220,
-   "headline": "Ospreys and Scarlets aim to prove who is best in west",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "There will be small piece of history made at St Helen's on 26 December when Ospreys host Scarlets in the first Boxing Day derby at their new Swansea home.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c13a/live/ea681960-fee6-11f1-9f6b-0f12987c0a22.jpg",
-   "region": "Global",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-24T17:22:42+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 221,
-   "headline": "Morocco Zoo Celebrates First-Ever Birth of Endangered Hyacinth Macaw",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The zoo hopes the successful birth will pave the way for further breeding in the coming years.",
-    "source": "Africanews"
-   },
-   "image": "https://images.euronews.com/articles/stories/10/04/63/71/640x360_cmsv2_25389d4c-68e3-5794-b93c-26235c1b7e48-10046371.jpg?1798028878",
-   "region": "Africa",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-24T17:47:12+00:00",
-   "sources": [
-    {
-     "name": "Africanews",
-     "link": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/"
-    }
-   ]
-  },
-  {
-   "id": 222,
-   "headline": "Satirizing Sheinbaum, sargassum and tourism strategy: The best of MND’s El Jalapeño in 2026",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "As 2026 ends, we take a look back at some of our favorite stories of the year — as seen through El Jalapeño's satiric lens.",
-    "source": "Mexico News Daily"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T17:00:29+00:00",
-   "sources": [
-    {
-     "name": "Mexico News Daily",
-     "link": "https://mexiconewsdaily.com/el-jalapeno/best-mnds-el-jalapeno-2026/"
-    }
-   ]
-  },
-  {
-   "id": 223,
-   "headline": "Ukraine: Is there any chance of an extension to the ceasefire?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T17:01:11+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
-    }
-   ]
-  },
-  {
-   "id": 224,
-   "headline": "Chilean cargo ship Danstar, set to reopen Falklands route, carries a debt lien",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Chilean cargo ship Danstar, set to reopen the Falklands route, carries a court-ordered debt lien, though its operator says the voyage is going ahead.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112534/100x80/danstar.jpg",
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-24T15:35:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/24/chilean-cargo-ship-danstar-set-to-reopen-falklands-route-carries-a-debt-lien?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 225,
-   "headline": "France ramps up scheme to give unwanted toys a second life ahead of Christmas",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Around 260 million toys were sold in France last year, making it the second biggest market in Europe after the United Kingdom, but millions of these will lie unused or be thrown away. Now, France is building a system that will give toys – and people – a second chance.",
-    "source": "RFI"
-   },
-   "image": "https://s.rfi.fr/media/display/8caa285a-fe31-11f1-a00e-216aed18483f/w:1024/p:16x9/AFP-20261120-D84D2T3-v2-HighRes-TopshotFranceWasteRecycling.jpg",
-   "region": "Europe",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-24T14:24:40+00:00",
-   "sources": [
-    {
-     "name": "RFI",
-     "link": "https://www.rfi.fr/en/france/20261224-france-ramps-up-scheme-to-give-unwanted-toys-a-second-life-ahead-of-christmas"
-    }
-   ]
-  },
-  {
-   "id": 226,
-   "headline": "Italian authorities say U.S. farm bill allows food identity theft",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Italy’s largest agricultural body blasted the law, which allows U.S. producers to label their food as mortadella, parmesan and other regional names in Europe.",
-    "source": "The Washington Post"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-24T14:15:00+00:00",
-   "sources": [
-    {
-     "name": "The Washington Post",
-     "link": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/"
-    }
-   ]
-  },
-  {
-   "id": 227,
-   "headline": "Tanzania: TPA, DR Congo Traders Explore Ways to Streamline Cargo Handling At Dar Port",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "[Daily News] Dar es Salaam -- THE Tanzania Ports Authority (TPA) has met with traders from the Democratic Republic of Congo (DRC) to discuss ways of improving port services and enhancing the efficiency of handling cargo from the country passing through the Port of Dar es Salaam.",
-    "source": "AllAfrica"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T13:34:21+00:00",
-   "sources": [
-    {
-     "name": "AllAfrica",
-     "link": "https://allafrica.com/stories/202612240500.html"
-    }
-   ]
-  },
-  {
-   "id": 228,
-   "headline": "Uganda: Kabale District Launches Shs84.8m Rehabilitation of Nyakatare Water Scheme",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "[Nile Post] Kabale District Local Government has launched the rehabilitation of the Nyakatare Gravity Flow Scheme in Nyakatare Village, Nyakasharara Parish, Kaharo Sub-county, at a cost of Shs84.8 million.",
-    "source": "AllAfrica"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-24T13:00:31+00:00",
-   "sources": [
-    {
-     "name": "AllAfrica",
-     "link": "https://allafrica.com/stories/202612240472.html"
-    }
-   ]
-  },
-  {
-   "id": 229,
-   "headline": "Rwanda: A Guide to Events, Activities This Festive Season",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "[New Times] From Christmas concerts and family outings to festive dining, lakeside getaways and New Year's Eve celebrations, there is no shortage of ways to enjoy the holiday season in Rwanda.",
-    "source": "AllAfrica"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-24T12:23:24+00:00",
-   "sources": [
-    {
-     "name": "AllAfrica",
-     "link": "https://allafrica.com/stories/202612240396.html"
-    }
-   ]
-  },
-  {
-   "id": 230,
-   "headline": "JACKMAN’S TOP READS: A year full of heart, a personal best, and curtain calls for you",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "There was a chasm of sorts between the stories that started my year and those that ended it. Kind colleagues stepped up to fill in until I could return to work — as an unexpected gym bunny.",
-    "source": "Daily Maverick"
-   },
-   "image": "https://cdn.dailymaverick.co.za/i/hSnt1e7ryN-qC__3vGSztTq4SWA=/800x0/smart/filters:strip_exif()/file/attachments/2986/airfryer-chicken_380344.jpg",
-   "region": "Africa",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-24T10:00:00+00:00",
-   "sources": [
-    {
-     "name": "Daily Maverick",
-     "link": "https://www.dailymaverick.co.za/article/2026-12-24-mind-the-gap-your-food-editors-most-read-stories-of-2026/"
-    }
-   ]
-  },
-  {
-   "id": 231,
    "headline": "Legislation aimed at curbing chip sales to adversaries draws concerns",
    "bullets": [],
    "why_it_matters": null,
@@ -5379,7 +4500,1030 @@
    ]
   },
   {
+   "id": 189,
+   "headline": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The United Nations on Wednesday warned that about 340,000 people in Haiti need \"urgent assistance\" in the wake of a massive offensive launched against gangs three weeks ago, sparking widespread displacement.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/2e9671de-ff7a-11f1-b51b-dda51d11c6f2/w:1024/p:16x9/AP26352100284598-1.jpg",
+   "region": "Latin America",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-24T09:34:10+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance"
+    }
+   ]
+  },
+  {
+   "id": 190,
+   "headline": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
+    "source": "CBC News"
+   },
+   "image": "https://i.cbc.ca/ais/4e32ae00-9b9f-43e3-8e52-a7a3f3bba1e1,1798038711120/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C5070%2C2851%29%3B",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T09:00:00+00:00",
+   "sources": [
+    {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss"
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "headline": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T06:01:20+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "headline": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1024/p:16x9/000-C98C8ZQ.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T04:19:44+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "headline": "Visual investigation: How location data is siphoned in Japan",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 3,
+   "published": null,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "headline": "20,300 police personnel, 2,201 CCTV cameras for Bengaluru New Year; Metro services extended till 3 a.m.",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Metro services to run till 3 am; 2,201 additional CCTV cameras, 112 watchtowers and 41 drones to monitor crowds",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/mjorti/article71855799.ece/alternates/LANDSCAPE_1200/PTI12_10_2026_000374B.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T07:02:18+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/karnataka/20300-police-personnel-2201-cctv-cameras-for-bengaluru-new-year-metro-services-extended-till-3-am/article71855727.ece"
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "headline": "Lighting a fire this Christmas? These simple steps could help everyone breathe a little easier",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "As European cities tighten restrictions on wood-burning fireplaces, a few simple steps can help curb the environmental impact of a favourite Christmas tradition.",
+    "source": "Euronews"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T06:02:52+00:00",
+   "sources": [
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/25/lighting-a-fire-this-christmas-these-simple-steps-could-help-everyone-breathe-a-little-eas"
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "headline": "Japan raises payment for hosting US troops to over $10B",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "New budget includes funding for a new headquarters building for US Forces Japan",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T06:53:22+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/asia-pacific/japan-raises-payment-for-hosting-us-troops-to-over-10b/4170585"
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "headline": "‘Unassailable’: how Thai PM Anutin survived a turbulent first year in power",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A year that began with a barnstorming election win that gave Anutin Charnvirakul his own mandate as prime minister closed out with dismal personal poll ratings for Thailand’s leader.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/05456d80-15b9-44e0-8e5a-28ce02e4f672_4551a0d9.jpg?itok=RpUAC0L3&v=1798172207",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T07:00:07+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/week-asia/people/article/3379307/unassailable-how-thai-pm-anutin-survived-turbulent-first-year-power"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "headline": "Moment building collapses in Egypt’s Assiut governorate",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+    "source": "Al Jazeera"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T06:17:18+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "headline": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "At least 30 civilians, including women and children, were killed on Monday by unidentified \"armed men\" in a village in eastern Burkina Faso, local sources said on Thursday.",
+    "source": "Africanews"
+   },
+   "image": "https://images.euronews.com/articles/stories/10/04/77/74/640x360_cmsv2_2b5f1e7b-a778-507a-a5bb-f52fe537457a-10047774.jpg?1798128524",
+   "region": "Africa",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T18:52:50+00:00",
+   "sources": [
+    {
+     "name": "Africanews",
+     "link": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "headline": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T17:03:38+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "headline": "Cameroon-Born Doumbé Knocks Out Jake Paul",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Cédric Doumbé, born in Douala, stopped Jake Paul in round six in Dubai. Paul's retirement pledge and a possible KSI fight now hang over his career.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-25T06:14:28+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/doumbe-knocks-out-jake-paul-dubai/"
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "headline": "Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/72f8a43530f16fed0e01bf5ffb4d8309?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T05:47:37+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642"
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "headline": "C.J. Stroud throws late touchdown pass to help Texans sink Eagles",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Neither offense clicked in the midst of a major winter storm as the teams combined for 17 punts before Marvin Harrison Jr. made a touchdown reception with 46 seconds left.",
+    "source": "The Japan Times"
+   },
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581130.JPG",
+   "region": "Asia-Pacific",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-25T05:46:00+00:00",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/sports/2026/12/25/more-sports/texans-beat-eagles-nfl/"
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "headline": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police…",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/de6401ede9c4b837424b52caea231b1503235cb4/337_0_3373_2699/master/3373.jpg?width=700&quality=85&auto=format&fit=max&s=61b799f242ff447f6b97446c567387e5",
+   "region": "Asia-Pacific",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T05:24:13+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "headline": "President Sheikh Mohamed calls for peace in Christmas greeting",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/2J454FMLJJB5FGDIVS7UQUYHOA.jpg?auth=7a98a5e8c01f8033d30ba66b740744ce53b6db2645fa0a77e1290a800d6a2818&smart=true&width=1856&height=1044",
+   "region": "Middle East",
+   "topic": "Culture",
+   "significance": 3,
+   "published": "2026-12-25T05:52:49+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/uae/2026/12/25/president-sheikh-mohamed-calls-for-peace-in-christmas-greeting/"
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "headline": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Between calls, he used comments to reporters to threaten Tehran: “If they don't behave, they're not gonna be around too long. Terrible thing to say at Christmas time”",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/3el033/article71855688.ece/alternates/LANDSCAPE_1200/2026-12-25T025405Z_126133006_RC2MEPAZSTQ8_RTRMADP_3_USA-TRUMP.JPG",
+   "region": "Middle East",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T05:30:02+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece"
+    }
+   ]
+  },
+  {
+   "id": 207,
+   "headline": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The 151.7 trillion yen budget underscores Sanae Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.",
+    "source": "CNA"
+   },
+   "image": "https://dam.mediacorp.sg/image/upload/s--2ncHJDyf--/c_crop,h_1125,w_2000,x_0,y_104/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/22/000_b64996h.jpg?itok=Q2ATu24Y",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-25T04:03:00+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641"
+    }
+   ]
+  },
+  {
+   "id": 208,
+   "headline": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+    "source": "The New York Times"
+   },
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
+   "region": "Europe",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T05:01:31+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html"
+    }
+   ]
+  },
+  {
+   "id": 209,
+   "headline": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-25T05:08:12+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow"
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "headline": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=700&quality=85&auto=format&fit=max&s=a41e65ed3e82f83de60d7cae8f0673e1",
+   "region": "Latin America",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-24T15:23:55+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+    "source": "Financial Times"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T05:00:18+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "headline": "Inside Ukraine's Tuzly Lagoons National Park, where nature bears the scars of war",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Originally from Odesa, 30-year-old photographer Daria Svertilova has been documenting Tuzly Lagoons National Park in southwestern Ukraine since 2024. Her photographs capture the environmental damage the conflict has inflicted on this unique natural sanctuary.",
+    "source": "Le Monde"
+   },
+   "image": "https://img.lemde.fr/2026/12/10/341/0/1500/750/644/322/60/0/25ee9e3_ftp-1-z74m4sylxtlu-455000-3548819.jpg",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T02:04:44+00:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/25/inside-ukraine-s-tuzly-lagoons-national-park-where-nature-bears-the-scars-of-war_6812401_4.html"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "headline": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Chinese Communist Party’s flagship newspaper sought to rally public resolve against tougher US semiconductor restrictions, arguing that Washington’s efforts to contain Beijing would backfire by spurring domestic innovation while alienating allies.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-25T03:35:34+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs"
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "headline": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Tehran uses public hangings, threats and forced confessions to stamp out opposition and prevent another uprising.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-89336048",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T02:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "headline": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png",
+   "region": "Global",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-24T22:02:12+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "headline": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "On today’s edition of Balance of Power, Bloomberg Washington Correspondent Joe Mathieu discusses the latest from DC.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T19:52:43+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "headline": "Australian mainland set for first white Christmas in 20 years",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
+   "region": "Asia-Pacific",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-24T23:45:25+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "headline": "Ghana's police deploy drones to tackle festive-season pickpockets",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/441f/live/194408f0-ffa2-11f1-ac92-95e673322aa2.png",
+   "region": "Africa",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T14:44:39+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T19:53:56+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "headline": "Federal hemp THC ban puts popular products and businesses at risk",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that space.",
+    "source": "PBS NewsHour"
+   },
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hemp-1024x768.jpg",
+   "region": "North America",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-24T23:40:51+00:00",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "headline": "Christmas: Wike deploys security agencies across FCT area councils",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Mr Wike urged FCT residents to remain law-abiding, security-conscious and cooperative with security authorities by promptly reporting any suspicious activity.",
+    "source": "Premium Times"
+   },
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/08/676676867_1480550464117375_269344729488066168_n.jpg?fit=2048%2C1365&ssl=1",
+   "region": "Africa",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-24T21:18:17+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/news/more-news/934630-christmas-wike-deploys-security-agencies-across-fct-area-councils.html"
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "headline": "Demand for cash jumps in Canada after cyber-attack warning",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+   "region": "North America",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-24T19:16:27+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "headline": "S. Korea welcomes appointment of caretaker U.N. chief, stresses leadership continuity",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "WASHINGTON, Dec. 24 (Yonhap) -- South Korea has welcomed the appointment of Cath...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225000400315_01_i_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T22:10:46+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261225000400315"
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "headline": "Mental health of young people is improving",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "While some English-speaking countries have reported improvement in rates of mental distress, the evidence for cases of self-harm is less clear.",
+    "source": "Semafor"
+   },
+   "image": "https://img.semafor.com/2cc8294beaa7af138ee849c75d021bfa57fea39f-5212x3475.jpg",
+   "region": "Europe",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-24T22:20:33+00:00",
+   "sources": [
+    {
+     "name": "Semafor",
+     "link": "https://www.semafor.com/article/12/24/2026/mental-health-of-young-people-is-improving"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "headline": "Maresca: City need to recover early-season form to challenge Arsenal",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+    "source": "ESPN"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-24T22:11:08+00:00",
+   "sources": [
+    {
+     "name": "ESPN",
+     "link": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "headline": "AI chatbots abandon sound medical advice when patients push back, study finds",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "When AI chatbots answer health queries, how good are they at sticking to safe medical advice if users don’t like what they hear? A new study found the leading models cave under pressure from patients who disagree with their medical advice, with some reversing their position after only one or two messages of pushback.",
+    "source": "CBC News"
+   },
+   "image": "https://i.cbc.ca/ais/1531be01-587b-47db-9524-e47ef4647134,1798125453589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C180%2C3000%2C1687%29%3B",
+   "region": "North America",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072?cmp=rss"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "headline": "Ospreys and Scarlets aim to prove who is best in west",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "There will be small piece of history made at St Helen's on 26 December when Ospreys host Scarlets in the first Boxing Day derby at their new Swansea home.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c13a/live/ea681960-fee6-11f1-9f6b-0f12987c0a22.jpg",
+   "region": "Global",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-24T17:22:42+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "headline": "Satirizing Sheinbaum, sargassum and tourism strategy: The best of MND’s El Jalapeño in 2026",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "As 2026 ends, we take a look back at some of our favorite stories of the year — as seen through El Jalapeño's satiric lens.",
+    "source": "Mexico News Daily"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T17:00:29+00:00",
+   "sources": [
+    {
+     "name": "Mexico News Daily",
+     "link": "https://mexiconewsdaily.com/el-jalapeno/best-mnds-el-jalapeno-2026/"
+    }
+   ]
+  },
+  {
+   "id": 229,
+   "headline": "Ukraine: Is there any chance of an extension to the ceasefire?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T17:01:11+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "headline": "Chilean cargo ship Danstar, set to reopen Falklands route, carries a debt lien",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Chilean cargo ship Danstar, set to reopen the Falklands route, carries a court-ordered debt lien, though its operator says the voyage is going ahead.",
+    "source": "MercoPress"
+   },
+   "image": "https://en.mercopress.com/data/cache/noticias/112534/100x80/danstar.jpg",
+   "region": "Latin America",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-24T15:35:00+00:00",
+   "sources": [
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/24/chilean-cargo-ship-danstar-set-to-reopen-falklands-route-carries-a-debt-lien?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "headline": "France ramps up scheme to give unwanted toys a second life ahead of Christmas",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Around 260 million toys were sold in France last year, making it the second biggest market in Europe after the United Kingdom, but millions of these will lie unused or be thrown away. Now, France is building a system that will give toys – and people – a second chance.",
+    "source": "RFI"
+   },
+   "image": "https://s.rfi.fr/media/display/8caa285a-fe31-11f1-a00e-216aed18483f/w:1024/p:16x9/AFP-20261120-D84D2T3-v2-HighRes-TopshotFranceWasteRecycling.jpg",
+   "region": "Europe",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-24T14:24:40+00:00",
+   "sources": [
+    {
+     "name": "RFI",
+     "link": "https://www.rfi.fr/en/france/20261224-france-ramps-up-scheme-to-give-unwanted-toys-a-second-life-ahead-of-christmas"
+    }
+   ]
+  },
+  {
    "id": 232,
+   "headline": "Italian authorities say U.S. farm bill allows food identity theft",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Italy’s largest agricultural body blasted the law, which allows U.S. producers to label their food as mortadella, parmesan and other regional names in Europe.",
+    "source": "The Washington Post"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-24T14:15:00+00:00",
+   "sources": [
+    {
+     "name": "The Washington Post",
+     "link": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "headline": "Tanzania: TPA, DR Congo Traders Explore Ways to Streamline Cargo Handling At Dar Port",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "[Daily News] Dar es Salaam -- THE Tanzania Ports Authority (TPA) has met with traders from the Democratic Republic of Congo (DRC) to discuss ways of improving port services and enhancing the efficiency of handling cargo from the country passing through the Port of Dar es Salaam.",
+    "source": "AllAfrica"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T13:34:21+00:00",
+   "sources": [
+    {
+     "name": "AllAfrica",
+     "link": "https://allafrica.com/stories/202612240500.html"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "headline": "Uganda: Kabale District Launches Shs84.8m Rehabilitation of Nyakatare Water Scheme",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "[Nile Post] Kabale District Local Government has launched the rehabilitation of the Nyakatare Gravity Flow Scheme in Nyakatare Village, Nyakasharara Parish, Kaharo Sub-county, at a cost of Shs84.8 million.",
+    "source": "AllAfrica"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-24T13:00:31+00:00",
+   "sources": [
+    {
+     "name": "AllAfrica",
+     "link": "https://allafrica.com/stories/202612240472.html"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "headline": "Rwanda: A Guide to Events, Activities This Festive Season",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "[New Times] From Christmas concerts and family outings to festive dining, lakeside getaways and New Year's Eve celebrations, there is no shortage of ways to enjoy the holiday season in Rwanda.",
+    "source": "AllAfrica"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-24T12:23:24+00:00",
+   "sources": [
+    {
+     "name": "AllAfrica",
+     "link": "https://allafrica.com/stories/202612240396.html"
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "headline": "JACKMAN’S TOP READS: A year full of heart, a personal best, and curtain calls for you",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "There was a chasm of sorts between the stories that started my year and those that ended it. Kind colleagues stepped up to fill in until I could return to work — as an unexpected gym bunny.",
+    "source": "Daily Maverick"
+   },
+   "image": "https://cdn.dailymaverick.co.za/i/hSnt1e7ryN-qC__3vGSztTq4SWA=/800x0/smart/filters:strip_exif()/file/attachments/2986/airfryer-chicken_380344.jpg",
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-24T10:00:00+00:00",
+   "sources": [
+    {
+     "name": "Daily Maverick",
+     "link": "https://www.dailymaverick.co.za/article/2026-12-24-mind-the-gap-your-food-editors-most-read-stories-of-2026/"
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "headline": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+    "source": "NPR"
+   },
+   "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089999",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T09:46:00+00:00",
+   "sources": [
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war"
+    }
+   ]
+  },
+  {
+   "id": 238,
    "headline": "Heavy rain and snow disrupt holiday air travel across the eastern US",
    "bullets": [],
    "why_it_matters": null,
@@ -5400,7 +5544,7 @@
    ]
   },
   {
-   "id": 233,
+   "id": 239,
    "headline": "Maldives president pushes to revive South Asian economic bloc",
    "bullets": [],
    "why_it_matters": null,
@@ -5418,133 +5562,28 @@
    ]
   },
   {
-   "id": 234,
-   "headline": "Japan unemployment rate edges up to 2.5% in November",
+   "id": 240,
+   "headline": "Muted Christmas celebrations in West Bengal",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Country's unemployed population rises by 70,000 month-on-month to 1.77 million, official data shows",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T06:02:59+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/economy/japan-unemployment-rate-edges-up-to-25-in-november/4170549"
-    }
-   ]
-  },
-  {
-   "id": 235,
-   "headline": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Corpn. organises ‘Kochi Fiesta 2026’ across multiple venues in an effort to ease pressure on Fort Kochi, while DTPC extends festive illumination from Marine Drive to the stretch between High Court Jn. and Rajendra Maidan, with events and decorations adding to festive atmosphere across district",
+    "text": "NHRC full bench has set aside an order passed by their single bench which had asked schools to take consent from children’s parents for participating in Christmas celebrations",
     "source": "The Hindu"
    },
-   "image": "https://th-i.thgim.com/public/incoming/ecqlhi/article71853434.ece/alternates/LANDSCAPE_1200/Christmas20JPG.JPG",
+   "image": "https://th-i.thgim.com/public/incoming/o11zi/article71854441.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000356B.jpg",
    "region": "Asia-Pacific",
    "topic": "Culture",
    "significance": 4,
-   "published": "2026-12-25T06:32:14+00:00",
+   "published": "2026-12-25T06:52:39+00:00",
    "sources": [
     {
      "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece"
+     "link": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece"
     }
    ]
   },
   {
-   "id": 236,
-   "headline": "Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A Hong Kong rural leader has taken in four horses from a private riding school facing closure but warned that one of the animals may have to be euthanised because of a serious leg injury.",
-    "source": "South China Morning Post"
-   },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/b1dfd5e7-2823-4896-8428-5e54c6c4bd48_52021f30.jpg?itok=jX2AVWJJ&v=1798176830",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T05:33:55+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/hong-kong/society/article/3379313/tai-tong-riding-club-takes-4-horses-hong-kong-stable-facing-closure"
-    }
-   ]
-  },
-  {
-   "id": 237,
-   "headline": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/65c20a86-ffae-11f1-84ca-216aed18483f/w:1024/p:16x9/Ukraine-Christmas-truce0.png",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T15:27:23+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes"
-    }
-   ]
-  },
-  {
-   "id": 238,
-   "headline": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
-    "source": "Al Jazeera"
-   },
-   "image": null,
-   "region": "Global",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T04:58:44+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": 239,
-   "headline": "Families of children with cancer in Japan face gaps in support, survey finds",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Transportation costs as well as living and accommodation expenses were cited as major financial burdens, as many receive treatment far from home.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581070.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T05:36:00+00:00",
-   "sources": [
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/families-children-cancer-support/"
-    }
-   ]
-  },
-  {
-   "id": 240,
+   "id": 241,
    "headline": "Russia slams cancellation of its choir concert at Catholic church in Rome over lobbying by Ukrainian groups",
    "bullets": [],
    "why_it_matters": null,
@@ -5565,7 +5604,175 @@
    ]
   },
   {
-   "id": 241,
+   "id": 242,
+   "headline": "China pledges to accelerate government spending in 2027 to bolster economic growth",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Beijing vows to boost household consumption, private investment and infrastructure spending while tackling local government debt",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-25T06:34:49+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/economy/china-pledges-to-accelerate-government-spending-in-2027-to-bolster-economic-growth/4170568"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "headline": "Hongkongers make more than 800,000 outbound trips as Christmas rush starts",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Hongkongers have made more than 800,000 outbound trips over the start of the Christmas holidays, with about 207,000 departing on Friday morning alone as residents surged to mainland border crossings.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/51acc2b9-576a-437b-81a9-8bb25ea76876_e5072380.jpg?itok=HzkVaurh&v=1798181784",
+   "region": "Asia-Pacific",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T06:56:32+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3379327/hongkongers-make-more-800000-outbound-trips-christmas-rush-starts"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "headline": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+    "source": "Al Jazeera"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-25T05:28:55+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "headline": "Morocco Zoo Celebrates First-Ever Birth of Endangered Hyacinth Macaw",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The zoo hopes the successful birth will pave the way for further breeding in the coming years.",
+    "source": "Africanews"
+   },
+   "image": "https://images.euronews.com/articles/stories/10/04/63/71/640x360_cmsv2_25389d4c-68e3-5794-b93c-26235c1b7e48-10046371.jpg?1798028878",
+   "region": "Africa",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-24T17:47:12+00:00",
+   "sources": [
+    {
+     "name": "Africanews",
+     "link": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "headline": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/65c20a86-ffae-11f1-84ca-216aed18483f/w:1024/p:16x9/Ukraine-Christmas-truce0.png",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-24T15:27:23+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes"
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "headline": "LatAm Expat & Nomad Daily Guide for Friday, December 25, 2026",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Banks shut for Christmas, a red heat alert in Brazil to Monday, and Colombia’s official rate at 3,386.60 pesos: your guide for 25 December 2026.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-25T05:47:22+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-friday-december-25-2026/"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "headline": "Man drowns at Phillip Island in Christmas Day tragedy",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/6ddad970a6409a9569f1e25cfe548fbf?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-25T05:03:54+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "headline": "Families of children with cancer in Japan face gaps in support, survey finds",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Transportation costs as well as living and accommodation expenses were cited as major financial burdens, as many receive treatment far from home.",
+    "source": "The Japan Times"
+   },
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581070.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-25T05:36:00+00:00",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/families-children-cancer-support/"
+    }
+   ]
+  },
+  {
+   "id": 250,
    "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
    "bullets": [],
    "why_it_matters": null,
@@ -5582,192 +5789,6 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
-    }
-   ]
-  },
-  {
-   "id": 242,
-   "headline": "Adnoc L&S to buy four very large gas vessels for $525m",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/OERSMOUU7RAE7GSKT2IMXIIFRE.jpg?auth=6befa12d2f9aa30dc787131fb6836d32e04ba13758fb9e46f323b003049e251e&smart=true&width=3840&height=2160",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-25T05:45:55+00:00",
-   "sources": [
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/business/energy/2026/12/25/adnoc-ls-to-buy-four-very-large-gas-vessels-for-525m/"
-    }
-   ]
-  },
-  {
-   "id": 243,
-   "headline": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "While reiterating his proposal of a federal agency to help regulate AI, Sam Altman said: ‘OpenAI's commitment to safety does not depend on whether or how governments regulate AI.’",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/rpzt03/article71855671.ece/alternates/LANDSCAPE_1200/2026-12-15T060239Z_967281924_RC248PAKZ5ML_RTRMADP_3_G20-SUMMIT.JPG",
-   "region": "Global",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T05:20:11+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece"
-    }
-   ]
-  },
-  {
-   "id": 244,
-   "headline": "The US is tightening its grip on AI chips. Here's what it means",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/3ab40ed7db551fa32ed1446101fe775c?impolicy=wcms_crop_resize&cropH=1987&cropW=3532&xPos=0&yPos=103&width=862&height=485",
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T02:45:23+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620"
-    }
-   ]
-  },
-  {
-   "id": 245,
-   "headline": "I volunteered to wrap Christmas gifts for charity thinking it would be easy. Here's what I learnt",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "What began as a quiet four-hour shift wrapping Christmas gifts for the Singapore Red Cross quickly became a test of speed and humility for CNA’s Nicole Lam.",
-    "source": "CNA"
-   },
-   "image": "https://dam.mediacorp.sg/image/upload/s--ad0fBquk--/c_crop,h_1125,w_2000,x_0,y_72/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/ayt_2690.jpg?itok=nDEQtPmr",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T04:00:00+00:00",
-   "sources": [
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/singapore/christmas-gift-wrapping-singapore-red-cross-charity-volunteering-6735606"
-    }
-   ]
-  },
-  {
-   "id": 246,
-   "headline": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
-    "source": "The New York Times"
-   },
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T05:01:28+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
-    }
-   ]
-  },
-  {
-   "id": 247,
-   "headline": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T00:22:02+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027"
-    }
-   ]
-  },
-  {
-   "id": 248,
-   "headline": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/793959cb7742bea8591f6b601eb4190aca29cd7e/9_7_1482_1186/master/1482.jpg?width=700&quality=85&auto=format&fit=max&s=c624866929a245c731bd6c1356c3b51c",
-   "region": "North America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-24T15:00:27+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change"
-    }
-   ]
-  },
-  {
-   "id": 249,
-   "headline": "Spectacular Northern Lights draw tourists during dark Nordic winter",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis",
-    "source": "Financial Times"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-25T05:00:18+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 250,
-   "headline": "War in Ukraine: Christmas truce holds despite violations",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The US-brokered truce, which began late Wednesday, is the first of three 48-hour ceasefires between Russia and Ukraine to coincide with the December 25 Christmas, the New Year and the Orthodox Christmas in January.",
-    "source": "Le Monde"
-   },
-   "image": "https://img.lemde.fr/2026/12/24/660/0/7926/3963/644/322/60/0/064c6e3_ftp-1-ecm9obv0pyqh-44615d900d2841f6bc45ce1ecf9b45d4-0-177c1c2f0f8b47aeb04399423b629ed3.jpg",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-24T22:56:05+00:00",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html"
     }
    ]
   }
