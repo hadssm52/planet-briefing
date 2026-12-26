@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:54:42+00:00",
+ "generated_at": "2026-12-26T08:24:53+00:00",
  "top_ids": [
   3,
   9,
@@ -8,15 +8,15 @@
   21,
   33,
   23,
-  19,
   43,
   74,
-  116
+  117,
+  44
  ],
  "stats": {
-  "feeds_ok": 65,
-  "feeds_failed": 5,
-  "items": 2709,
+  "feeds_ok": 63,
+  "feeds_failed": 7,
+  "items": 2648,
   "stories": 250,
   "input_tokens": 0,
   "output_tokens": 0,
@@ -89,10 +89,6 @@
      "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
     },
     {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
-    {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
     },
@@ -125,8 +121,20 @@
      "link": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251"
     },
     {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss"
+    },
+    {
+     "name": "Semafor",
+     "link": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire"
+    },
+    {
      "name": "The New York Times",
      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+    },
+    {
+     "name": "RFI",
+     "link": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire"
     },
     {
      "name": "DW",
@@ -241,75 +249,6 @@
   },
   {
    "id": 9,
-   "headline": "Object shot down likely a Russian cruise missile, Finland says",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/bb16f8acdd7dd9107fc40e4ff56eeb54?impolicy=wcms_crop_resize&cropH=1461&cropW=2599&xPos=0&yPos=138&width=862&height=485",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 10,
-   "published": "2026-12-26T04:35:16+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940"
-    },
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/americas/canada-condemns-moscow-after-finland-shoots-down-suspected-russian-cruise-missile/4171458"
-    },
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
-    },
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951"
-    },
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss"
-    },
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-    },
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece"
-    },
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/25/finland-says-downed-object-highly-likely-russian-missile_6812731_4.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate"
-    },
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
-    },
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
-    }
-   ]
-  },
-  {
-   "id": 10,
    "headline": "1 killed in Kyiv as Russia, Ukraine report renewed strikes after Christmas ceasefire",
    "bullets": [],
    "why_it_matters": null,
@@ -360,16 +299,69 @@
      "link": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
     },
     {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire"
-    },
-    {
      "name": "NPR",
      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
     },
     {
      "name": "The National",
      "link": "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "headline": "Object shot down likely a Russian cruise missile, Finland says",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/bb16f8acdd7dd9107fc40e4ff56eeb54?impolicy=wcms_crop_resize&cropH=1461&cropW=2599&xPos=0&yPos=138&width=862&height=485",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 10,
+   "published": "2026-12-26T04:35:16+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940"
+    },
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/americas/canada-condemns-moscow-after-finland-shoots-down-suspected-russian-cruise-missile/4171458"
+    },
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+    },
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+    },
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece"
+    },
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/25/finland-says-downed-object-highly-likely-russian-missile_6812731_4.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate"
+    },
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
     }
    ]
   },
@@ -430,7 +422,7 @@
    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
    "region": "Europe",
    "topic": "Culture",
-   "significance": 10,
+   "significance": 8,
    "published": "2026-12-25T19:26:08+00:00",
    "sources": [
     {
@@ -444,10 +436,6 @@
     {
      "name": "Le Monde",
      "link": "https://www.lemonde.fr/en/international/article/2026/12/25/king-charles-iii-says-new-technology-must-not-eclipse-humanity-in-christmas-day-message_6812863_4.html"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
     }
    ]
   },
@@ -534,7 +522,7 @@
    "image": "https://th-i.thgim.com/public/incoming/3z0yew/article71855893.ece/alternates/LANDSCAPE_1200/iStock-1089930284.jpg",
    "region": "North America",
    "topic": "Politics",
-   "significance": 8,
+   "significance": 6,
    "published": "2026-12-25T11:20:25+00:00",
    "sources": [
     {
@@ -544,10 +532,6 @@
     {
      "name": "The New York Times",
      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
     }
    ]
   },
@@ -605,16 +589,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
    "region": "North America",
    "topic": "Environment",
-   "significance": 10,
+   "significance": 8,
    "published": "2026-12-25T21:15:05+00:00",
    "sources": [
     {
      "name": "BBC News",
      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/americas/christmas-storm-disrupts-us-travel-leaves-hundreds-of-thousands-without-power/4171285"
     },
     {
      "name": "PBS NewsHour",
@@ -706,22 +686,22 @@
   },
   {
    "id": 22,
-   "headline": "Bruce Willis' wife calls for US dementia registry",
+   "headline": "Western public opinion towards AI defined by distrust, survey finds",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-    "source": "BBC News"
+    "text": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according…",
+    "source": "The Guardian"
    },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+   "image": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=700&quality=85&auto=format&fit=max&s=1c31b98890c6ed7b4d88c363f2589630",
    "region": "North America",
    "topic": "Science & Technology",
    "significance": 4,
-   "published": "2026-12-25T21:01:04+00:00",
+   "published": "2026-12-26T08:08:11+00:00",
    "sources": [
     {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
     }
    ]
   },
@@ -1240,30 +1220,30 @@
   },
   {
    "id": 44,
-   "headline": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+   "headline": "South Korea begins process of building nuclear-powered submarine: President",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
-    "source": "The Hindu"
+    "text": "Seoul is securing funding, starting detailed design work and discussing nuclear fuel supplies with US, says Lee Jae Myung",
+    "source": "Anadolu Agency"
    },
-   "image": "https://th-i.thgim.com/public/incoming/ddm084/article71856710.ece/alternates/LANDSCAPE_1200/Bangladesh_Sheikh_Hasina_59262.jpg",
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052613930001300_P2.jpg",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 8,
-   "published": "2026-12-25T14:34:11+00:00",
+   "published": "2026-12-26T08:14:51+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/asia-pacific/south-korea-begins-process-of-building-nuclear-powered-submarine-president/4171555"
     },
     {
-     "name": "DW",
-     "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss"
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261226001400315"
     },
     {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/"
     }
    ]
   },
@@ -1340,52 +1320,27 @@
   },
   {
    "id": 48,
-   "headline": "Gondola services in Gulmarg suspended for second day amid snowfall",
+   "headline": "Intense winter monsoon to bring 5-degree low, icing risk to parts of Hong Kong",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "‘In view of the prevailing adverse weather conditions, both Phase-I and Phase-II of the Gulmarg Gondola will remain closed,’ officials said",
-    "source": "The Hindu"
+    "text": "The Hong Kong Observatory has warned of a cold and windy weekend under an intense winter monsoon, with temperatures expected to drop as low as 5 degrees Celsius (41 Fahrenheit) in the New Territories and icing conditions on high ground on Sunday.",
+    "source": "South China Morning Post"
    },
-   "image": "https://th-i.thgim.com/public/incoming/oli4bu/article71858496.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000054A.jpg",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/6caf17b8-1521-4119-91a9-2abb0a759e81_24ee3394.jpg?itok=K5oEH3GM&v=1798271648",
    "region": "Asia-Pacific",
    "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-26T06:14:49+00:00",
+   "published": "2026-12-26T08:04:13+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/gondola-services-in-gulmarg-suspended-for-second-day-amid-snowfall/article71858493.ece"
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong"
     }
    ]
   },
   {
    "id": 49,
-   "headline": "(LEAD) Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 25 (Yonhap) -- The personal information of an estimated 860,000 peop...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225002551320_01_i_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 6,
-   "published": "2026-12-25T07:44:10+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261225002551320"
-    },
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
-    }
-   ]
-  },
-  {
-   "id": 50,
    "headline": "Malaysia’s Sarawak now offers free university education, but can it stem the brain drain?",
    "bullets": [],
    "why_it_matters": null,
@@ -1402,6 +1357,27 @@
     {
      "name": "South China Morning Post",
      "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379334/malaysias-sarawak-now-offers-free-university-education-can-it-stem-brain-drain"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "headline": "Belagavi to host State-level scientific conference on Decemeber 28-29",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day.",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/6nb69d/article71858500.ece/alternates/LANDSCAPE_1200/IMG_Cognitive.jpg_2_1_VHBRS9IS.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-26T06:21:18+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/karnataka/belagavi-to-host-state-level-scientific-conference-on-decemeber-28-29/article71856864.ece"
     }
    ]
   },
@@ -1486,22 +1462,22 @@
   },
   {
    "id": 54,
-   "headline": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
+   "headline": "UP man booked for allegedly making objectionable remarks about Christianity in videos",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The Pradhan Mantri Rashtriya Bal Puraskar is India’s annual national award for children in bravery, art and culture, environment, science and tech, social service, and sports",
+    "text": "The accused allegedly posted videos from outside a church in Ballia on Christmas, making remarks about establishing a Hindu nation and accusing Christian missionaries of religious conversions",
     "source": "The Hindu"
    },
-   "image": "https://th-i.thgim.com/public/incoming/hwhfwn/article71858604.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-26%20125945.png",
+   "image": "https://th-i.thgim.com/public/incoming/vua0av/article71858616.ece/alternates/LANDSCAPE_1200/iStock-1323017775%201.jpg",
    "region": "Asia-Pacific",
    "topic": "Culture",
    "significance": 4,
-   "published": "2026-12-26T07:34:27+00:00",
+   "published": "2026-12-26T08:02:36+00:00",
    "sources": [
     {
      "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece"
+     "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-man-booked-for-allegedly-making-objectionable-remarks-about-christianity-in-videos/article71858585.ece"
     }
    ]
   },
@@ -1546,44 +1522,40 @@
   },
   {
    "id": 57,
-   "headline": "Will Eisenkot improve Israel’s souring relationship with the US?",
+   "headline": "UAE property regulations: What changed this year?",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": {
-    "text": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
-    "source": "The National"
-   },
-   "image": "https://www.thenationalnews.com/resizer/v2/NRTU7NMHBBHL7N3BX5UYTYOEQM.jpg?auth=eb1b6189ac041ae30b3a4b1aca8053cde8f5bcfcca85beb969ea5e8e106938b8&smart=true&width=10667&height=6000",
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/JHYW5YAFYNB35GJWABBWLQXRLY.jpg?auth=685b27a20b0a7fb44ee23dec00c1779cae1c99623c21ccfd2eae7e0dcec76842&smart=true&width=6000&height=4000",
    "region": "Middle East",
    "topic": "Politics",
-   "significance": 6,
-   "published": "2026-12-25T02:00:00+00:00",
+   "significance": 3,
+   "published": "2026-12-26T08:16:11+00:00",
    "sources": [
     {
      "name": "The National",
-     "link": "https://www.thenationalnews.com/podcasts/beyond-the-headlines/2026/12/25/will-eisenkot-improve-israels-souring-relationship-with-the-us/"
-    },
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+     "link": "https://www.thenationalnews.com/business/property/2026/12/26/uae-property-regulations-what-changed-this-year/"
     }
    ]
   },
   {
    "id": 58,
-   "headline": "Dubai New Year's Eve 2027: Guide to road closures, Metro times and free buses",
+   "headline": "Israeli police officers take smiling selfie beside unconscious Palestinian woman in East Jerusalem",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/FD2Z54G7ZFHSZGN63IBJBRSCMU?auth=5f0bafa29c3d7bca65311cb1ab6e049416d1bce7883b3a6f06440a72f709e445&smart=true&width=1920&height=1080",
+   "excerpt": {
+    "text": "‘What really hurt me was this photo,’ elderly Palestinian woman tells Anadolu, describing incident as humiliating and demanding prosecution of officers",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
    "region": "Middle East",
    "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-26T07:42:57+00:00",
+   "significance": 4,
+   "published": "2026-12-26T08:07:37+00:00",
    "sources": [
     {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-police-officers-take-smiling-selfie-beside-unconscious-palestinian-woman-in-east-jerusalem/4171539"
     }
    ]
   },
@@ -2047,26 +2019,26 @@
   },
   {
    "id": 79,
-   "headline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.",
-    "source": "The Guardian"
+    "text": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+    "source": "Al Jazeera"
    },
-   "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=23961ab9d7b2a1cafcc22d6a5b1a14be",
+   "image": null,
    "region": "Africa",
    "topic": "Conflict",
    "significance": 6,
-   "published": "2026-12-26T07:15:27+00:00",
+   "published": "2026-12-26T07:55:15+00:00",
    "sources": [
     {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
     },
     {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
     }
    ]
   },
@@ -2172,6 +2144,238 @@
   },
   {
    "id": 84,
+   "headline": "Search and rescue operation underway as car goes off Darwin wharf",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Northern Territory police are conducting a search and rescue operation at a popular Darwin wharf after a car has \"gone off\" the edge.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/1213b411ee6a324d42b3ceda5579804f?impolicy=wcms_crop_resize&cropH=759&cropW=1350&xPos=0&yPos=520&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T08:21:33+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "headline": "North Korea’s leader attends opening of ski resort with daughter in tow",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+    "source": "Al Jazeera"
+   },
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122600610004201_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 6,
+   "published": "2026-12-26T05:32:04+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss"
+    },
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261226000200315"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "headline": "(2nd LD) Lee calls on main opposition to drop filibuster blocking key livelihood bills",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 26 (Yonhap) -- President Lee Jae Myung called on the main opposition...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/26/AEN20261226001352315_01_i_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T07:35:20+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261226001352315"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "headline": "Today in Korean history",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Dec. 27",
+    "source": "Yonhap"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T05:00:01+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261226000600315"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "headline": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 26 (Yonhap) -- The Coast Guard said Saturday it is investigating the...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501280005400_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-26T02:31:31+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261226000800315"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "headline": "Indonesia denies planning to buy S-400 air defence from Türkiye",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://dam.mediacorp.sg/image/upload/s--vXfR1otw--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-26T072157Z_2_LYNXMPEMBP02T_RTROPTP_3_USA-TURKEY-S400S-INDONESIA.JPG?itok=3SdQ5e50",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-26T08:06:59+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "headline": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
+   "region": "Global",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-26T07:54:39+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "headline": "The reasons behind Liverpool's curious running stats",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-26T06:25:23+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "headline": "Unlicensed betting sponsors to be banned from Premier League",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-26T06:07:10+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "headline": "When England's players held a Christmas panto",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-25T12:04:29+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "headline": "66 goals in 10 games - the most remarkable day in English football history?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-25T12:02:24+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 95,
    "headline": "Finland reports new suspected Russian plane violation after protest over downed missile",
    "bullets": [],
    "why_it_matters": null,
@@ -2204,7 +2408,7 @@
    ]
   },
   {
-   "id": 85,
+   "id": 96,
    "headline": "King Charles warns technology must not overtake ‘light of humanity within us’",
    "bullets": [],
    "why_it_matters": null,
@@ -2225,7 +2429,7 @@
    ]
   },
   {
-   "id": 86,
+   "id": 97,
    "headline": "Pope Leo shares plea to remember suffering children in Christmas speech",
    "bullets": [],
    "why_it_matters": null,
@@ -2246,7 +2450,7 @@
    ]
   },
   {
-   "id": 87,
+   "id": 98,
    "headline": "Celebrating Christmas in the Holy Land, in a church scarred by arson",
    "bullets": [],
    "why_it_matters": null,
@@ -2267,28 +2471,36 @@
    ]
   },
   {
-   "id": 88,
-   "headline": "Boxing Day rain saves Australia from another probing batting exam",
+   "id": 99,
+   "headline": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
-    "source": "ABC Australia"
+    "text": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
+    "source": "The Hindu"
    },
-   "image": "https://live-production.wcms.abc-cdn.net.au/af4b18c222b75a7d34e90a1cc3bc891b?impolicy=wcms_crop_resize&cropH=1178&cropW=2094&xPos=0&yPos=198&width=862&height=485",
+   "image": "https://th-i.thgim.com/public/incoming/ddm084/article71856710.ece/alternates/LANDSCAPE_1200/Bangladesh_Sheikh_Hasina_59262.jpg",
    "region": "Asia-Pacific",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-26T07:06:29+00:00",
+   "topic": "Politics",
+   "significance": 8,
+   "published": "2026-12-25T14:34:11+00:00",
    "sources": [
     {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834"
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+    },
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
     }
    ]
   },
   {
-   "id": 89,
+   "id": 100,
    "headline": "Iran: Victims without justice one year after protests",
    "bullets": [],
    "why_it_matters": null,
@@ -2309,7 +2521,7 @@
    ]
   },
   {
-   "id": 90,
+   "id": 101,
    "headline": "Saudi pop music is thriving — but for the right reasons?",
    "bullets": [],
    "why_it_matters": null,
@@ -2330,95 +2542,7 @@
    ]
   },
   {
-   "id": 91,
-   "headline": "North Korea’s leader attends opening of ski resort with daughter in tow",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
-    "source": "Al Jazeera"
-   },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122600610004201_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 6,
-   "published": "2026-12-26T05:32:04+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss"
-    },
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261226000200315"
-    }
-   ]
-  },
-  {
-   "id": 92,
-   "headline": "(2nd LD) Lee calls on main opposition to drop filibuster blocking key livelihood bills",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 26 (Yonhap) -- President Lee Jae Myung called on the main opposition...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/26/AEN20261226001352315_01_i_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-26T07:35:20+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261226001352315"
-    }
-   ]
-  },
-  {
-   "id": 93,
-   "headline": "Lee says S. Korea began process to build nuclear-powered submarines",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 26 (Yonhap) -- South Korea has begun the process of developing domes...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052613930001300_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-26T05:42:30+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261226001400315"
-    }
-   ]
-  },
-  {
-   "id": 94,
-   "headline": "Today in Korean history",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Dec. 27",
-    "source": "Yonhap"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-26T05:00:01+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261226000600315"
-    }
-   ]
-  },
-  {
-   "id": 95,
+   "id": 102,
    "headline": "The givers should not have to beg, By Chaste Inegbedion",
    "bullets": [],
    "why_it_matters": null,
@@ -2439,7 +2563,7 @@
    ]
   },
   {
-   "id": 96,
+   "id": 103,
    "headline": "When the gods chase you, persevere, they also get tired, By Owei Lakemfa",
    "bullets": [],
    "why_it_matters": null,
@@ -2460,7 +2584,7 @@
    ]
   },
   {
-   "id": 97,
+   "id": 104,
    "headline": "INVESTIGATION: Peter Obi says he owns no land in Abuja; we found three in his name",
    "bullets": [],
    "why_it_matters": null,
@@ -2481,7 +2605,7 @@
    ]
   },
   {
-   "id": 98,
+   "id": 105,
    "headline": "How Nigeria can win the war for peace, By Matthew Hassan Kukah",
    "bullets": [],
    "why_it_matters": null,
@@ -2502,7 +2626,7 @@
    ]
   },
   {
-   "id": 99,
+   "id": 106,
    "headline": "China Plans Controls for Solar, Battery Output Capacity in 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -2523,7 +2647,32 @@
    ]
   },
   {
-   "id": 100,
+   "id": 107,
+   "headline": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.",
+    "source": "CBC News"
+   },
+   "image": "https://i.cbc.ca/ais/e653e401-512c-4278-af0d-cae0d3da8676,1798239598146/full/max/0/default.jpg?im=Crop%2Crect%3D%28378%2C293%2C1947%2C1095%29%3B",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-25T20:41:35+00:00",
+   "sources": [
+    {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss"
+    },
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+    }
+   ]
+  },
+  {
+   "id": 108,
    "headline": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
    "bullets": [],
    "why_it_matters": null,
@@ -2548,7 +2697,7 @@
    ]
   },
   {
-   "id": 101,
+   "id": 109,
    "headline": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
    "bullets": [],
    "why_it_matters": null,
@@ -2569,91 +2718,7 @@
    ]
   },
   {
-   "id": 102,
-   "headline": "‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A Nova Scotia man discovered what may be the oldest fossilized pine cones near Avalon, N.S.",
-    "source": "CBC News"
-   },
-   "image": "https://i.cbc.ca/ais/78bd5a58-d0bd-4975-9c71-ad2c30254f83,1797968300094/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C1303%2C732%29%3B",
-   "region": "North America",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T10:00:00+00:00",
-   "sources": [
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotian-pine-cones-potentially-cretaceous-era-9.7472132?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 103,
-   "headline": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Residents along the Bangladesh border fear a fresh outbreak of violence following the announcement on Friday that former prime minister Sheikh Hasina plans to return home on Monday after 28 months in exile in India.",
-    "source": "RFI"
-   },
-   "image": "https://s.rfi.fr/media/display/9835574a-0074-11f2-acfb-dda51d11c6f2/w:1024/p:16x9/hasina-1.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T17:59:14+00:00",
-   "sources": [
-    {
-     "name": "RFI",
-     "link": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile"
-    }
-   ]
-  },
-  {
-   "id": 104,
-   "headline": "France suspends fines payment site after hackers leak millions of records",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Cybercrime detectives were on Friday investigating a breach of the site that processes payment of fines for traffic offences and travelling without a valid ticket on public transport.",
-    "source": "RFI"
-   },
-   "image": "https://s.rfi.fr/media/display/897dbd30-827d-11eb-990b-005056bff430/w:1024/p:16x9/000_1WI048.jpg",
-   "region": "Europe",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-25T16:53:59+00:00",
-   "sources": [
-    {
-     "name": "RFI",
-     "link": "https://www.rfi.fr/en/france/20261225-france-suspends-fines-payment-site-after-hackers-leak-millions-of-records"
-    }
-   ]
-  },
-  {
-   "id": 105,
-   "headline": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-23334457",
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-26T03:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 106,
+   "id": 110,
    "headline": "Weight loss drugs reshape Christmas dining",
    "bullets": [],
    "why_it_matters": null,
@@ -2674,7 +2739,7 @@
    ]
   },
   {
-   "id": 107,
+   "id": 111,
    "headline": "Credit rating upgrades brighten prospects for several African countries",
    "bullets": [],
    "why_it_matters": null,
@@ -2695,7 +2760,49 @@
    ]
   },
   {
-   "id": 108,
+   "id": 112,
+   "headline": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Residents along the Bangladesh border fear a fresh outbreak of violence following the announcement on Friday that former prime minister Sheikh Hasina plans to return home on Monday after 28 months in exile in India.",
+    "source": "RFI"
+   },
+   "image": "https://s.rfi.fr/media/display/9835574a-0074-11f2-acfb-dda51d11c6f2/w:1024/p:16x9/hasina-1.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-25T17:59:14+00:00",
+   "sources": [
+    {
+     "name": "RFI",
+     "link": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "headline": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-23334457",
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T03:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 114,
    "headline": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
    "bullets": [],
    "why_it_matters": null,
@@ -2732,112 +2839,7 @@
    ]
   },
   {
-   "id": 109,
-   "headline": "The reasons behind Liverpool's curious running stats",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-26T06:25:23+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 110,
-   "headline": "Unlicensed betting sponsors to be banned from Premier League",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-26T06:07:10+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 111,
-   "headline": "When England's players held a Christmas panto",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-25T12:04:29+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 112,
-   "headline": "66 goals in 10 games - the most remarkable day in English football history?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-25T12:02:24+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 113,
-   "headline": "Tribe out of tour after Christmas Eve eye surgery",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-25T09:43:10+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 114,
+   "id": 115,
    "headline": "THE CONVERSATION: Three new laws put SA’s public service to the accountability test",
    "bullets": [],
    "why_it_matters": null,
@@ -2858,7 +2860,7 @@
    ]
   },
   {
-   "id": 115,
+   "id": 116,
    "headline": "WHAT WE’RE WATCHING: From Spielberg to South African gems, these were some of 2026’s best films",
    "bullets": [],
    "why_it_matters": null,
@@ -2879,7 +2881,7 @@
    ]
   },
   {
-   "id": 116,
+   "id": 117,
    "headline": "China and US agree to extend trade truce by six months",
    "bullets": [],
    "why_it_matters": null,
@@ -2912,7 +2914,7 @@
    ]
   },
   {
-   "id": 117,
+   "id": 118,
    "headline": "Clint Eastwood dies at 96",
    "bullets": [],
    "why_it_matters": null,
@@ -2937,7 +2939,7 @@
    ]
   },
   {
-   "id": 118,
+   "id": 119,
    "headline": "CHRISTMAS EVE KILLING: Police follow leads after Shauwn Mkhize’s influencer stepdaughter is murdered in Joburg",
    "bullets": [],
    "why_it_matters": null,
@@ -2958,7 +2960,7 @@
    ]
   },
   {
-   "id": 119,
+   "id": 120,
    "headline": "The Iranian women defying singing ban",
    "bullets": [],
    "why_it_matters": null,
@@ -2979,7 +2981,7 @@
    ]
   },
   {
-   "id": 120,
+   "id": 121,
    "headline": "Long waits for UK travellers at German airports spark claims of treaty breach",
    "bullets": [],
    "why_it_matters": null,
@@ -3000,7 +3002,7 @@
    ]
   },
   {
-   "id": 121,
+   "id": 122,
    "headline": "How Milei uses Argentina's state advertising budget to reward friends and punish critics",
    "bullets": [],
    "why_it_matters": null,
@@ -3021,7 +3023,7 @@
    ]
   },
   {
-   "id": 122,
+   "id": 123,
    "headline": "Perfil must die!",
    "bullets": [],
    "why_it_matters": null,
@@ -3042,7 +3044,7 @@
    ]
   },
   {
-   "id": 123,
+   "id": 124,
    "headline": "Enrique Piñeyro: ‘Giving money is easy – getting involved is harder’",
    "bullets": [],
    "why_it_matters": null,
@@ -3063,7 +3065,7 @@
    ]
   },
   {
-   "id": 124,
+   "id": 125,
    "headline": "Solidaire: Actor’s NGO turns private wealth into humanitarian action",
    "bullets": [],
    "why_it_matters": null,
@@ -3084,7 +3086,7 @@
    ]
   },
   {
-   "id": 125,
+   "id": 126,
    "headline": "Milei acknowledges recession and softens tone ahead of 2027 campaign",
    "bullets": [],
    "why_it_matters": null,
@@ -3105,7 +3107,7 @@
    ]
   },
   {
-   "id": 126,
+   "id": 127,
    "headline": "Armed group raids Peru border post with Brazil and steals police weapons",
    "bullets": [],
    "why_it_matters": null,
@@ -3126,7 +3128,7 @@
    ]
   },
   {
-   "id": 127,
+   "id": 128,
    "headline": "Brazil sends humanitarian mission to Paraguay as floods kill more than 25",
    "bullets": [],
    "why_it_matters": null,
@@ -3147,7 +3149,7 @@
    ]
   },
   {
-   "id": 128,
+   "id": 129,
    "headline": "Burnham's Christmas message: Falklands 'will remain British for as long as you wish'",
    "bullets": [],
    "why_it_matters": null,
@@ -3168,7 +3170,7 @@
    ]
   },
   {
-   "id": 129,
+   "id": 130,
    "headline": "Falklands, Punta Arenas daily recalls the long tradition of trade links with the Islands",
    "bullets": [],
    "why_it_matters": null,
@@ -3189,7 +3191,7 @@
    ]
   },
   {
-   "id": 130,
+   "id": 131,
    "headline": "MND Local CDMX: Mexico City takes aim at greenwashing, unveils NYE plans",
    "bullets": [],
    "why_it_matters": null,
@@ -3210,7 +3212,7 @@
    ]
   },
   {
-   "id": 131,
+   "id": 132,
    "headline": "Sheinbaum sends Christmas Eve wishes to Mexicans at home and in the US",
    "bullets": [],
    "why_it_matters": null,
@@ -3231,7 +3233,7 @@
    ]
   },
   {
-   "id": 132,
+   "id": 133,
    "headline": "How Mexico’s poinsettias go from Xochimilco greenhouses to Christmas displays",
    "bullets": [],
    "why_it_matters": null,
@@ -3252,7 +3254,7 @@
    ]
   },
   {
-   "id": 133,
+   "id": 134,
    "headline": "America's Christmas table is changing as families grow smaller, older and estranged",
    "bullets": [],
    "why_it_matters": null,
@@ -3273,7 +3275,7 @@
    ]
   },
   {
-   "id": 134,
+   "id": 135,
    "headline": "How America's shrinking child population is reshaping Christmas traditions",
    "bullets": [],
    "why_it_matters": null,
@@ -3294,7 +3296,7 @@
    ]
   },
   {
-   "id": 135,
+   "id": 136,
    "headline": "Why sad Christmas songs make us feel good",
    "bullets": [],
    "why_it_matters": null,
@@ -3315,7 +3317,7 @@
    ]
   },
   {
-   "id": 136,
+   "id": 137,
    "headline": "Witkoff's secret Taliban talks uncovered missing American's fate",
    "bullets": [],
    "why_it_matters": null,
@@ -3336,7 +3338,7 @@
    ]
   },
   {
-   "id": 137,
+   "id": 138,
    "headline": "The Senate's new Instagram celebrities",
    "bullets": [],
    "why_it_matters": null,
@@ -3357,7 +3359,7 @@
    ]
   },
   {
-   "id": 138,
+   "id": 139,
    "headline": "Stronger cryptography is key to building US alliances in Asia and beyond",
    "bullets": [],
    "why_it_matters": null,
@@ -3375,7 +3377,7 @@
    ]
   },
   {
-   "id": 139,
+   "id": 140,
    "headline": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
    "bullets": [],
    "why_it_matters": null,
@@ -3393,7 +3395,7 @@
    ]
   },
   {
-   "id": 140,
+   "id": 141,
    "headline": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
    "bullets": [],
    "why_it_matters": null,
@@ -3411,7 +3413,7 @@
    ]
   },
   {
-   "id": 141,
+   "id": 142,
    "headline": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
    "bullets": [],
    "why_it_matters": null,
@@ -3429,7 +3431,7 @@
    ]
   },
   {
-   "id": 142,
+   "id": 143,
    "headline": "How fast do you lose fitness?",
    "bullets": [],
    "why_it_matters": null,
@@ -3450,7 +3452,7 @@
    ]
   },
   {
-   "id": 143,
+   "id": 144,
    "headline": "China has an anaconda strategy for unifying with Taiwan",
    "bullets": [],
    "why_it_matters": null,
@@ -3471,7 +3473,7 @@
    ]
   },
   {
-   "id": 144,
+   "id": 145,
    "headline": "Cartoon: Silent night?",
    "bullets": [],
    "why_it_matters": null,
@@ -3492,7 +3494,7 @@
    ]
   },
   {
-   "id": 145,
+   "id": 146,
    "headline": "Why China loves “Turandot”, an opera that paints it as barbaric",
    "bullets": [],
    "why_it_matters": null,
@@ -3513,7 +3515,7 @@
    ]
   },
   {
-   "id": 146,
+   "id": 147,
    "headline": "Harry Potter and the economist's nightmare",
    "bullets": [],
    "why_it_matters": null,
@@ -3534,7 +3536,7 @@
    ]
   },
   {
-   "id": 147,
+   "id": 148,
    "headline": "Air Canada jet hits Air New Zealand plane on tarmac at Vancouver International Airport",
    "bullets": [],
    "why_it_matters": null,
@@ -3559,7 +3561,7 @@
    ]
   },
   {
-   "id": 148,
+   "id": 149,
    "headline": "China's MERS cases: Everything we know so far",
    "bullets": [],
    "why_it_matters": null,
@@ -3580,7 +3582,7 @@
    ]
   },
   {
-   "id": 149,
+   "id": 150,
    "headline": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "bullets": [],
    "why_it_matters": null,
@@ -3605,7 +3607,32 @@
    ]
   },
   {
-   "id": 150,
+   "id": 151,
+   "headline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=23961ab9d7b2a1cafcc22d6a5b1a14be",
+   "region": "Africa",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-26T07:15:27+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+    }
+   ]
+  },
+  {
+   "id": 152,
    "headline": "Pope Leo XIV leads Christmas Eve Mass in Vatican City, urges global peace",
    "bullets": [],
    "why_it_matters": null,
@@ -3630,7 +3657,7 @@
    ]
   },
   {
-   "id": 151,
+   "id": 153,
    "headline": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
    "bullets": [],
    "why_it_matters": null,
@@ -3655,49 +3682,130 @@
    ]
   },
   {
-   "id": 152,
-   "headline": "Rohit Pawar calls meeting of NCP(SP) leaders who quit over Delimitation Bill",
+   "id": 154,
+   "headline": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Earlier this month, Rohit Pawar resigned as NCP(SP) general secretary and in-charge, calling the party's support for the women's reservation-linked Delimitation Bill ‘shocking’",
+    "text": "The Guardian has been shadowing outreach workers since September.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/30e62806c15d1dbcfcd3c0181b435c0a6fa7dc86/706_532_3731_2985/master/3731.jpg?width=700&quality=85&auto=format&fit=max&s=028f5634423e709932364e8cd17a812d",
+   "region": "Europe",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-26T08:16:12+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "headline": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+    "source": "The New York Times"
+   },
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
+   "region": "Europe",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-26T08:11:54+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "headline": "50 acres to be donated for setting up Knowledge City in Jewargi: Ajay Dharam Singh",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Minister was speaking at a mass wedding ceremony organised by the Dharam Singh Foundation in Jewargi, Kalaburagi district, to mark the 90th birth anniversary of his father and former CM late N. Dharam Singh, on December 25.",
     "source": "The Hindu"
    },
-   "image": "https://th-i.thgim.com/public/incoming/tu2avy/article71858619.ece/alternates/LANDSCAPE_1200/PTI12_18_2026_000106A.jpg",
+   "image": "https://th-i.thgim.com/public/incoming/q3uh73/article71858645.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_18_30_14_2_AJAY_DHARAM_SINGH_2.JPEG",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-26T07:47:37+00:00",
+   "published": "2026-12-26T08:10:02+00:00",
    "sources": [
     {
      "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-calls-meeting-of-ncpsp-leaders-who-quit-over-delimitation-bill/article71858609.ece"
+     "link": "https://www.thehindu.com/news/national/karnataka/50-acres-to-be-donated-for-setting-up-knowledge-city-in-jewargi-ajay-dharam-singh/article71856480.ece"
     }
    ]
   },
   {
-   "id": 153,
-   "headline": "How a ground robot helps Ukraine evacuate civilians from frontline village",
+   "id": 157,
+   "headline": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her frontline village: on a ground robot.",
-    "source": "South China Morning Post"
+    "text": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove…",
+    "source": "The Guardian"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/bee23999-4ceb-4331-9073-372bfc1f4b03_80a7a031.jpg?itok=sksSGH_j&v=1798269355",
-   "region": "Europe",
-   "topic": "Conflict",
+   "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=700&quality=85&auto=format&fit=max&s=96d95997c2e8ef3686a5eaaf030c4213",
+   "region": "Latin America",
+   "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-26T07:40:08+00:00",
+   "published": "2026-12-26T08:00:17+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379391/how-ground-robot-helps-ukraine-evacuate-civilians-frontline-village"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean"
     }
    ]
   },
   {
-   "id": 154,
+   "id": 158,
+   "headline": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/8881db9b-fed1-4d39-9197-216019a29ba4_20884b67.jpg?itok=3U-RiWL9&v=1797489420",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-26T08:00:07+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last"
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "headline": "Dubai New Year's Eve 2027: Guide to road closures, Metro times and free buses",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/FD2Z54G7ZFHSZGN63IBJBRSCMU?auth=5f0bafa29c3d7bca65311cb1ab6e049416d1bce7883b3a6f06440a72f709e445&smart=true&width=1920&height=1080",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-26T07:42:57+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/uae/2026/12/26/dubai-new-years-eve-2027-guide-to-road-closures-metro-times-and-free-buses/"
+    }
+   ]
+  },
+  {
+   "id": 160,
    "headline": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
    "bullets": [],
    "why_it_matters": null,
@@ -3718,7 +3826,7 @@
    ]
   },
   {
-   "id": 155,
+   "id": 161,
    "headline": "Are influencers changing the way we see car boot sales?",
    "bullets": [],
    "why_it_matters": null,
@@ -3739,7 +3847,7 @@
    ]
   },
   {
-   "id": 156,
+   "id": 162,
    "headline": "What the Middle East needs in 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -3760,28 +3868,28 @@
    ]
   },
   {
-   "id": 157,
-   "headline": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
+   "id": 163,
+   "headline": "Boxing Day rain saves Australia from another probing batting exam",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Foreign minister warns of wider regional conflict, calls for urgent international intervention",
-    "source": "Anadolu Agency"
+    "text": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
+    "source": "ABC Australia"
    },
-   "image": null,
-   "region": "Africa",
-   "topic": "Conflict",
+   "image": "https://live-production.wcms.abc-cdn.net.au/af4b18c222b75a7d34e90a1cc3bc891b?impolicy=wcms_crop_resize&cropH=1178&cropW=2094&xPos=0&yPos=198&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-26T07:05:05+00:00",
+   "published": "2026-12-26T07:06:29+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500"
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834"
     }
    ]
   },
   {
-   "id": 158,
+   "id": 164,
    "headline": "Former Maldives Minister distances himself from Christmas celebration curbs row",
    "bullets": [],
    "why_it_matters": null,
@@ -3802,28 +3910,7 @@
    ]
   },
   {
-   "id": 159,
-   "headline": "Quick hits: The no-ball that never was and an MCG slip 'n' slide",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/f5325ab4f7412ecbab55dbc3be80f91e?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=10&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-26T06:36:07+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770"
-    }
-   ]
-  },
-  {
-   "id": 160,
+   "id": 165,
    "headline": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
    "bullets": [],
    "why_it_matters": null,
@@ -3844,25 +3931,28 @@
    ]
   },
   {
-   "id": 161,
-   "headline": "UAE calls on government and private sectors to immediately report cyber attacks",
+   "id": 166,
+   "headline": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/TV5LRK2D33YAIC4ARPG252HUG4.jpg?auth=9547bf8728c774ddc7d67621ec0742c795af443428e036659b3af36868c8527d&smart=true&width=4000&height=2666",
+   "excerpt": {
+    "text": "Houthi-run broadcaster attributes strikes to Saudi Arabia, provides no information on casualties or damage",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
    "region": "Middle East",
    "topic": "Conflict",
-   "significance": 3,
-   "published": "2026-12-26T06:13:39+00:00",
+   "significance": 4,
+   "published": "2026-12-26T06:12:10+00:00",
    "sources": [
     {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
     }
    ]
   },
   {
-   "id": 162,
+   "id": 167,
    "headline": "US Lowers Trinidad and Tobago Travel Warning",
    "bullets": [],
    "why_it_matters": null,
@@ -3883,7 +3973,7 @@
    ]
   },
   {
-   "id": 163,
+   "id": 168,
    "headline": "Japan's defence minister admits communication failures in soldier's death",
    "bullets": [],
    "why_it_matters": null,
@@ -3904,28 +3994,7 @@
    ]
   },
   {
-   "id": 164,
-   "headline": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-    "source": "The New York Times"
-   },
-   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-26T05:01:08+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html"
-    }
-   ]
-  },
-  {
-   "id": 165,
+   "id": 169,
    "headline": "Anti-fox hunting MP attacked by fox",
    "bullets": [],
    "why_it_matters": null,
@@ -3946,49 +4015,7 @@
    ]
   },
   {
-   "id": 166,
-   "headline": "Labour MPs fear ministers running out of time to ban trail hunting",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=700&quality=85&auto=format&fit=max&s=666b975a11e0502a18589cb36d44dfcb",
-   "region": "Global",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-26T05:00:13+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
-    }
-   ]
-  },
-  {
-   "id": 167,
-   "headline": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=700&quality=85&auto=format&fit=max&s=4017615cb21ecaf25cc8307f914ad26e",
-   "region": "Asia-Pacific",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-26T04:12:09+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone"
-    }
-   ]
-  },
-  {
-   "id": 168,
+   "id": 170,
    "headline": "How Russia sent female prisoners to the front, where abuse awaited them",
    "bullets": [],
    "why_it_matters": null,
@@ -4009,7 +4036,7 @@
    ]
   },
   {
-   "id": 169,
+   "id": 171,
    "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
    "bullets": [],
    "why_it_matters": null,
@@ -4030,7 +4057,7 @@
    ]
   },
   {
-   "id": 170,
+   "id": 172,
    "headline": "Rescuers search for survivors after deadly Ecuador landslides",
    "bullets": [],
    "why_it_matters": null,
@@ -4051,7 +4078,7 @@
    ]
   },
   {
-   "id": 171,
+   "id": 173,
    "headline": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
    "bullets": [],
    "why_it_matters": null,
@@ -4072,7 +4099,7 @@
    ]
   },
   {
-   "id": 172,
+   "id": 174,
    "headline": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left",
    "bullets": [],
    "why_it_matters": null,
@@ -4093,28 +4120,7 @@
    ]
   },
   {
-   "id": 173,
-   "headline": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 26 (Yonhap) -- The Coast Guard said Saturday it is investigating the...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501280005400_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-26T02:31:31+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261226000800315"
-    }
-   ]
-  },
-  {
-   "id": 174,
+   "id": 175,
    "headline": "Christmas: Lawal greets Christians, urges prayers for peace in Zamfara",
    "bullets": [],
    "why_it_matters": null,
@@ -4135,7 +4141,28 @@
    ]
   },
   {
-   "id": 175,
+   "id": 176,
+   "headline": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 26 (Yonhap) -- The coldest weather of the season hit South Korea on ...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/26/AEN20261226000700315_01_i_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-26T00:39:56+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261226000700315"
+    }
+   ]
+  },
+  {
+   "id": 177,
    "headline": "The pilot prepared to sacrifice everything on 9/11",
    "bullets": [],
    "why_it_matters": null,
@@ -4156,7 +4183,7 @@
    ]
   },
   {
-   "id": 176,
+   "id": 178,
    "headline": "German voice actors who fear being dubbed out of existence by AI",
    "bullets": [],
    "why_it_matters": null,
@@ -4177,7 +4204,7 @@
    ]
   },
   {
-   "id": 177,
+   "id": 179,
    "headline": "Love Is Blind South Africa fuels debate over paying bride prices",
    "bullets": [],
    "why_it_matters": null,
@@ -4198,7 +4225,7 @@
    ]
   },
   {
-   "id": 178,
+   "id": 180,
    "headline": "UK to Ban Unlicensed Gambling Firms From Sporting Sponsorship",
    "bullets": [],
    "why_it_matters": null,
@@ -4219,7 +4246,7 @@
    ]
   },
   {
-   "id": 179,
+   "id": 181,
    "headline": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
    "bullets": [],
    "why_it_matters": null,
@@ -4240,7 +4267,7 @@
    ]
   },
   {
-   "id": 180,
+   "id": 182,
    "headline": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
    "bullets": [],
    "why_it_matters": null,
@@ -4261,7 +4288,7 @@
    ]
   },
   {
-   "id": 181,
+   "id": 183,
    "headline": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
    "bullets": [],
    "why_it_matters": null,
@@ -4282,28 +4309,28 @@
    ]
   },
   {
-   "id": 182,
-   "headline": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+   "id": 184,
+   "headline": "Bruce Willis' wife calls for US dementia registry",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
-    "source": "France 24"
+    "text": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "source": "BBC News"
    },
-   "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg",
-   "region": "Europe",
-   "topic": "Sport",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+   "region": "North America",
+   "topic": "Science & Technology",
    "significance": 4,
-   "published": "2026-12-25T20:29:56+00:00",
+   "published": "2026-12-25T21:01:04+00:00",
    "sources": [
     {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": 183,
+   "id": 185,
    "headline": "Ivory Coast opposition party temporarily suspended over leadership row, media reports",
    "bullets": [],
    "why_it_matters": null,
@@ -4324,7 +4351,7 @@
    ]
   },
   {
-   "id": 184,
+   "id": 186,
    "headline": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
    "bullets": [],
    "why_it_matters": null,
@@ -4345,28 +4372,7 @@
    ]
   },
   {
-   "id": 185,
-   "headline": "Rare pygmy hippo born at Virginia zoo days before Christmas",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
-   "region": "North America",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-25T19:25:43+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 186,
+   "id": 187,
    "headline": "Falling birth rates: Russia's controversial anti-abortion drive",
    "bullets": [],
    "why_it_matters": null,
@@ -4387,7 +4393,7 @@
    ]
   },
   {
-   "id": 187,
+   "id": 188,
    "headline": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
    "bullets": [],
    "why_it_matters": null,
@@ -4408,44 +4414,23 @@
    ]
   },
   {
-   "id": 188,
-   "headline": "To spree, or not to spree, that is the question. PSG's transfer window dilemma",
+   "id": 189,
+   "headline": "France suspends fines payment site after hackers leak millions of records",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Verily did the slings and arrows of outrageous fortune descend upon Paris Saint-Germain over 32 days of discontent. On 20 October, Khvicha Kvaratskhelia ruptured the anterior cruciate ligament in his right knee during the Champions League clash against Barcelona at the Parc des Princes.",
+    "text": "Cybercrime detectives were on Friday investigating a breach of the site that processes payment of fines for traffic offences and travelling without a valid ticket on public transport.",
     "source": "RFI"
    },
-   "image": "https://s.rfi.fr/media/display/ec4a2512-fe0e-11f1-9ffd-dda51d11c6f2/w:1024/p:16x9/enrique-3.jpg",
+   "image": "https://s.rfi.fr/media/display/897dbd30-827d-11eb-990b-005056bff430/w:1024/p:16x9/000_1WI048.jpg",
    "region": "Europe",
-   "topic": "Sport",
+   "topic": "Science & Technology",
    "significance": 4,
-   "published": "2026-12-25T16:00:06+00:00",
+   "published": "2026-12-25T16:53:59+00:00",
    "sources": [
     {
      "name": "RFI",
-     "link": "https://www.rfi.fr/en/sports/20261225-psg-christmas-hold-to-spree-or-not-to-spree-that-is-the-question-psg-s-transfer-window-poser"
-    }
-   ]
-  },
-  {
-   "id": 189,
-   "headline": "Ndjili River overflows banks, causing landslides",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/ca8a872e-0065-11f2-a903-216aed18483f/w:1024/p:16x9/EN-20261225-140905-141022-CS.jpg",
-   "region": "Africa",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-25T13:54:41+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
+     "link": "https://www.rfi.fr/en/france/20261225-france-suspends-fines-payment-site-after-hackers-leak-millions-of-records"
     }
    ]
   },
@@ -4472,27 +4457,48 @@
   },
   {
    "id": 191,
-   "headline": "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
+   "headline": "‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.",
+    "text": "A Nova Scotia man discovered what may be the oldest fossilized pine cones near Avalon, N.S.",
     "source": "CBC News"
    },
-   "image": "https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+   "image": "https://i.cbc.ca/ais/78bd5a58-d0bd-4975-9c71-ad2c30254f83,1797968300094/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C1303%2C732%29%3B",
    "region": "North America",
-   "topic": "Environment",
+   "topic": "Culture",
    "significance": 4,
    "published": "2026-12-25T10:00:00+00:00",
    "sources": [
     {
      "name": "CBC News",
-     "link": "https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss"
+     "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotian-pine-cones-potentially-cretaceous-era-9.7472132?cmp=rss"
     }
    ]
   },
   {
    "id": 192,
+   "headline": "Tribe out of tour after Christmas Eve eye surgery",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-25T09:43:10+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 193,
    "headline": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
    "bullets": [],
    "why_it_matters": null,
@@ -4509,27 +4515,6 @@
     {
      "name": "BBC News",
      "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 193,
-   "headline": "The 26 best sports photos of 2026 - and the stories behind them",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job?",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
-   "region": "Global",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-25T08:35:33+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
@@ -4574,48 +4559,129 @@
   },
   {
    "id": 196,
-   "headline": "VIP darshan suspended in view of pilgrim rush at Kanaka Durga temple in Vijayawada",
+   "headline": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Officials said about 1.25 lakh devotees offered prayers to Goddess Durga on Friday, adding that the heavy footfall is likely to continue on Saturday and Sunday",
-    "source": "The Hindu"
+    "text": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly…",
+    "source": "The Guardian"
    },
-   "image": "https://th-i.thgim.com/public/incoming/2r7q32/article71858612.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2012.16.19%201.jpeg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
+   "image": "https://i.guim.co.uk/img/media/db5cf5b9ba32e85cd4611fe5168ebdea9aa4fb7d/222_0_6563_5250/master/6563.jpg?width=700&quality=85&auto=format&fit=max&s=b20d917ffcd1f4335ddc69a615ee9b70",
+   "region": "Europe",
+   "topic": "Culture",
    "significance": 4,
-   "published": "2026-12-26T07:45:22+00:00",
+   "published": "2026-12-26T08:08:26+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/cities/Vijayawada/vip-darshan-suspended-in-view-of-pilgrim-rush-at-kanaka-durga-temple-in-vijayawada/article71858534.ece"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori"
     }
    ]
   },
   {
    "id": 197,
-   "headline": "Xi urges Politburo to resist ‘corrosive influence’ at year-end meeting",
+   "headline": "Photos: Christmas Celebrations Around the World",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "President Xi Jinping urged Communist Party cadres to “resist predatory luring and corrosive influence” at all times and in all places as he presided over the Politburo’s year-end meeting.",
-    "source": "South China Morning Post"
+    "text": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+    "source": "The New York Times"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/2b7ff232-c2c1-4a7b-89fe-1127ff6162e2_882fae81.jpg?itok=oEsddQmW&v=1798267342",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
+   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg",
+   "region": "Global",
+   "topic": "Culture",
    "significance": 4,
-   "published": "2026-12-26T07:00:08+00:00",
+   "published": "2026-12-26T08:04:20+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting"
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html"
     }
    ]
   },
   {
    "id": 198,
+   "headline": "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Union Minister Nitin Gadkari said some motorists hide or tamper with their registration plates to avoid paying tolls, with some even smearing cow dung on them before driving through",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/56hdxv/article71858432.ece/alternates/LANDSCAPE_1200/TOLL%20PLAZA%20STORY%20DELHI%202025_18_09_10.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T08:09:08+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/how-is-the-govt-tackling-toll-evasion-in-its-multi-lane-free-flow-system-explained/article71858377.ece"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "headline": "Labour MPs fear ministers running out of time to ban trail hunting",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=700&quality=85&auto=format&fit=max&s=666b975a11e0502a18589cb36d44dfcb",
+   "region": "Global",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-26T05:00:13+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "headline": "Force-pitality: mainland Chinese tourist loses valuables, spends night at police station",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A teenager visiting Hong Kong from mainland China found herself unexpectedly having to stay overnight at a police station on Christmas Eve after she allegedly left her valuables and identity documents in a taxi, the South China Morning Post has learned.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/87fbeace-4d49-4c58-bbff-596fd2b3de19_9d4f4582.jpg?itok=Pmmdi1HA&v=1798271929",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T07:58:53+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/hong-kong/society/article/3379395/force-pitality-mainland-chinese-tourist-loses-valuables-spends-night-police-station"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "headline": "UAE calls on government and private sectors to immediately report cyber attacks",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/TV5LRK2D33YAIC4ARPG252HUG4.jpg?auth=9547bf8728c774ddc7d67621ec0742c795af443428e036659b3af36868c8527d&smart=true&width=4000&height=2666",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 3,
+   "published": "2026-12-26T06:13:39+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/"
+    }
+   ]
+  },
+  {
+   "id": 202,
    "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
    "bullets": [],
    "why_it_matters": null,
@@ -4636,7 +4702,7 @@
    ]
   },
   {
-   "id": 199,
+   "id": 203,
    "headline": "China warns of global economic chaos over US chip law",
    "bullets": [],
    "why_it_matters": null,
@@ -4657,7 +4723,7 @@
    ]
   },
   {
-   "id": 200,
+   "id": 204,
    "headline": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
    "bullets": [],
    "why_it_matters": null,
@@ -4678,28 +4744,28 @@
    ]
   },
   {
-   "id": 201,
-   "headline": "Houthis report airstrikes on 2 Red Sea ports in western Yemen",
+   "id": 205,
+   "headline": "Quick hits: The no-ball that never was and an MCG slip 'n' slide",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Houthi-run broadcaster attributes strikes to Saudi Arabia, provides no information on casualties or damage",
-    "source": "Anadolu Agency"
+    "text": "Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.",
+    "source": "ABC Australia"
    },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Conflict",
+   "image": "https://live-production.wcms.abc-cdn.net.au/f5325ab4f7412ecbab55dbc3be80f91e?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=10&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-26T06:12:10+00:00",
+   "published": "2026-12-26T06:36:07+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477"
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770"
     }
    ]
   },
   {
-   "id": 202,
+   "id": 206,
    "headline": "Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration",
    "bullets": [],
    "why_it_matters": null,
@@ -4720,28 +4786,7 @@
    ]
   },
   {
-   "id": 203,
-   "headline": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/5fd29053358153d95002805aac51b2be?impolicy=wcms_crop_resize&cropH=540&cropW=960&xPos=0&yPos=237&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-26T06:31:02+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990"
-    }
-   ]
-  },
-  {
-   "id": 204,
+   "id": 207,
    "headline": "Japan to require developers to protect rare species",
    "bullets": [],
    "why_it_matters": null,
@@ -4762,25 +4807,28 @@
    ]
   },
   {
-   "id": 205,
-   "headline": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
+   "id": 208,
+   "headline": "Citing unspecified 'special operations,' US aviation regulator reroutes South Florida-bound flights in area near Cuba",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/YYBS4VTKZRUIMVNWQQBAWKWSWA.jpg?auth=878905e38612a207493917442469ec7f131f36b8d2a6976f20d0a7c8ecb25af4&smart=true&width=3352&height=2202",
-   "region": "Middle East",
+   "excerpt": {
+    "text": "Advisory in Miami, Fort Lauderdale areas currently runs through Saturday evening",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "North America",
    "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-26T04:00:00+00:00",
+   "significance": 4,
+   "published": "2026-12-26T04:44:07+00:00",
    "sources": [
     {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/americas/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flights-in-area-near-cuba/4171466"
     }
    ]
   },
   {
-   "id": 206,
+   "id": 209,
    "headline": "Old Mutual Members Hit by Supplier Breach",
    "bullets": [],
    "why_it_matters": null,
@@ -4801,7 +4849,7 @@
    ]
   },
   {
-   "id": 207,
+   "id": 210,
    "headline": "Cockroaches, memes and cricket: What got India talking in 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -4822,28 +4870,7 @@
    ]
   },
   {
-   "id": 208,
-   "headline": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-    "source": "The New York Times"
-   },
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-26T02:52:16+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-    }
-   ]
-  },
-  {
-   "id": 209,
+   "id": 211,
    "headline": "German winemakers go teetotal as drinkers shy away from alcohol",
    "bullets": [],
    "why_it_matters": null,
@@ -4860,48 +4887,6 @@
     {
      "name": "Financial Times",
      "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 210,
-   "headline": "Floating drones use UV light to clear US lakes of dangerous algae",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=700&quality=85&auto=format&fit=max&s=3f6f702f20652a44333fb89f4c8a4af7",
-   "region": "North America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-25T12:00:53+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
-    }
-   ]
-  },
-  {
-   "id": 211,
-   "headline": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=fb843914f750d54cfe3148aecf25bfd3",
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-26T02:14:08+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
     }
    ]
   },
@@ -4991,27 +4976,6 @@
   },
   {
    "id": 216,
-   "headline": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 26 (Yonhap) -- The coldest weather of the season hit South Korea on ...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/26/AEN20261226000700315_01_i_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-26T00:39:56+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261226000700315"
-    }
-   ]
-  },
-  {
-   "id": 217,
    "headline": "‘My administration spent over N38bn in Anka LGA,’ Lawal reveals at rally",
    "bullets": [],
    "why_it_matters": null,
@@ -5028,6 +4992,27 @@
     {
      "name": "Premium Times",
      "link": "https://www.premiumtimesng.com/promoted/934865-my-administration-spent-over-n38bn-in-anka-lga-lawal-reveals-at-rally.html"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "headline": "Top headlines in major S. Korean newspapers",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 26 (Yonhap) -- The following are the top headlines in major South Ko...",
+    "source": "Yonhap"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T00:09:57+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261226000500315"
     }
    ]
   },
@@ -5117,43 +5102,43 @@
   },
   {
    "id": 222,
-   "headline": "Myanmar: Tense Christmas in Karen region",
+   "headline": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable.",
+    "text": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
     "source": "France 24"
    },
-   "image": "https://s.france24.com/media/display/3256bb96-0072-11f2-8284-93f4f5b28d02/w:1024/p:16x9/EN-20261225-151113-151318-CS.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
+   "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg",
+   "region": "Europe",
+   "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-25T14:50:44+00:00",
+   "published": "2026-12-25T20:29:56+00:00",
    "sources": [
     {
      "name": "France 24",
-     "link": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region"
+     "link": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch"
     }
    ]
   },
   {
    "id": 223,
-   "headline": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
+   "headline": "Rare pygmy hippo born at Virginia zoo days before Christmas",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women who inspired the world.",
-    "source": "France 24"
+    "text": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+    "source": "BBC News"
    },
-   "image": "https://s.france24.com/media/display/16b52a3a-feb0-11f1-ae7b-dda51d11c6f2/w:1024/p:16x9/mxzwovyg.jfif",
-   "region": "Europe",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
+   "region": "North America",
    "topic": "Culture",
    "significance": 4,
-   "published": "2026-12-25T12:50:00+00:00",
+   "published": "2026-12-25T19:25:43+00:00",
    "sources": [
     {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
@@ -5243,48 +5228,27 @@
   },
   {
    "id": 228,
-   "headline": "Ugandan opposition leader and former army chief freed after 'subversion' charge",
+   "headline": "To spree, or not to spree, that is the question. PSG's transfer window dilemma",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Gregory Mugisha Muntu, an opposition leader and Uganda's former army chief, has been released from detention, his political party said on Friday, 10 days after he was arrested on charges of subversion.",
+    "text": "Verily did the slings and arrows of outrageous fortune descend upon Paris Saint-Germain over 32 days of discontent. On 20 October, Khvicha Kvaratskhelia ruptured the anterior cruciate ligament in his right knee during the Champions League clash against Barcelona at the Parc des Princes.",
     "source": "RFI"
    },
-   "image": "https://s.rfi.fr/media/display/38a4c252-f912-11f1-9771-c96e65c7c051/w:1024/p:16x9/2026-12-15T195029Z-1743927254-RC2NN597ETES-RTRMADP-3-UGANDA-POLITICS.jpg",
-   "region": "Africa",
-   "topic": "Politics",
+   "image": "https://s.rfi.fr/media/display/ec4a2512-fe0e-11f1-9ffd-dda51d11c6f2/w:1024/p:16x9/enrique-3.jpg",
+   "region": "Europe",
+   "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-25T14:26:39+00:00",
+   "published": "2026-12-25T16:00:06+00:00",
    "sources": [
     {
      "name": "RFI",
-     "link": "https://www.rfi.fr/en/africa/20261225-ugandan-opposition-leader-and-former-army-chief-freed-after-subversion-charge"
+     "link": "https://www.rfi.fr/en/sports/20261225-psg-christmas-hold-to-spree-or-not-to-spree-that-is-the-question-psg-s-transfer-window-poser"
     }
    ]
   },
   {
    "id": 229,
-   "headline": "Santa visits war-torn Goma, DRC",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/796f2aa2-0056-11f2-bad0-b345180e84f4/w:1024/p:16x9/EN-20261225-121029-121159-CS.jpg",
-   "region": "Africa",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-25T11:37:59+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/santa-visits-war-torn-goma-drc"
-    }
-   ]
-  },
-  {
-   "id": 230,
    "headline": "Singapore set to charge Megaspeed over chip diversion",
    "bullets": [],
    "why_it_matters": null,
@@ -5305,23 +5269,44 @@
    ]
   },
   {
-   "id": 231,
-   "headline": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+   "id": 230,
+   "headline": "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "At this point, it would be easier to list the companies and institutions that weren't hacked in 2026. Month by month, breach by breach, here's a look at the cyberattacks that affected Canadians this year.",
+    "text": "As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.",
     "source": "CBC News"
    },
-   "image": "https://i.cbc.ca/ais/7b088083-0a64-4a97-8865-c21eb136a108,1797951882406/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C339%2C5412%2C3044%29%3B",
+   "image": "https://i.cbc.ca/ais/a639fa97-1c49-4ed6-82da-29bab0642467,1797437821330/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
    "region": "North America",
-   "topic": "Economics",
+   "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-25T09:00:00+00:00",
+   "published": "2026-12-25T10:00:00+00:00",
    "sources": [
     {
      "name": "CBC News",
-     "link": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss"
+     "link": "https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "headline": "The 26 best sports photos of 2026 - and the stories behind them",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job?",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
+   "region": "Global",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-25T08:35:33+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
@@ -5348,27 +5333,6 @@
   },
   {
    "id": 233,
-   "headline": "What is it like to play sport on Christmas Day?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/28a6/live/d7a8a740-feeb-11f1-9d10-b1d652b84ce0.jpg",
-   "region": "Global",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-25T08:13:50+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 234,
    "headline": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
    "bullets": [],
    "why_it_matters": null,
@@ -5386,49 +5350,130 @@
    ]
   },
   {
-   "id": 235,
-   "headline": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
+   "id": 234,
+   "headline": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The police said Merileve was arrested last month for illegally entering India through Dhanushkodi in Ramanathapuram district using a fake passport. He was lodged at the Cheyyar Foreigner Special Camp.",
-    "source": "The Hindu"
+    "text": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas…",
+    "source": "The Guardian"
    },
-   "image": "https://th-i.thgim.com/public/incoming/g7oxzl/article71858525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2011.58.00.jpeg",
-   "region": "North America",
-   "topic": "Politics",
+   "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=700&quality=85&auto=format&fit=max&s=a05b12b9fc6dc241e1f092bda5a30e46",
+   "region": "Europe",
+   "topic": "Conflict",
    "significance": 4,
-   "published": "2026-12-26T07:41:41+00:00",
+   "published": "2026-12-26T05:10:34+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-fake-passport-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "headline": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+    "source": "The New York Times"
+   },
+   "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-26T05:01:08+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html"
     }
    ]
   },
   {
    "id": 236,
-   "headline": "Japan lawmakers visit execution chamber amid lack of debate on death penalty",
+   "headline": "MLAs, MPs, former Ministers, legislators invited for Sunday’s general council meeting of the AIADMK: “Agri” Krishnamurthy",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "A group of Japanese lawmakers recently visited an execution chamber at a detention facility in Tokyo, marking the first such inspection in more than a decade by a House of Representatives committee dealing with judicial affairs.",
-    "source": "South China Morning Post"
+    "text": "In the wake of rebellion against his leadership in mid-May, Edappadi Palaniswami removed close to 30 district secretaries from their positions and replaced them with his nominees",
+    "source": "The Hindu"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/81dec3d4-a681-4e6c-8f4a-1d2934d03d4a_bfcf58de.jpg?itok=8JCQmccN&v=1798266317",
+   "image": "https://th-i.thgim.com/public/incoming/w0t1mw/article71858646.ece/alternates/LANDSCAPE_1200/IMG_EDAPPADI_K_PALANISWA_2_1_BEDN8GL0.jpg",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-26T06:25:25+00:00",
+   "published": "2026-12-26T08:08:17+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/asia/east-asia/article/3379386/japan-lawmakers-visit-execution-chamber-amid-lack-debate-death-penalty"
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/mlas-mps-former-ministers-legislators-invited-for-sundays-general-council-meeting-of-the-aiadmk-agri-krishnamurthy/article71858627.ece"
     }
    ]
   },
   {
    "id": 237,
+   "headline": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that’s been cleaning lake water in northern Ohio.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=700&quality=85&auto=format&fit=max&s=3f6f702f20652a44333fb89f4c8a4af7",
+   "region": "North America",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-25T12:00:53+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
+    }
+   ]
+  },
+  {
+   "id": 238,
+   "headline": "How a ground robot helps Ukraine evacuate civilians from frontline village",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her frontline village: on a ground robot.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/bee23999-4ceb-4331-9073-372bfc1f4b03_80a7a031.jpg?itok=sksSGH_j&v=1798269355",
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-26T07:40:08+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379391/how-ground-robot-helps-ukraine-evacuate-civilians-frontline-village"
+    }
+   ]
+  },
+  {
+   "id": 239,
+   "headline": "How an Abu Dhabi-backed energy project is set to transform life in a corner of Argentina",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/YYBS4VTKZRUIMVNWQQBAWKWSWA.jpg?auth=878905e38612a207493917442469ec7f131f36b8d2a6976f20d0a7c8ecb25af4&smart=true&width=3352&height=2202",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-26T04:00:00+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/"
+    }
+   ]
+  },
+  {
+   "id": 240,
    "headline": "Sailing-Favourite Tribeca Loyal takes lead in choppy start to Sydney-to-Hobart race",
    "bullets": [],
    "why_it_matters": null,
@@ -5446,7 +5491,7 @@
    ]
   },
   {
-   "id": 238,
+   "id": 241,
    "headline": "No turkey and a dip in the hot tub - living off-grid over the festive season",
    "bullets": [],
    "why_it_matters": null,
@@ -5467,7 +5512,7 @@
    ]
   },
   {
-   "id": 239,
+   "id": 242,
    "headline": "Humiliation is a pillar of Zionism",
    "bullets": [],
    "why_it_matters": null,
@@ -5488,28 +5533,28 @@
    ]
   },
   {
-   "id": 240,
-   "headline": "Citing unspecified 'special operations,' US aviation regulator reroutes South Florida-bound flights in area near Cuba",
+   "id": 243,
+   "headline": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Advisory in Miami, Fort Lauderdale areas currently runs through Saturday evening",
-    "source": "Anadolu Agency"
+    "text": "An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.",
+    "source": "ABC Australia"
    },
-   "image": null,
-   "region": "North America",
+   "image": "https://live-production.wcms.abc-cdn.net.au/5fd29053358153d95002805aac51b2be?impolicy=wcms_crop_resize&cropH=540&cropW=960&xPos=0&yPos=237&width=862&height=485",
+   "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-26T04:44:07+00:00",
+   "published": "2026-12-26T06:31:02+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/americas/citing-unspecified-special-operations-us-aviation-regulator-reroutes-south-florida-bound-flights-in-area-near-cuba/4171466"
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990"
     }
    ]
   },
   {
-   "id": 241,
+   "id": 244,
    "headline": "India, Nepal committed to taking ties to new heights: Modi",
    "bullets": [],
    "why_it_matters": null,
@@ -5530,67 +5575,49 @@
    ]
   },
   {
-   "id": 242,
-   "headline": "Electrolux says credit card-skimming code affected its websites since September",
+   "id": 245,
+   "headline": "The quest to achieve affordability in an age of shocks is a treacherous one",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.",
-    "source": "ABC Australia"
+    "text": "An important lesson from this era of shocks is that while central banks are focused on the inflation rate, most people are fixated on the price level.",
+    "source": "The Japan Times"
    },
-   "image": "https://live-production.wcms.abc-cdn.net.au/a42a2f0aa4e82f8299db290c8dd84286?impolicy=wcms_crop_resize&cropH=867&cropW=1542&xPos=607&yPos=112&width=862&height=485",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578459.jpg",
    "region": "Asia-Pacific",
    "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-26T05:45:50+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944"
-    }
-   ]
-  },
-  {
-   "id": 243,
-   "headline": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "South Korea and the U.S. have agreed to resume working-level talks on the submarine project after their leaders met earlier this month.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581240.JPG",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-26T04:43:00+00:00",
+   "published": "2026-12-26T01:36:00+00:00",
    "sources": [
     {
      "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/"
+     "link": "https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/"
     }
    ]
   },
   {
-   "id": 244,
-   "headline": "Most anticipated films of 2027, from Shrek 5 to Avengers: Secret Wars",
+   "id": 246,
+   "headline": "US naval warship seen near Cuba as tensions mount: Report",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/CDUNW5SOENCARGTZYBCSWNQAUQ.jpg?auth=c8245b29209245f4969ead8190660bb8150ca32c59e5f880196e3ef03548981e&smart=true&width=3840&height=1632",
-   "region": "Middle East",
-   "topic": "Culture",
-   "significance": 3,
-   "published": "2026-12-26T02:38:00+00:00",
+   "excerpt": {
+    "text": "Cruise passengers captured images of vessel carrying helicopters on Christmas Eve",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-26T04:05:26+00:00",
    "sources": [
     {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/arts-culture/2026/12/26/most-anticipated-films-of-2027/"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/americas/us-naval-warship-seen-near-cuba-as-tensions-mount-report/4171464"
     }
    ]
   },
   {
-   "id": 245,
+   "id": 247,
    "headline": "Durban Landlord Gets Suspended Jail Term",
    "bullets": [],
    "why_it_matters": null,
@@ -5611,7 +5638,7 @@
    ]
   },
   {
-   "id": 246,
+   "id": 248,
    "headline": "Harry Potter fans and critics give their verdicts on new TV show",
    "bullets": [],
    "why_it_matters": null,
@@ -5632,28 +5659,7 @@
    ]
   },
   {
-   "id": 247,
-   "headline": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
-    "source": "The New York Times"
-   },
-   "image": null,
-   "region": "Global",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-26T00:15:15+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html"
-    }
-   ]
-  },
-  {
-   "id": 248,
+   "id": 249,
    "headline": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
    "bullets": [],
    "why_it_matters": null,
@@ -5674,44 +5680,23 @@
    ]
   },
   {
-   "id": 249,
-   "headline": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a myrrh-scented candle, rather than chunks of aromatic tree resin.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/23a023837486a46e2b029f25f9e987684a909f0f/797_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1d0e44e7238704c6a325d4b5095c5f02",
-   "region": "Europe",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-25T11:00:51+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk"
-    }
-   ]
-  },
-  {
    "id": 250,
-   "headline": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+   "headline": "Guatemalan migrants deported from the US face a difficult homecoming",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire.",
-    "source": "The Guardian"
+    "text": "More than 111,000 Guatemalan migrants have been sent back to their home country since Donald Trump returned to power in January 2025. Once back, they face unemployment, violence, and, for those forced to leave behind spouses and children, despair.",
+    "source": "Le Monde"
    },
-   "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0cad9c0eff2bb8db8f765f20d3eebd60",
-   "region": "Europe",
-   "topic": "Conflict",
+   "image": "https://img.lemde.fr/2026/12/23/290/0/5855/2927/644/322/60/0/a296edb_upload-1-4mkqpra8sklj-2612-gtm-deportedmigrants-005.JPG",
+   "region": "North America",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-25T21:54:32+00:00",
+   "published": "2026-12-25T22:07:59+00:00",
    "sources": [
     {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/25/guatemalan-migrants-deported-from-the-us-face-a-difficult-homecoming_6812930_4.html"
     }
    ]
   }
