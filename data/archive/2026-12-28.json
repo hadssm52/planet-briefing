@@ -1,22 +1,22 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T15:50:27+00:00",
+ "generated_at": "2026-12-28T16:20:45+00:00",
  "top_ids": [
-  17,
+  37,
   15,
+  23,
   77,
   43,
   41,
   47,
+  38,
   1,
-  61,
-  23,
-  75
+  61
  ],
  "stats": {
-  "feeds_ok": 66,
-  "feeds_failed": 4,
-  "items": 2764,
+  "feeds_ok": 68,
+  "feeds_failed": 2,
+  "items": 2818,
   "stories": 250,
   "input_tokens": 0,
   "output_tokens": 0,
@@ -47,6 +47,10 @@
      "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
     },
     {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+    },
+    {
      "name": "The Japan Times",
      "link": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/"
     },
@@ -61,10 +65,6 @@
     {
      "name": "DW",
      "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
     },
     {
      "name": "PBS NewsHour",
@@ -99,6 +99,31 @@
   },
   {
    "id": 3,
+   "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, was shutting its doors for good on Sunday after 170 years of business.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/16626264-02a2-11f2-8a52-b345180e84f4/w:1024/p:16x9/EN-20261228-101758-101941-CS.jpg",
+   "region": "Europe",
+   "topic": "Economics",
+   "significance": 6,
+   "published": "2026-12-28T09:54:09+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good"
+    },
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 4,
    "headline": "Cyberattack on Italian payment group Nexi exposes data of 42,000 transactions",
    "bullets": [],
    "why_it_matters": null,
@@ -115,27 +140,6 @@
     {
      "name": "Anadolu Agency",
      "link": "https://www.aa.com.tr/en/europe/cyberattack-on-italian-payment-group-nexi-exposes-data-of-42-000-transactions/4173805"
-    }
-   ]
-  },
-  {
-   "id": 4,
-   "headline": "Germany's confectioners prepare lucky marzipan pigs for New Year",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Marzipan is said to have arrived in the German city of Lübeck via merchants travelling the Baltic Sea's trade routes in the Middle Ages.",
-    "source": "Euronews"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-28T14:40:14+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/28/germanys-confectioners-prepare-lucky-marzipan-pigs-for-new-year"
     }
    ]
   },
@@ -383,7 +387,7 @@
    "region": "North America",
    "topic": "Politics",
    "significance": 10,
-   "published": "2026-12-28T15:48:45+00:00",
+   "published": "2026-12-28T16:12:10+00:00",
    "sources": [
     {
      "name": "The New York Times",
@@ -394,16 +398,16 @@
      "link": "https://www.bloomberg.com/news/live-blog/2026-12-28/us-strikes-cuba-live-updates"
     },
     {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-havana-port-strikes-trump-talks-of-freeing-cuba"
+    },
+    {
      "name": "Axios",
      "link": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones"
     },
     {
      "name": "PBS NewsHour",
      "link": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana"
     },
     {
      "name": "NPR",
@@ -431,7 +435,7 @@
     },
     {
      "name": "Nikkei Asia",
-     "link": "https://asia.nikkei.com/spotlight/trump-administration/us-strikes-cuba-trump-says-targeting-military-facilities"
+     "link": "https://asia.nikkei.com/spotlight/trump-administration/trump-calls-us-strike-on-cuba-military-facilities-complete-success"
     }
    ]
   },
@@ -478,98 +482,38 @@
   },
   {
    "id": 17,
-   "headline": "What to Know About the U.S. Military Strikes on Cuba",
+   "headline": "Trump Defends Cuba Attack, Warns Against Retaliation",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
-    "source": "The New York Times"
+    "text": "President Donald Trump calls the US strikes on a military facility and naval shipyard in the Port of Havana a success during a news conference at his Mar-a-Lago club in Florida. (Source: Bloomberg)",
+    "source": "Bloomberg"
    },
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
+   "image": "https://live-production.wcms.abc-cdn.net.au/29881aecf6cba084c4a8888e3cf1bd54?impolicy=wcms_crop_resize&cropH=2238&cropW=3978&xPos=0&yPos=119&width=862&height=485",
    "region": "North America",
    "topic": "Economics",
    "significance": 10,
-   "published": "2026-12-28T15:37:59+00:00",
+   "published": "2026-12-28T15:59:47+00:00",
    "sources": [
     {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss"
-    },
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/world/un-chief-condemns-us-military-strikes-against-cuba-urges-restraint/4173784"
-    },
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_worldnews"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba"
-    },
-    {
      "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video-my7cfu3p"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
-    },
-    {
-     "name": "Axios",
-     "link": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
-    },
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536"
-    },
-    {
-     "name": "Buenos Aires Times",
-     "link": "https://www.batimes.com.ar/news/latin-america/trump-launches-precision-strike-against-cuba.phtml"
-    },
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/28/world-reacts-to-us-strike-on-cuba_6814646_4.html"
-    },
-    {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/12/28/2026/us-launches-strikes-on-cuba"
-    },
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba"
-    },
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396"
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-defends-cuba-attack-warns-against-retaliation-video"
     },
     {
      "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+     "link": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
     },
     {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/"
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960"
     },
     {
-     "name": "RFI",
-     "link": "https://www.rfi.fr/en/international/20261228-french-left-calls-for-action-as-trump-launches-military-strike-on-cuba"
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss"
     },
     {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/28/us-builds-up-military-presence-near-cuba-as-trump-speaks-of-liberating-the-island?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation"
     }
    ]
   },
@@ -612,27 +556,6 @@
   },
   {
    "id": 19,
-   "headline": "Powerful storms bringing heavy rain and snow to east and west US coasts",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Several inches of rain, strong winds and flooding forecast across wide swath from North Carolina to Maine A powerful, intensifying storm brought heavy snow, drenching rain and strong winds to the eastern seaboard on Monday, disrupting travelers returning from a holiday weekend and commuting in the year’s final week as…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/b24ca511911fa7f39cf120008a73494e4c285d15/387_0_3735_2989/master/3735.jpg?width=700&quality=85&auto=format&fit=max&s=3a0ce7dd6c9953000e7392640ca0d79b",
-   "region": "North America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-28T14:37:53+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
-    }
-   ]
-  },
-  {
-   "id": 20,
    "headline": "Seven pieces of good US environment news that defied Trump’s rollbacks",
    "bullets": [],
    "why_it_matters": null,
@@ -649,6 +572,27 @@
     {
      "name": "The Guardian",
      "link": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "headline": "The electricity trends driving America's energy future",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Data: U.S. Energy Information Administration ( Monthly Energy Review and Short-Term Energy Outlook ) Note: Dashed lines indicate EIA estimates for 2026 and forecasts for 2027.",
+    "source": "Axios"
+   },
+   "image": "https://datawrapper.dwcdn.net/hlTrr/fallback.png",
+   "region": "North America",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-28T10:20:04+00:00",
+   "sources": [
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting"
     }
    ]
   },
@@ -696,75 +640,95 @@
   },
   {
    "id": 23,
-   "headline": "Cuba’s President condemns US attack as ‘completely unjustified’",
+   "headline": "What to Know About the U.S. Military Strikes on Cuba",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "President Donald Trump said American F-35 fighter jets dropped 32 precision-guided bombs on Cuba overnight.",
-    "source": "Premium Times"
+    "text": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+    "source": "The New York Times"
    },
-   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/01/Screenshot_6-1-2026_192141_x.com_.jpeg?fit=652%2C341&ssl=1",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
    "region": "North America",
    "topic": "Conflict",
    "significance": 10,
-   "published": "2026-12-28T14:57:09+00:00",
+   "published": "2026-12-28T15:37:59+00:00",
    "sources": [
     {
-     "name": "Premium Times",
-     "link": "https://www.premiumtimesng.com/news/headlines/935287-cubas-president-condemns-us-attack-as-completely-unjustified.html"
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
     },
     {
-     "name": "Axios",
-     "link": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss"
     },
     {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-severs-diplomatic-ties-with-us-after-airstrike-on-havana"
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime"
     },
     {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+     "name": "Euronews",
+     "link": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba"
     },
     {
-     "name": "Buenos Aires Times",
-     "link": "https://www.batimes.com.ar/news/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml"
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_worldnews"
     },
     {
-     "name": "The Washington Post",
-     "link": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/"
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba"
+    },
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+    },
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/"
+    },
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/28/us-builds-up-military-presence-near-cuba-as-trump-speaks-of-liberating-the-island?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ]
   },
   {
    "id": 24,
-   "headline": "The Cuban drones that Trump claims threatened the US",
+   "headline": "US strike on Cuba raises questions over Trump’s wider ambitions in western hemisphere",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
-    "source": "Financial Times"
+    "text": "The US military strike on Cuba on Monday after weeks of sabre rattling sent shock waves around the globe, an operation that US President Donald Trump described as “completely successful” and that several world leaders condemned.",
+    "source": "South China Morning Post"
    },
-   "image": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=700&quality=85&auto=format&fit=max&s=2fb70684eb83a2fa0032a09da0ada8d2",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/6e7a33ee-dcba-4b83-873b-bf75bb901b41_43c6bc55.jpg?itok=TgT2i2U3&v=1798473238",
    "region": "North America",
    "topic": "Conflict",
    "significance": 10,
-   "published": "2026-12-28T15:46:07+00:00",
+   "published": "2026-12-28T15:54:08+00:00",
    "sources": [
     {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1"
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/us/article/3379594/us-strike-cuba-draws-global-condemnation-trump-warns-further-action"
     },
     {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/world/us-will-never-be-threatened-in-hemisphere-trump-says-after-cuba-strikes/4173792"
     },
     {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/28/us-strikes-havana-port-trump-says-cuban-drone-programme-destroyed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html"
     },
     {
-     "name": "The Economist",
-     "link": "https://www.economist.com/podcasts/2026/12/28/cuban-ordeals-trump-launches-strike"
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/democrats-face-question-of-how-to-halt-trump-s-global-strikes"
     }
    ]
   },
@@ -904,6 +868,31 @@
   },
   {
    "id": 31,
+   "headline": "Gauging the Threat of Cuba’s Military Capabilities",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "President Donald Trump defended his attack on a Cuban naval shipyard Monday with claims that the government in Havana had been secretly building a weapons program he called a “direct threat to our homeland.” Col.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Economics",
+   "significance": 6,
+   "published": "2026-12-28T16:13:58+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/gauging-the-threat-of-cuba-s-military-capabilities-video"
+    },
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/europe/slovak-premier-says-cuba-poses-no-threat-to-anyone-condemns-us-military-action/4173737"
+    }
+   ]
+  },
+  {
+   "id": 32,
    "headline": "Trump Has ‘Obligation’ to Strike Cuba Over Weapons, Rubio Says",
    "bullets": [],
    "why_it_matters": null,
@@ -924,27 +913,6 @@
     {
      "name": "Axios",
      "link": "https://www.axios.com/2026/12/28/cuba-trump-attack-strike-weapons"
-    }
-   ]
-  },
-  {
-   "id": 32,
-   "headline": "Brazil Stocks Trim Losses After Cuba Strike",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Brazil's main stock index dipped 1.09% after the US strike on Havana, then recovered to a 0.56% loss. The real weakened to R$5.68 per dollar.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-28T14:43:59+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/brazil-stocks-trim-losses-after-us-cuba-strike-dec-28-2026/"
     }
    ]
   },
@@ -1042,63 +1010,119 @@
   },
   {
    "id": 37,
-   "headline": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+   "headline": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-    "source": "NPR"
+    "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
+    "source": "The New York Times"
    },
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-reax-sub-qlgh/28int-cuba-live-global-reax-sub-qlgh-mediumSquareAt3X.jpg",
    "region": "Latin America",
    "topic": "Conflict",
    "significance": 10,
-   "published": "2026-12-28T15:00:24+00:00",
+   "published": "2026-12-28T16:07:57+00:00",
    "sources": [
     {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
     },
     {
      "name": "Bloomberg",
      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-military-strikes-on-cuba-condemned-from-china-to-brazil"
     },
     {
+     "name": "Buenos Aires Times",
+     "link": "https://www.batimes.com.ar/news/latin-america/cuban-president-says-us-attack-is-totally-unjustified.phtml"
+    },
+    {
      "name": "Al Jazeera",
      "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss"
     },
     {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/28/world-reacts-to-us-strike-on-cuba_6814646_4.html"
     },
     {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html"
+     "name": "Semafor",
+     "link": "https://www.semafor.com/article/12/28/2026/us-launches-strikes-on-cuba"
+    },
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba"
+    },
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396"
+    },
+    {
+     "name": "RFI",
+     "link": "https://www.rfi.fr/en/international/20261228-french-left-calls-for-action-as-trump-launches-military-strike-on-cuba"
+    },
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba"
+    },
+    {
+     "name": "The Washington Post",
+     "link": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/"
     }
    ]
   },
   {
    "id": 38,
-   "headline": "Cuban president vows to ‘repel any aggression’ after US strikes Havana sites",
+   "headline": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The United States carried out a precision strike against Cuba to “eliminate its offensive drone and missile programme”, US President Donald Trump announced on social media on Monday.",
-    "source": "South China Morning Post"
+    "text": "Trump also accused Cuba of \"covertly\" developing a weapons programme, adding that some of the systems such as torpedoes were \"unbelievably sophisticated.\" Havana has called the attack \"entirely unjustified.\"",
+    "source": "Euronews"
    },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/1e5c8893-00dd-4a1f-b279-30a2d8c31522_f464d3b0.jpg?itok=7kZ3BpxO&v=1798447070",
+   "image": "https://s.france24.com/media/display/3f088306-02c5-11f2-a354-dda51d11c6f2/w:1024/p:16x9/66807986ea09ad6625174b9f83b5e0e7aef2e02a.jpg",
    "region": "Latin America",
    "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-28T07:24:35+00:00",
+   "significance": 10,
+   "published": "2026-12-28T16:01:32+00:00",
    "sources": [
     {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana"
     },
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece"
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba"
+    },
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+    },
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
+    },
+    {
+     "name": "Buenos Aires Times",
+     "link": "https://www.batimes.com.ar/news/latin-america/trump-launches-precision-strike-against-cuba.phtml"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss"
+    },
+    {
+     "name": "The Economist",
+     "link": "https://www.economist.com/podcasts/2026/12/28/cuban-ordeals-trump-launches-strike"
     }
    ]
   },
@@ -1203,19 +1227,19 @@
   },
   {
    "id": 42,
-   "headline": "Telangana government puts farmers, women at centre of welfare programmes in 2026",
+   "headline": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": null,
-   "image": "https://th-i.thgim.com/public/incoming/3r7ruq/article71866029.ece/alternates/LANDSCAPE_1200/_NGP9572.jpg",
+   "image": "https://th-i.thgim.com/public/incoming/xrk5yw/article71866124.ece/alternates/LANDSCAPE_1200/9871_28_12_2026_20_26_38_1_DSC_6511.JPEG",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 3,
-   "published": "2026-12-28T15:44:23+00:00",
+   "published": "2026-12-28T16:18:12+00:00",
    "sources": [
     {
      "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/telangana/telangana-government-puts-farmers-women-at-centre-of-welfare-programmes-in-2026/article71865677.ece"
+     "link": "https://www.thehindu.com/news/cities/Madurai/cpim-accuses-centre-state-of-holding-back-funds-for-madurai-corporation/article71866126.ece"
     }
    ]
   },
@@ -1473,6 +1497,24 @@
   },
   {
    "id": 51,
+   "headline": "Hyderabad Traffic Police book 49 motorists for drunk-driving during daytime checks",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Culture",
+   "significance": 3,
+   "published": "2026-12-28T15:56:24+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/telangana/hyderabad-traffic-police-book-49-motorists-for-drunk-driving-during-daytime-checks/article71865896.ece"
+    }
+   ]
+  },
+  {
+   "id": 52,
    "headline": "‘Kooragi, a book, has documented the distinct flavour of Bidar Kannada’",
    "bullets": [],
    "why_it_matters": null,
@@ -1489,27 +1531,6 @@
     {
      "name": "The Hindu",
      "link": "https://www.thehindu.com/news/national/karnataka/kooragi-a-book-has-documented-the-distinct-flavour-of-bidar-kannada/article71862338.ece"
-    }
-   ]
-  },
-  {
-   "id": 52,
-   "headline": "Girish Kasaravalli to head Kerala State Film Award Jury",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Editor and filmmaker Appu Bhattathiri and filmmaker and cinematographer P. Sukumar will head the two sub-committees of the preliminary judging panel",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/lymij7/article71865912.ece/alternates/LANDSCAPE_1200/Girish%20Kasaravalli.jpeg",
-   "region": "Asia-Pacific",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-28T15:25:22+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/kerala/girish-kasaravalli-to-head-kerala-state-film-award-jury/article71865865.ece"
     }
    ]
   },
@@ -1551,6 +1572,31 @@
   },
   {
    "id": 55,
+   "headline": "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Newly elected Israeli Prime Minister Gadi Eisenkot on Sunday ordered the creation of an interministerial task force to tackle violence, a day after riots erupted at an anti-government demonstration in Tel Aviv.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/45f1d4ca-029c-11f2-9ab9-93f4f5b28d02/w:1024/p:16x9/2026-12-27T013510Z-88084312-RC2YFPAFPQKO-RTRMADP-3-ISRAEL-PROTESTS.jpg",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 6,
+   "published": "2026-12-28T09:04:25+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261228-israel-s-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/eisenkot-creates-task-force-to-tackle-violence-after-100-arrested-during-riots/article71863951.ece"
+    }
+   ]
+  },
+  {
+   "id": 56,
    "headline": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
    "bullets": [],
    "why_it_matters": null,
@@ -1575,25 +1621,25 @@
    ]
   },
   {
-   "id": 56,
-   "headline": "Dubai Customs' tip-off helps African authorities seize 3.4 tonnes of drugs",
+   "id": 57,
+   "headline": "UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/DEVMX576UFCO7JX2HYWQQRQCXA.jpg?auth=542c7df474ab16cb91f83fb7e71c52745d6c9604f6fb61e242a327f6ab7f0a6d&smart=true&width=1672&height=941",
+   "image": "https://www.thenationalnews.com/resizer/v2/MAAGZTZBBND5ZC5GBH6RM5TFPQ.jpg?auth=c1985380c9861618defe177c4e1c19b2056d15d5881c7f7e2ef27c95f332c190&smart=true&width=8033&height=5358",
    "region": "Middle East",
-   "topic": "Politics",
+   "topic": "Economics",
    "significance": 3,
-   "published": "2026-12-28T15:43:30+00:00",
+   "published": "2026-12-28T16:14:49+00:00",
    "sources": [
     {
      "name": "The National",
-     "link": "https://www.thenationalnews.com/news/uae/2026/12/28/dubai-customs-tip-off-helps-african-authorities-seize-34-tonnes-of-drugs/"
+     "link": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/"
     }
    ]
   },
   {
-   "id": 57,
+   "id": 58,
    "headline": "Dubai creates new committee to settle family business disputes",
    "bullets": [],
    "why_it_matters": null,
@@ -1607,27 +1653,6 @@
     {
      "name": "The National",
      "link": "https://www.thenationalnews.com/news/uae/2026/12/28/dubai-creates-new-committee-to-settle-family-business-disputes/"
-    }
-   ]
-  },
-  {
-   "id": 58,
-   "headline": "Cairo Tourist Transport Prices to Rise 10%",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Egypt’s chamber of travel companies set a 10% rise in guideline prices for tourist transport in Greater Cairo from Friday 1 January 2027.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-28T13:36:07+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/cairo-tourist-transport-prices-rise-10-percent-january-2027/"
     }
    ]
   },
@@ -1744,6 +1769,14 @@
     {
      "name": "The Washington Post",
      "link": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+    },
+    {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss"
     },
     {
      "name": "The Hindu",
@@ -2125,10 +2158,6 @@
      "link": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
     },
     {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon"
-    },
-    {
      "name": "CBC News",
      "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss"
     },
@@ -2232,22 +2261,22 @@
   },
   {
    "id": 82,
-   "headline": "Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
+   "headline": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Donald Trump says the US will carry out a \"crippling, devastating and overwhelming attack\" on Cuba if it attempts to retaliate against Monday's strike on its capital, Havana.",
-    "source": "ABC Australia"
+    "text": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+    "source": "NPR"
    },
-   "image": "https://live-production.wcms.abc-cdn.net.au/29881aecf6cba084c4a8888e3cf1bd54?impolicy=wcms_crop_resize&cropH=2238&cropW=3978&xPos=0&yPos=119&width=862&height=485",
-   "region": "North America",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg",
+   "region": "Latin America",
    "topic": "Conflict",
    "significance": 4,
-   "published": "2026-12-28T15:30:34+00:00",
+   "published": "2026-12-28T15:00:24+00:00",
    "sources": [
     {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960"
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
     }
    ]
   },
@@ -2310,389 +2339,6 @@
   },
   {
    "id": 86,
-   "headline": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
-    "source": "Financial Times"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T15:07:20+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 87,
-   "headline": "How Trump’s Cuba campaign unfolded",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
-    "source": "Financial Times"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T15:03:34+00:00",
-   "sources": [
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": 88,
-   "headline": "US learned of alleged Cuban drone programme from Venezuela intelligence, Axios reports",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The United States learned of Cuba's alleged attack drone programme through intelligence sources in Venezuela after the 3 January US military operation that removed Nicolás Maduro from power, Axios reported, citing unnamed sources.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112574/100x80/maduro-diaz-canel-small.jpg",
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T12:13:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/28/us-learned-of-alleged-cuban-drone-programme-from-venezuela-intelligence-axios-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 89,
-   "headline": "Falklands forecasts £3.2m surplus as hospital staff pay concerns surface",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The Falkland Islands Government is forecasting a surplus of around £3.2 million for the 2026/27 financial year, driven by an unexpected £7 million windfall in corporate tax receipts, as concerns are raised over hospital staff pay scales.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112570/100x80/falklands.jpg",
-   "region": "Latin America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-28T05:13:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/28/falklands-forecasts-3.2m-surplus-as-hospital-staff-pay-concerns-surface?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 90,
-   "headline": "More than 300 trucks wait to cross from Argentina to Paraguay as floods shut border post",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "More than 300 trucks were waiting on December 27 to enter Paraguay from the Argentine city of Posadas, in a line stretching around eight kilometres. The delays stem from the closure, since December 21, of the Clorinda–Puerto Falcón border crossing, whose customs facilities on the Paraguayan side were flooded.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112569/100x80/paraguay-inundaciones.jpg",
-   "region": "Latin America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-28T04:56:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/28/more-than-300-trucks-wait-to-cross-from-argentina-to-paraguay-as-floods-shut-border-post?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 91,
-   "headline": "Donald Trump’s justification for bombing Cuba does not add up",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "His administration has made no secret of its desire for regime change",
-    "source": "The Economist"
-   },
-   "image": "https://opinion-images.wsj.net/im-00027236",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-28T12:04:43+00:00",
-   "sources": [
-    {
-     "name": "The Economist",
-     "link": "https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 92,
-   "headline": "Why 2027 will test China’s economy",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A handpicked article read aloud from the latest issue of The Economist",
-    "source": "The Economist"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-28T09:30:00+00:00",
-   "sources": [
-    {
-     "name": "The Economist",
-     "link": "https://www.economist.com/podcasts/2026/12/28/why-2027-will-test-chinas-economy"
-    }
-   ]
-  },
-  {
-   "id": 93,
-   "headline": "Cruise holidays are bigger than ever",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Supersize vessels are luring ever more passengers",
-    "source": "The Economist"
-   },
-   "image": null,
-   "region": "Global",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-27T17:53:34+00:00",
-   "sources": [
-    {
-     "name": "The Economist",
-     "link": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever"
-    }
-   ]
-  },
-  {
-   "id": 94,
-   "headline": "Can America beat China in open AI models?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Amazon, Nvidia and others are taking up the fight",
-    "source": "The Economist"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-27T17:29:32+00:00",
-   "sources": [
-    {
-     "name": "The Economist",
-     "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models"
-    }
-   ]
-  },
-  {
-   "id": 95,
-   "headline": "Cuban President rejects U.S. justification for strike, says military ready to respond",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Cuba's armed forces were ‘fully combat-ready and prepared to repel any aggression,’ he said, adding that the ‌U.S. strike had been limited and left ​one person injured",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/hp5zzo/article71865047.ece/alternates/LANDSCAPE_1200/AFP_A3AW89E.jpg",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2026-12-28T12:34:29+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece"
-    },
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/world/cuba-rejects-united-states-military-strikes-respond-6739606"
-    }
-   ]
-  },
-  {
-   "id": 96,
-   "headline": "US launches long-threatened attack on Cuban military targets",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://dam.mediacorp.sg/image/upload/s--6pAYHiCe--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/ap26362544665398.jpg?itok=Ds4IM4dP",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 3,
-   "published": "2026-12-28T15:45:34+00:00",
-   "sources": [
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/world/us-launches-long-threatened-attack-cuban-military-targets-6739996"
-    }
-   ]
-  },
-  {
-   "id": 97,
-   "headline": "Why South Korea's students have lost faith in another leader",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T13:34:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 98,
-   "headline": "Are Kurdish gains unraveling across the Middle East?",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T10:14:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 99,
-   "headline": "Mada Masr case puts press freedom on trial in Egypt",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
-    "source": "DW"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T10:07:00+00:00",
-   "sources": [
-    {
-     "name": "DW",
-     "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": 100,
-   "headline": "Brilliant Bedingham leaves England needing history",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "England are faced with making history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/2aa1/live/822df940-02d4-11f2-abcf-c1c05d62fe1b.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-28T15:43:53+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 101,
-   "headline": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Gregor Brown and Nathan McBeth are likely to become the latest Scotland internationals to leave Glasgow Warriors at the end of the season.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8d99/live/221619b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-28T15:42:36+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 102,
-   "headline": "Final Demand tears up the script in Savills Chase",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Final Demand tears up the script on day three of the Leopardstown Christmas Festival to claim the Savills Chase.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b05e/live/8f395180-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-   "region": "Global",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-28T15:37:18+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 103,
-   "headline": "Shock Welsh Grand National win for 33-1 shot Fishery Lane",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e174/live/3a1f9510-02d3-11f2-83aa-1be806eb3ef7.jpg",
-   "region": "Europe",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-28T15:31:23+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 104,
    "headline": "Milei says backing Cuba’s ‘liberation’ is a ‘moral obligation’",
    "bullets": [],
    "why_it_matters": null,
@@ -2713,7 +2359,7 @@
    ]
   },
   {
-   "id": 105,
+   "id": 87,
    "headline": "Psychiatrist convicted over Maradona death calls ruling ‘totally unjust’",
    "bullets": [],
    "why_it_matters": null,
@@ -2734,7 +2380,7 @@
    ]
   },
   {
-   "id": 106,
+   "id": 88,
    "headline": "Milei predicts 'inevitable end' to inflation in Argentina",
    "bullets": [],
    "why_it_matters": null,
@@ -2755,7 +2401,7 @@
    ]
   },
   {
-   "id": 107,
+   "id": 89,
    "headline": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
    "bullets": [],
    "why_it_matters": null,
@@ -2780,7 +2426,7 @@
    ]
   },
   {
-   "id": 108,
+   "id": 90,
    "headline": "US strikes Cuba",
    "bullets": [],
    "why_it_matters": null,
@@ -2792,7 +2438,7 @@
    "region": "North America",
    "topic": "Conflict",
    "significance": 4,
-   "published": "2026-12-28T14:57:22+00:00",
+   "published": "2026-12-28T15:52:24+00:00",
    "sources": [
     {
      "name": "Semafor",
@@ -2801,7 +2447,497 @@
    ]
   },
   {
+   "id": 91,
+   "headline": "US launches long-threatened attack on Cuban military targets",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "US President Donald Trump said the strike had eliminated Cuba’s offensive drone and missile programme.",
+    "source": "CNA"
+   },
+   "image": "https://dam.mediacorp.sg/image/upload/s--6pAYHiCe--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/28/ap26362544665398.jpg?itok=Ds4IM4dP",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-28T15:45:00+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/world/us-launches-long-threatened-attack-cuban-military-targets-6739996"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "headline": "Cuban President rejects U.S. justification for strike, says military ready to respond",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Cuba's armed forces were ‘fully combat-ready and prepared to repel any aggression,’ he said, adding that the ‌U.S. strike had been limited and left ​one person injured",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/hp5zzo/article71865047.ece/alternates/LANDSCAPE_1200/AFP_A3AW89E.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-28T12:34:29+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/cuban-president-rejects-us-justification-for-strike-says-military-ready-to-respond/article71865035.ece"
+    },
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/world/cuba-rejects-united-states-military-strikes-respond-6739606"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "headline": "Brilliant Bedingham leaves England needing history",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "England are faced with making history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/932d/live/c997eaa0-02d6-11f2-abcf-c1c05d62fe1b.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-28T16:06:35+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "headline": "Paul considering retirement after defeat by Doumbe",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c76f/live/3eb41480-02d7-11f2-abcf-c1c05d62fe1b.jpg",
+   "region": "Global",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-28T16:05:27+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "headline": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Gregor Brown and Nathan McBeth are likely to become the latest Scotland internationals to leave Glasgow Warriors at the end of the season.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/8d99/live/221619b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+   "region": "Europe",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-28T15:42:36+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "headline": "Sunderland great Kerr dies aged 79",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+    "source": "BBC Sport"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+   "region": "Global",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-28T15:41:22+00:00",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "headline": "Donald Trump’s justification for bombing Cuba does not add up",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "His administration has made no secret of its desire for regime change",
+    "source": "The Economist"
+   },
+   "image": "https://opinion-images.wsj.net/im-00027236",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-28T12:04:43+00:00",
+   "sources": [
+    {
+     "name": "The Economist",
+     "link": "https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "headline": "Why 2027 will test China’s economy",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A handpicked article read aloud from the latest issue of The Economist",
+    "source": "The Economist"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-28T09:30:00+00:00",
+   "sources": [
+    {
+     "name": "The Economist",
+     "link": "https://www.economist.com/podcasts/2026/12/28/why-2027-will-test-chinas-economy"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "headline": "Cruise holidays are bigger than ever",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Supersize vessels are luring ever more passengers",
+    "source": "The Economist"
+   },
+   "image": null,
+   "region": "Global",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-27T17:53:34+00:00",
+   "sources": [
+    {
+     "name": "The Economist",
+     "link": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "headline": "Can America beat China in open AI models?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Amazon, Nvidia and others are taking up the fight",
+    "source": "The Economist"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-27T17:29:32+00:00",
+   "sources": [
+    {
+     "name": "The Economist",
+     "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "headline": "The Cuban drones that Trump claims threatened the US",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+    "source": "Financial Times"
+   },
+   "image": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=700&quality=85&auto=format&fit=max&s=2fb70684eb83a2fa0032a09da0ada8d2",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 8,
+   "published": "2026-12-28T15:46:07+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+    },
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/28/us-strikes-havana-port-trump-says-cuban-drone-programme-destroyed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "headline": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
+    "source": "Financial Times"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:07:20+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "headline": "How Trump’s Cuba campaign unfolded",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+    "source": "Financial Times"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T15:03:34+00:00",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "headline": "US learned of alleged Cuban drone programme from Venezuela intelligence, Axios reports",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The United States learned of Cuba's alleged attack drone programme through intelligence sources in Venezuela after the 3 January US military operation that removed Nicolás Maduro from power, Axios reported, citing unnamed sources.",
+    "source": "MercoPress"
+   },
+   "image": "https://en.mercopress.com/data/cache/noticias/112574/100x80/maduro-diaz-canel-small.jpg",
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T12:13:00+00:00",
+   "sources": [
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/28/us-learned-of-alleged-cuban-drone-programme-from-venezuela-intelligence-axios-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "headline": "Falklands forecasts £3.2m surplus as hospital staff pay concerns surface",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Falkland Islands Government is forecasting a surplus of around £3.2 million for the 2026/27 financial year, driven by an unexpected £7 million windfall in corporate tax receipts, as concerns are raised over hospital staff pay scales.",
+    "source": "MercoPress"
+   },
+   "image": "https://en.mercopress.com/data/cache/noticias/112570/100x80/falklands.jpg",
+   "region": "Latin America",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-28T05:13:00+00:00",
+   "sources": [
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/28/falklands-forecasts-3.2m-surplus-as-hospital-staff-pay-concerns-surface?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "headline": "More than 300 trucks wait to cross from Argentina to Paraguay as floods shut border post",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "More than 300 trucks were waiting on December 27 to enter Paraguay from the Argentine city of Posadas, in a line stretching around eight kilometres. The delays stem from the closure, since December 21, of the Clorinda–Puerto Falcón border crossing, whose customs facilities on the Paraguayan side were flooded.",
+    "source": "MercoPress"
+   },
+   "image": "https://en.mercopress.com/data/cache/noticias/112569/100x80/paraguay-inundaciones.jpg",
+   "region": "Latin America",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-28T04:56:00+00:00",
+   "sources": [
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/28/more-than-300-trucks-wait-to-cross-from-argentina-to-paraguay-as-floods-shut-border-post?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "headline": "Why South Korea's students have lost faith in another leader",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+    "source": "DW"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T13:34:00+00:00",
+   "sources": [
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "headline": "Are Kurdish gains unraveling across the Middle East?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
+    "source": "DW"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T10:14:00+00:00",
+   "sources": [
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
    "id": 109,
+   "headline": "Mada Masr case puts press freedom on trial in Egypt",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+    "source": "DW"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T10:07:00+00:00",
+   "sources": [
+    {
+     "name": "DW",
+     "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "headline": "Cuba’s President condemns US attack as ‘completely unjustified’",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "President Donald Trump said American F-35 fighter jets dropped 32 precision-guided bombs on Cuba overnight.",
+    "source": "Premium Times"
+   },
+   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/01/Screenshot_6-1-2026_192141_x.com_.jpeg?fit=652%2C341&ssl=1",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 8,
+   "published": "2026-12-28T14:57:09+00:00",
+   "sources": [
+    {
+     "name": "Premium Times",
+     "link": "https://www.premiumtimesng.com/news/headlines/935287-cubas-president-condemns-us-attack-as-completely-unjustified.html"
+    },
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-severs-diplomatic-ties-with-us-after-airstrike-on-havana"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "headline": "Argentina Secures a Second US$250M Loan",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Argentina secured a second US$250 million loan in a week as FONPLATA approved cash for the Treasury ahead of about US$4.4 billion in bond payments on 9 January.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T15:10:19+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/argentina-fonplata-250-million-loan-january-bond-payment/"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "headline": "US Strike on Cuba Disrupts Caribbean Flights",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "After the US strike on Havana, American cancelled every Cuba flight, while the FAA and Europe’s EASA keep airliners out of Cuban airspace.",
+    "source": "The Rio Times"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T14:47:10+00:00",
+   "sources": [
+    {
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/us-strike-on-cuba-disrupts-caribbean-flights-american-airlines/"
+    }
+   ]
+  },
+  {
+   "id": 113,
    "headline": "One year in, New York Mayor Mamdani fights for affordability",
    "bullets": [],
    "why_it_matters": null,
@@ -2826,7 +2962,7 @@
    ]
   },
   {
-   "id": 110,
+   "id": 114,
    "headline": "Grapes, underwear, dolls: Mexican New Year’s Eve traditions to usher in 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -2847,7 +2983,7 @@
    ]
   },
   {
-   "id": 111,
+   "id": 115,
    "headline": "El Jalapeño: Mexico, India launch historic trade talks centering on how well both nations can handle spicy food",
    "bullets": [],
    "why_it_matters": null,
@@ -2868,7 +3004,7 @@
    ]
   },
   {
-   "id": 112,
+   "id": 116,
    "headline": "Las Prietas Lindas: Chasing steam in Mexico in the 1950s and 1960s",
    "bullets": [],
    "why_it_matters": null,
@@ -2889,7 +3025,7 @@
    ]
   },
   {
-   "id": 113,
+   "id": 117,
    "headline": "S. Korea issues travel alert for all of Cuba amid U.S. strike",
    "bullets": [],
    "why_it_matters": null,
@@ -2910,7 +3046,7 @@
    ]
   },
   {
-   "id": 114,
+   "id": 118,
    "headline": "Constitutional Court to proceed with chief justice's impeachment trial under current bench",
    "bullets": [],
    "why_it_matters": null,
@@ -2931,7 +3067,7 @@
    ]
   },
   {
-   "id": 115,
+   "id": 119,
    "headline": "U.S. strike on Cuba expected to have limited impact on S. Korean companies: gov't",
    "bullets": [],
    "why_it_matters": null,
@@ -2952,7 +3088,7 @@
    ]
   },
   {
-   "id": 116,
+   "id": 120,
    "headline": "4 candidates announced for Lee administration's 1st prosecutor general",
    "bullets": [],
    "why_it_matters": null,
@@ -2973,7 +3109,7 @@
    ]
   },
   {
-   "id": 117,
+   "id": 121,
    "headline": "S. Korea vows to expand public access, narrow AI gaps through gov't-led AI service",
    "bullets": [],
    "why_it_matters": null,
@@ -2994,7 +3130,7 @@
    ]
   },
   {
-   "id": 118,
+   "id": 122,
    "headline": "In 2026, covering the forces driving world news",
    "bullets": [],
    "why_it_matters": null,
@@ -3015,7 +3151,7 @@
    ]
   },
   {
-   "id": 119,
+   "id": 123,
    "headline": "Our World: The week of Dec. 28, 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -3036,7 +3172,7 @@
    ]
   },
   {
-   "id": 120,
+   "id": 124,
    "headline": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
    "bullets": [],
    "why_it_matters": null,
@@ -3048,7 +3184,7 @@
    "region": "North America",
    "topic": "Politics",
    "significance": 8,
-   "published": "2026-12-28T15:19:26+00:00",
+   "published": "2026-12-28T15:53:08+00:00",
    "sources": [
     {
      "name": "The New York Times",
@@ -3065,36 +3201,65 @@
    ]
   },
   {
-   "id": 121,
-   "headline": "Trump Calls Cuba Strikes a Success, Warns Against Retaliation",
+   "id": 125,
+   "headline": "Here's why experts say the U.S. attack on Cuba violates international law",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "President Donald Trump accuses the Cuban government of having “continually provided a foothold for America’s adversaries to operate against the United States right from our own doorstep\" during a news conference following US strikes on a military facility and naval shipyard in the Port of Havana. (Source: Bloomberg)",
-    "source": "Bloomberg"
+    "text": "Critics argue the attack lacks legal justification, as international law permits force only with U.N. approval or in self-defense.",
+    "source": "PBS NewsHour"
    },
-   "image": "https://i.cbc.ca/ais/f6795c16-17b8-460a-82c1-feb172eb4d9b,1798465028933/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T132442Z_754511811_RC21HPA4JNBN_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg",
    "region": "North America",
    "topic": "Conflict",
    "significance": 8,
-   "published": "2026-12-28T15:15:51+00:00",
+   "published": "2026-12-28T15:51:17+00:00",
    "sources": [
     {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-defends-cuba-strikes-warns-against-retaliation-video"
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law"
     },
     {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss"
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/europe/norway-says-us-attack-on-cuba-not-in-accordance-with-international-law/4173668"
     },
     {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation"
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/2026/12/28/china-russia-and-france-condemn-us-attack-on-cuba-as-breach-of-international-law/"
     }
    ]
   },
   {
-   "id": 122,
+   "id": 126,
+   "headline": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced…",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/c3311b74a4eb9731396acaffee32cd67796de3c9/720_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=5f19d10edacf878f0bc8c5a78210ec8b",
+   "region": "North America",
+   "topic": "Economics",
+   "significance": 8,
+   "published": "2026-12-28T15:49:51+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss"
+    },
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video-my7cfu3p"
+    }
+   ]
+  },
+  {
+   "id": 127,
    "headline": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
    "bullets": [],
    "why_it_matters": null,
@@ -3123,7 +3288,7 @@
    ]
   },
   {
-   "id": 123,
+   "id": 128,
    "headline": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
    "bullets": [],
    "why_it_matters": null,
@@ -3152,32 +3317,82 @@
    ]
   },
   {
-   "id": 124,
-   "headline": "US will 'never' be threatened in hemisphere, Trump says after Cuba strikes",
+   "id": 129,
+   "headline": "Powerful storms bring heavy rain, snow to the East and West coasts",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "US president warns Havana against retaliation, claims Secretary of State Rubio outlined Washington's 'vision' to Cuba's leaders",
-    "source": "Anadolu Agency"
+    "text": "Hundreds of flights also were canceled or delayed in airports across the region.",
+    "source": "PBS NewsHour"
    },
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-western-hemisphere-01-pvfl/28int-cuba-live-western-hemisphere-01-pvfl-mediumSquareAt3X.jpg",
+   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T140759Z_1095272309_RC21HPAZR622_RTRMADP_3_USA-WEATHER-1024x683.jpg",
    "region": "North America",
-   "topic": "Conflict",
+   "topic": "Politics",
    "significance": 6,
-   "published": "2026-12-28T15:26:04+00:00",
+   "published": "2026-12-28T16:08:17+00:00",
    "sources": [
     {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/world/us-will-never-be-threatened-in-hemisphere-trump-says-after-cuba-strikes/4173792"
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/nation/powerful-storms-bring-heavy-rain-snow-to-the-east-and-west-coasts"
     },
     {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html"
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
     }
    ]
   },
   {
-   "id": 125,
+   "id": 130,
+   "headline": "Belarus ‘strongly’ condemns US strikes on Cuba",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Foreign Ministry urges de-escalation, lifting of blockade, dialogue between Havana and Washington",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 6,
+   "published": "2026-12-28T16:00:50+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/europe/belarus-strongly-condemns-us-strikes-on-cuba-/4173836"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "headline": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "US President Donald Trump said Monday that the overnight military strikes he ordered against Cuba were \"a complete success\" and that the US military objective had been accomplished. Trump also warned the Caribbean island against retaliating, saying it would be \"met with a force they've never seen\".",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/ca740e78-02d0-11f2-8f4d-216aed18483f/w:1024/p:16x9/Cuba-presser.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-28T15:29:07+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+    },
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression"
+    }
+   ]
+  },
+  {
+   "id": 132,
    "headline": "Iran Rejects U.S. Move for Direct Negotiations Over War",
    "bullets": [],
    "why_it_matters": null,
@@ -3202,7 +3417,7 @@
    ]
   },
   {
-   "id": 126,
+   "id": 133,
    "headline": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
    "bullets": [],
    "why_it_matters": null,
@@ -3227,57 +3442,7 @@
    ]
   },
   {
-   "id": 127,
-   "headline": "Wall Street slips and dollar rises after US strikes on Cuba",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Cruise operators and airlines came under pressure following the US strikes on Cuba, while chipmakers extended losses amid concerns over tighter US restrictions on semiconductor exports to China.",
-    "source": "Euronews"
-   },
-   "image": "https://images.wsj.net/im-85641015",
-   "region": "North America",
-   "topic": "Economics",
-   "significance": 6,
-   "published": "2026-12-28T14:45:40+00:00",
-   "sources": [
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 128,
-   "headline": "Norway says US attack on Cuba 'not in accordance with international law'",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Foreign minister urges Washington, Havana to resolve differences through dialogue, avoid further escalation",
-    "source": "Anadolu Agency"
-   },
-   "image": "https://www.thenationalnews.com/resizer/v2/HSGQGQWPJA2GEU7AAWTO7Q4BEA.jpg?auth=4c141085b00026f5fa3fe8fd4de8c27b6a620fa85ee684faa59b5b002b2c3b01&smart=true&width=936&height=683",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 6,
-   "published": "2026-12-28T13:58:29+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/europe/norway-says-us-attack-on-cuba-not-in-accordance-with-international-law/4173668"
-    },
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/2026/12/28/china-russia-and-france-condemn-us-attack-on-cuba-as-breach-of-international-law/"
-    }
-   ]
-  },
-  {
-   "id": 129,
+   "id": 134,
    "headline": "Nigeria: In Kwara, Atiku Pledges to Tackle Insecurity, Restore Subsidies If Elected",
    "bullets": [],
    "why_it_matters": null,
@@ -3302,7 +3467,7 @@
    ]
   },
   {
-   "id": 130,
+   "id": 135,
    "headline": "Nigeria: No Ban On Video Recording At Polling Units in Lagos - Police",
    "bullets": [],
    "why_it_matters": null,
@@ -3327,7 +3492,7 @@
    ]
   },
   {
-   "id": 131,
+   "id": 136,
    "headline": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
    "bullets": [],
    "why_it_matters": null,
@@ -3352,7 +3517,7 @@
    ]
   },
   {
-   "id": 132,
+   "id": 137,
    "headline": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
    "bullets": [],
    "why_it_matters": null,
@@ -3377,7 +3542,7 @@
    ]
   },
   {
-   "id": 133,
+   "id": 138,
    "headline": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
    "bullets": [],
    "why_it_matters": null,
@@ -3402,7 +3567,32 @@
    ]
   },
   {
-   "id": 134,
+   "id": 139,
+   "headline": "Explosions in Beirut 'caused by fire at shoe factory'",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes.",
+    "source": "The National"
+   },
+   "image": "https://www.thenationalnews.com/resizer/v2/GKFOMLGDXJCZLFNSBF76NZ5IVQ.jpg?auth=368469a25721cdeb66cccd41bc95e6ce0e0e8ab6a9288d4b5153b705b1b7bbf3&smart=true&width=5712&height=4284",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2026-12-28T03:45:40+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/mena/2026/12/28/explosions-in-beirut-caused-by-fire-at-shoe-factory/"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says"
+    }
+   ]
+  },
+  {
+   "id": 140,
    "headline": "Israeli forces kill four in Gaza including 11-year-old girl: civil defence",
    "bullets": [],
    "why_it_matters": null,
@@ -3427,7 +3617,7 @@
    ]
   },
   {
-   "id": 135,
+   "id": 141,
    "headline": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
    "bullets": [],
    "why_it_matters": null,
@@ -3452,7 +3642,7 @@
    ]
   },
   {
-   "id": 136,
+   "id": 142,
    "headline": "Israeli shelling damages water pumping station in southern Syria",
    "bullets": [],
    "why_it_matters": null,
@@ -3477,7 +3667,7 @@
    ]
   },
   {
-   "id": 137,
+   "id": 143,
    "headline": "PEOPLE OF THE YEAR 2026: Movement of the Year runners-up: US democratic socialists",
    "bullets": [],
    "why_it_matters": null,
@@ -3498,19 +3688,103 @@
    ]
   },
   {
-   "id": 138,
+   "id": 144,
+   "headline": "Samajwadi Party asks Congress to submit candidates’ list to finalise seat-sharing pact",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Akhilesh Yadav says caste equations must be balanced; Congress questions SP’s seriousness on the alliance’s talks",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/3ghdxp/article71866168.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000255A.jpg",
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T16:18:01+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/uttar-pradesh/samajwadi-party-asks-congress-to-submit-candidates-list-to-finalise-seat-sharing-pact/article71865608.ece"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "headline": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Oil prices moved lower, giving up early gains that followed news of a U.S. strike on a Cuban military base that analysts expect could add some geopolitical risk premium to the market.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-85641015",
+   "region": "North America",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-28T16:18:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "headline": "Bitcoin falls below $49,000 as crypto market loses over $43B in 24 hours",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Total cryptocurrency market capitalization declines 2.4% to $1.76 trillion, while Ethereum sheds over 3%",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Global",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-28T16:06:45+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/economy/bitcoin-falls-below-49-000-as-crypto-market-loses-over-43b-in-24-hours/4173842"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "headline": "From siege to open attack: Trump’s actions against Cuba",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/9fd3ja/article71865722.ece/alternates/LANDSCAPE_1200/2026-12-28T134922Z_1993549843_RC2XGPA4SHGQ_RTRMADP_3_CUBA-CRISIS-USA.JPG",
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T16:05:44+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece"
+    }
+   ]
+  },
+  {
+   "id": 148,
    "headline": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "At least one person as local residents panicked and hid under tables, residents and workers at the industrial complex said.",
+    "text": "At least one person was injured, residents and workers at the industrial complex said.",
     "source": "The New York Times"
    },
    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-havana-scene-01-fjlp/28int-cuba-live-havana-scene-01-fjlp-mediumSquareAt3X.jpg",
    "region": "Global",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-28T15:48:44+00:00",
+   "published": "2026-12-28T16:04:06+00:00",
    "sources": [
     {
      "name": "The New York Times",
@@ -3519,25 +3793,109 @@
    ]
   },
   {
-   "id": 139,
-   "headline": "Khammam Collector urges residents to avoid contaminated water after chemical oil tanker spill",
+   "id": 149,
+   "headline": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://th-i.thgim.com/public/incoming/5bviqs/article71866020.ece/alternates/LANDSCAPE_1200/Diwakar.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 3,
-   "published": "2026-12-28T15:44:11+00:00",
+   "excerpt": {
+    "text": "US President ​Donald Trump said on December 28 that he ​was ‌not \"finished\" ⁠with Cuba, suggesting that ‌additional attacks could take ⁠place if the island nation's leaders ​did not ‌capitulate to the administration's demands. \"We're not finished,\" ‌Trump told reporters ​at his Mar-a-Lago estate in Florida on Monday.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/b56f7b74-02d6-11f2-a5fa-dda51d11c6f2/w:1024/p:16x9/EN-20261228-154918-164052-CS.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:57:54+00:00",
    "sources": [
     {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/telangana/khammam-collector-urges-residents-to-avoid-contaminated-water-after-chemical-oil-tanker-spill/article71865729.ece"
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba"
     }
    ]
   },
   {
-   "id": 140,
+   "id": 150,
+   "headline": "Mexico Condemns US Attack on Cuba and Vows to Maintain Aid",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Mexican President Claudia Sheinbaum expressed her “firm opposition” to the US attack on Cuba, calling for a halt to further military action and pledging to continue providing humanitarian aid to the island. (Source: Bloomberg)",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:57:49+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/mexico-condemns-us-attack-on-cuba-and-vows-to-maintain-aid-my7go2re"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "headline": "Trump says US 'may go all the way' on Cuba",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The US president held a press conference in Mar-a-Lago, Florida, on Monday after the night's airstrikes against military targets in Havana.",
+    "source": "Le Monde"
+   },
+   "image": "https://img.lemde.fr/2026/12/28/458/0/5500/2750/644/322/60/0/74426bd_ftp-1-kiafioxkbmja-2026-12-28t152912z-1339828386-rc23hpaxwz1e-rtrmadp-3-usa-trump.JPG",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:54:51+00:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/28/trump-says-us-may-go-all-the-way-on-cuba_6814810_4.html"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "headline": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were US attacks Cuba – live updates Multiple Democratic members of the “gang of eight”, the senior leaders in Congress who are typically briefed on the most sensitive intelligence and military operations,…",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/8b0c068f81de0267a791791db766d1625fd5dc06/437_0_4371_3497/master/4371.jpg?width=700&quality=85&auto=format&fit=max&s=a8874d057b90034bae285047a5aea7c3",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:54:02+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "headline": "Dubai Customs' tip-off helps African authorities seize 3.4 tonnes of drugs",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/DEVMX576UFCO7JX2HYWQQRQCXA.jpg?auth=542c7df474ab16cb91f83fb7e71c52745d6c9604f6fb61e242a327f6ab7f0a6d&smart=true&width=1672&height=941",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-28T15:43:30+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/uae/2026/12/28/dubai-customs-tip-off-helps-african-authorities-seize-34-tonnes-of-drugs/"
+    }
+   ]
+  },
+  {
+   "id": 154,
    "headline": "Photos show Cuba's \"somewhat crude\" drone arsenal",
    "bullets": [],
    "why_it_matters": null,
@@ -3558,7 +3916,7 @@
    ]
   },
   {
-   "id": 141,
+   "id": 155,
    "headline": "Jigawa gov hails Remi Tinubu, NITDA DG for providing free kidney disease treatment",
    "bullets": [],
    "why_it_matters": null,
@@ -3579,70 +3937,49 @@
    ]
   },
   {
-   "id": 142,
-   "headline": "Hibs hit with double stand closure over pyro displays",
+   "id": 156,
+   "headline": "Final Demand tears up the script in Savills Chase",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+    "text": "Final Demand tears up the script on day three of the Leopardstown Christmas Festival to claim the Savills Chase.",
     "source": "BBC Sport"
    },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-   "region": "Europe",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/b05e/live/8f395180-02d3-11f2-abcf-c1c05d62fe1b.jpg",
+   "region": "Global",
    "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-28T15:30:19+00:00",
+   "published": "2026-12-28T15:37:18+00:00",
    "sources": [
     {
      "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss"
+     "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": 143,
-   "headline": "Finland Says Putin Admitted Missile Entered Country Due to Fault",
+   "id": 157,
+   "headline": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Finland says Russian President Vladimir Putin acknowledged that a cruise missile shot down last week belonged to Russia and had entered the Nordic country’s airspace due to a technical malfunction.",
-    "source": "Bloomberg"
+    "text": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+    "source": "Al Jazeera"
    },
    "image": null,
-   "region": "Europe",
-   "topic": "Conflict",
+   "region": "North America",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-28T15:23:45+00:00",
+   "published": "2026-12-28T15:34:24+00:00",
    "sources": [
     {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault"
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss"
     }
    ]
   },
   {
-   "id": 144,
-   "headline": "Uruguay rejects US strikes on Cuba as Bolivia urges de-escalation and dialogue",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Montevideo warns attack violates international law and 2014 CELAC proclamation, while La Paz calls for civilian safety",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T15:17:51+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/americas/uruguay-rejects-us-strikes-on-cuba-as-bolivia-urges-de-escalation-and-dialogue/4173783"
-    }
-   ]
-  },
-  {
-   "id": 145,
+   "id": 158,
    "headline": "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
    "bullets": [],
    "why_it_matters": null,
@@ -3663,7 +4000,7 @@
    ]
   },
   {
-   "id": 146,
+   "id": 159,
    "headline": "Viktor Shvets on Investing in a World at War",
    "bullets": [],
    "why_it_matters": null,
@@ -3684,7 +4021,7 @@
    ]
   },
   {
-   "id": 147,
+   "id": 160,
    "headline": "Market Optimism Overlooks AI Spending Risks: Noviskis",
    "bullets": [],
    "why_it_matters": null,
@@ -3705,49 +4042,7 @@
    ]
   },
   {
-   "id": 148,
-   "headline": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early on Monday to celebrate the US strike on their homeland, with police forced…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/c3311b74a4eb9731396acaffee32cd67796de3c9/720_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=5f19d10edacf878f0bc8c5a78210ec8b",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T15:13:59+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
-    }
-   ]
-  },
-  {
-   "id": 149,
-   "headline": "Argentina Secures a Second US$250M Loan",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Argentina secured a second US$250 million loan in a week as FONPLATA approved cash for the Treasury ahead of about US$4.4 billion in bond payments on 9 January.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T15:10:19+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/argentina-fonplata-250-million-loan-january-bond-payment/"
-    }
-   ]
-  },
-  {
-   "id": 150,
+   "id": 161,
    "headline": "Poland's €31bn mega-airport near Warsaw gets key permit ahead of 2032 opening",
    "bullets": [],
    "why_it_matters": null,
@@ -3768,28 +4063,7 @@
    ]
   },
   {
-   "id": 151,
-   "headline": "Indian students detained during protest against US strike on Cuba",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-    "source": "Al Jazeera"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T15:04:43+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": 152,
+   "id": 162,
    "headline": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
    "bullets": [],
    "why_it_matters": null,
@@ -3810,28 +4084,7 @@
    ]
   },
   {
-   "id": 153,
-   "headline": "U.S. strikes Cuba LIVE updates: All diplomatic relations with U.S. severed, says Cuban Foreign Minister",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Cuba's armed forces \"fully combat-ready and prepared to repel any aggression,\" Cuban President Diaz-Canel said, adding that the ‌U.S. strike had been limited and left ​one person injured",
-    "source": "The Hindu"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T14:49:07+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece"
-    }
-   ]
-  },
-  {
-   "id": 154,
+   "id": 163,
    "headline": "US attacks Havana naval base in escalation of pressure campaign",
    "bullets": [],
    "why_it_matters": null,
@@ -3852,7 +4105,7 @@
    ]
   },
   {
-   "id": 155,
+   "id": 164,
    "headline": "Cuban drone pictures shared by US 'underwhelming' - analyst",
    "bullets": [],
    "why_it_matters": null,
@@ -3873,28 +4126,28 @@
    ]
   },
   {
-   "id": 156,
-   "headline": "Trump's farm bill opens new 'cheese war' front",
+   "id": 165,
+   "headline": "Brazil Stocks Trim Losses After Cuba Strike",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Signed into law on December 23, the text promotes exports of US-made products, mainly cheeses, sold under names Europe considers its own, such as brie, camembert and parmesan.",
-    "source": "Le Monde"
+    "text": "Brazil's main stock index dipped 1.09% after the US strike on Havana, then recovered to a 0.56% loss. The real weakened to R$5.68 per dollar.",
+    "source": "The Rio Times"
    },
-   "image": "https://img.lemde.fr/2026/12/27/146/0/1799/899/644/322/60/0/348e61c_upload-1-dl18jedbq6gc-afp-20250505-44j22uv-v1-midres-francefoodeconomy.jpg",
-   "region": "North America",
-   "topic": "Conflict",
+   "image": null,
+   "region": "Latin America",
+   "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-28T14:31:40+00:00",
+   "published": "2026-12-28T14:43:59+00:00",
    "sources": [
     {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/economy/article/2026/12/28/trump-s-farm-bill-opens-new-cheese-war-front_6814744_19.html"
+     "name": "The Rio Times",
+     "link": "https://www.riotimesonline.com/brazil-stocks-trim-losses-after-us-cuba-strike-dec-28-2026/"
     }
    ]
   },
   {
-   "id": 157,
+   "id": 166,
    "headline": "Why has the US struck Cuba and what do we know so far?",
    "bullets": [],
    "why_it_matters": null,
@@ -3915,25 +4168,7 @@
    ]
   },
   {
-   "id": 158,
-   "headline": "Abu Dhabi restructures ADGM board of directors",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/NWZIJ5F66FFPTDBBKGAANUZHLA.jpg?auth=f68b4385123f27cc75094deab8579a92c362d469e863c6378f88590e229be1f0&smart=true&width=7216&height=5412",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-28T14:20:48+00:00",
-   "sources": [
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/business/economy/2026/12/28/abu-dhabi-restructures-adgm-board-of-directors/"
-    }
-   ]
-  },
-  {
-   "id": 159,
+   "id": 167,
    "headline": "'Fireball' meteor shower to end the year and start 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -3954,7 +4189,7 @@
    ]
   },
   {
-   "id": 160,
+   "id": 168,
    "headline": "Trump announces United States 'precision' strike on Cuba",
    "bullets": [],
    "why_it_matters": null,
@@ -3975,7 +4210,7 @@
    ]
   },
   {
-   "id": 161,
+   "id": 169,
    "headline": "Alpine skiing-Ljutic wins maiden giant slalom title in Gosau, Odermatt triumphs in Bormio",
    "bullets": [],
    "why_it_matters": null,
@@ -3993,7 +4228,7 @@
    ]
   },
   {
-   "id": 162,
+   "id": 170,
    "headline": "Standard Chartered apologises for online banking service disruptions in Hong Kong",
    "bullets": [],
    "why_it_matters": null,
@@ -4014,7 +4249,7 @@
    ]
   },
   {
-   "id": 163,
+   "id": 171,
    "headline": "Africa: A New Architecture For Cross-Border Payments - Opportunities For African Business",
    "bullets": [],
    "why_it_matters": null,
@@ -4035,7 +4270,7 @@
    ]
   },
   {
-   "id": 164,
+   "id": 172,
    "headline": "Zambia’s civil society rallies against bid to scrap presidential term limits",
    "bullets": [],
    "why_it_matters": null,
@@ -4056,7 +4291,7 @@
    ]
   },
   {
-   "id": 165,
+   "id": 173,
    "headline": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
    "bullets": [],
    "why_it_matters": null,
@@ -4077,7 +4312,7 @@
    ]
   },
   {
-   "id": 166,
+   "id": 174,
    "headline": "Africa: Corncob Waste Can Produce Valuable Industrial Chemicals - How We Turned Trash to Treasure",
    "bullets": [],
    "why_it_matters": null,
@@ -4098,7 +4333,7 @@
    ]
   },
   {
-   "id": 167,
+   "id": 175,
    "headline": "At 98, he set a world record by doing 25 push-ups",
    "bullets": [],
    "why_it_matters": null,
@@ -4119,28 +4354,7 @@
    ]
   },
   {
-   "id": 168,
-   "headline": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-10476831",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-28T12:33:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 169,
+   "id": 176,
    "headline": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
    "bullets": [],
    "why_it_matters": null,
@@ -4161,7 +4375,7 @@
    ]
   },
   {
-   "id": 170,
+   "id": 177,
    "headline": "US-Gulf ties face key test over chips",
    "bullets": [],
    "why_it_matters": null,
@@ -4182,7 +4396,7 @@
    ]
   },
   {
-   "id": 171,
+   "id": 178,
    "headline": "Toronto Maple Leafs fire Jim Hiller, hire Gerard Gallant as interim coach",
    "bullets": [],
    "why_it_matters": null,
@@ -4203,7 +4417,7 @@
    ]
   },
   {
-   "id": 172,
+   "id": 179,
    "headline": "'I'm not a size 10!' - Your rights to return Christmas presents",
    "bullets": [],
    "why_it_matters": null,
@@ -4224,7 +4438,7 @@
    ]
   },
   {
-   "id": 173,
+   "id": 180,
    "headline": "Mukbang: The psychology of watching strangers eat",
    "bullets": [],
    "why_it_matters": null,
@@ -4245,7 +4459,7 @@
    ]
   },
   {
-   "id": 174,
+   "id": 181,
    "headline": "Man indicted over kidnap of high schooler and abandonment of two bodies",
    "bullets": [],
    "why_it_matters": null,
@@ -4266,7 +4480,7 @@
    ]
   },
   {
-   "id": 175,
+   "id": 182,
    "headline": "Police round up 71 in Seoul drug bust",
    "bullets": [],
    "why_it_matters": null,
@@ -4287,7 +4501,7 @@
    ]
   },
   {
-   "id": 176,
+   "id": 183,
    "headline": "Two dead, two injured after jet ski hits swimmers at Melbourne beach",
    "bullets": [],
    "why_it_matters": null,
@@ -4308,7 +4522,7 @@
    ]
   },
   {
-   "id": 177,
+   "id": 184,
    "headline": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
    "bullets": [],
    "why_it_matters": null,
@@ -4329,7 +4543,7 @@
    ]
   },
   {
-   "id": 178,
+   "id": 185,
    "headline": "Nigeria: Obinna: 'I've Never Had Sexual Relations With Any Man' - Pastor Bolaji Idowu",
    "bullets": [],
    "why_it_matters": null,
@@ -4350,7 +4564,7 @@
    ]
   },
   {
-   "id": 179,
+   "id": 186,
    "headline": "Russia expels six jailed Brazilians, including footballer, as Brazil extradites Russian",
    "bullets": [],
    "why_it_matters": null,
@@ -4371,7 +4585,7 @@
    ]
   },
   {
-   "id": 180,
+   "id": 187,
    "headline": "Indian courts have more than 50 million pending cases - can AI help?",
    "bullets": [],
    "why_it_matters": null,
@@ -4392,7 +4606,7 @@
    ]
   },
   {
-   "id": 181,
+   "id": 188,
    "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
    "bullets": [],
    "why_it_matters": null,
@@ -4413,7 +4627,7 @@
    ]
   },
   {
-   "id": 182,
+   "id": 189,
    "headline": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
    "bullets": [],
    "why_it_matters": null,
@@ -4434,7 +4648,7 @@
    ]
   },
   {
-   "id": 183,
+   "id": 190,
    "headline": "Hasina faces arrest threat from Bangladeshi government",
    "bullets": [],
    "why_it_matters": null,
@@ -4455,7 +4669,7 @@
    ]
   },
   {
-   "id": 184,
+   "id": 191,
    "headline": "Deaths from car crashes are rising in American cities",
    "bullets": [],
    "why_it_matters": null,
@@ -4476,7 +4690,7 @@
    ]
   },
   {
-   "id": 185,
+   "id": 192,
    "headline": "Voting underway in Serbia",
    "bullets": [],
    "why_it_matters": null,
@@ -4497,28 +4711,28 @@
    ]
   },
   {
-   "id": 186,
-   "headline": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+   "id": 193,
+   "headline": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a \"dangerous escalation.\"",
-    "source": "CBC News"
+    "text": "The head of Hezbollah's executive council, Ali Damoush, said Sunday that Israel's killing of the group's military commander Mohammad Ali Sharaf the previous day would have “dangerous consequences” for Lebanon and the region.",
+    "source": "France 24"
    },
-   "image": "https://i.cbc.ca/ais/378b013a-ad92-439d-bf1b-07f5f6d46267,1798380217836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C327%2C6000%2C3375%29%3B",
+   "image": "https://s.france24.com/media/display/02342936-021f-11f2-b049-dda51d11c6f2/w:1024/p:16x9/6b451e44f154738cbb95bbfcb38e731709603484.jpg",
    "region": "Middle East",
    "topic": "Conflict",
    "significance": 4,
-   "published": "2026-12-27T13:15:32+00:00",
+   "published": "2026-12-27T10:57:39+00:00",
    "sources": [
     {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss"
+     "name": "France 24",
+     "link": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
     }
    ]
   },
   {
-   "id": 187,
+   "id": 194,
    "headline": "US to relax rules on weapons exports to Japan, South Korea",
    "bullets": [],
    "why_it_matters": null,
@@ -4536,7 +4750,7 @@
    ]
   },
   {
-   "id": 188,
+   "id": 195,
    "headline": "PEOPLE OF THE YEAR 2026: Community Champion of the Year runner-up: Tidy Towns",
    "bullets": [],
    "why_it_matters": null,
@@ -4557,43 +4771,214 @@
    ]
   },
   {
-   "id": 189,
-   "headline": "Here’s the latest.",
+   "id": 196,
+   "headline": "Thermal power plants’ coal stocks rise to 27.2 MT; critical units decline to 55",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": null,
-   "image": null,
-   "region": "Global",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-28T15:46:25+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest"
-    }
-   ]
-  },
-  {
-   "id": 190,
-   "headline": "Karnataka Chief Minister rules out release of water for irrigation",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://th-i.thgim.com/public/incoming/vwksaz/article71865399.ece/alternates/LANDSCAPE_1200/TH27-PTI-CongreGDDH07P2N.3.jpg.jpg",
+   "excerpt": {
+    "text": "The 59 domestic coal-based power plants, with an aggregate installed capacity of around 71,480 MW, had average coal stocks sufficient for only about four days of operation, based on 85% PLF.",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/shle8g/article71866143.ece/alternates/LANDSCAPE_1200/IMG_bl04_cleantech_promo_2_1_4GBN0P7D.jpg",
    "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-28T15:43:15+00:00",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-28T16:16:34+00:00",
    "sources": [
     {
      "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece"
+     "link": "https://www.thehindu.com/business/Economy/thermal-power-plants-coal-stocks-rise-to-272-mt-critical-units-decline-to-55/article71865661.ece"
     }
    ]
   },
   {
-   "id": 191,
+   "id": 197,
+   "headline": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-10476831",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-28T12:33:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "headline": "EU Commission president calls for ‘maximum restraint’ following US strikes on Cuba",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Ursula von der Leyen urges respect for international law, diplomatic efforts to prevent further military escalation",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T15:58:48+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/europe/eu-commission-president-calls-for-maximum-restraint-following-us-strikes-on-cuba/4173832"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "headline": "Sheikh Hasina cleared Indian immigration on her own passport",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Senior official says she was allowed to clear Indian immigration at Petrapole as Indian authorities did not get any written notice of Dhaka’s decisions to revoke her diplomatic passport in 2024 and cancel her regular passport in 2025",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/ode91t/article71866004.ece/alternates/LANDSCAPE_1200/20261228502L.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T16:02:57+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+    "source": "The New York Times"
+   },
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:58:43+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "headline": "US-Cuba: A history of tensions between two neighbours",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Cuba-US diplomatic relations have been marked by tension and animosity for much of the past three-quarters of a century. The two neighbours are separated by just 90 miles (around 145 kilometres) at their closest point, but have never officially been at war with one another.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/1eb960be-02cc-11f2-a294-c96e65c7c051/w:1024/p:16x9/EN-20261228-131335-131537-CS.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:24:19+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours"
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "headline": "Finland Says Putin Admitted Missile Entered Country Due to Fault",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Finland says Russian President Vladimir Putin acknowledged that a cruise missile shot down last week belonged to Russia and had entered the Nordic country’s airspace due to a technical malfunction.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Europe",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:23:45+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault"
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "headline": "Trump's farm bill opens new 'cheese war' front",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Signed into law on December 23, the text promotes exports of US-made products, mainly cheeses, sold under names Europe considers its own, such as brie, camembert and parmesan.",
+    "source": "Le Monde"
+   },
+   "image": "https://img.lemde.fr/2026/12/27/146/0/1799/899/644/322/60/0/348e61c_upload-1-dl18jedbq6gc-afp-20250505-44j22uv-v1-midres-francefoodeconomy.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T14:31:40+00:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/economy/article/2026/12/28/trump-s-farm-bill-opens-new-cheese-war-front_6814744_19.html"
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "headline": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed US attacks Cuba – live updates Why has the US attacked Cuba? Evelyn was at the gate of her mother’s house in Casablanca, a worn and less than prosperous neighbourhood on the eastern edge of Havana Bay.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/e82f41fc8cfdc12120a99acdf8870fd21858bb81/552_0_4229_3384/master/4229.jpg?width=700&quality=85&auto=format&fit=max&s=9527b05d2ef7a0e056a2f442d84dabcf",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:38:45+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans"
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "headline": "Abu Dhabi restructures ADGM board of directors",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/NWZIJ5F66FFPTDBBKGAANUZHLA.jpg?auth=f68b4385123f27cc75094deab8579a92c362d469e863c6378f88590e229be1f0&smart=true&width=7216&height=5412",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-28T14:20:48+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/business/economy/2026/12/28/abu-dhabi-restructures-adgm-board-of-directors/"
+    }
+   ]
+  },
+  {
+   "id": 206,
    "headline": "Democrats wield new power over public school classrooms",
    "bullets": [],
    "why_it_matters": null,
@@ -4614,7 +4999,7 @@
    ]
   },
   {
-   "id": 192,
+   "id": 207,
    "headline": "Pastor Bolaji: Lagos CP confirms Obinna’s release, denies preferential treatment of cleric",
    "bullets": [],
    "why_it_matters": null,
@@ -4635,70 +5020,49 @@
    ]
   },
   {
-   "id": 193,
-   "headline": "One-handed grab among best plays from NFL Sunday",
+   "id": 208,
+   "headline": "Fishery Lane claims shock 33-1 Welsh Grand National win",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Baltimore Raven's Ja'Kobi Lane pulls off a brilliant one-handed catch, among the best plays in the NFL on Sunday.",
+    "text": "Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.",
     "source": "BBC Sport"
    },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4cb4/live/3afa8a90-02b9-11f2-857b-116d6e26972c.jpg",
-   "region": "Global",
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/e174/live/3a1f9510-02d3-11f2-83aa-1be806eb3ef7.jpg",
+   "region": "Europe",
    "topic": "Sport",
    "significance": 4,
-   "published": "2026-12-28T12:23:48+00:00",
+   "published": "2026-12-28T15:31:23+00:00",
    "sources": [
     {
      "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss"
+     "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": 194,
-   "headline": "Cuba Dissident Rosa Maria Paya Says Bombing Puts Nation at ‘Threshold of Change’",
+   "id": 209,
+   "headline": "Indian students detained during protest against US strike on Cuba",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "One of Cuba’s most prominent opposition voices in exile said the communist-run island is “at the very threshold of change” and called on the country’s armed forces not to raise their weapons after the US military bombed a purported drone depot in Havana’s harbor.",
-    "source": "Bloomberg"
+    "text": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
+    "source": "Al Jazeera"
    },
    "image": null,
-   "region": "Latin America",
-   "topic": "Conflict",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-28T15:20:40+00:00",
+   "published": "2026-12-28T15:04:43+00:00",
    "sources": [
     {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-dissident-rosa-maria-paya-says-bombing-puts-nation-at-threshold-of-change"
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss"
     }
    ]
   },
   {
-   "id": 195,
-   "headline": "European countries voice concern over US strikes on Cuba, urge de-escalation",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "France, Belgium say US military action violates international law, Germany questions legal justification for strikes",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T15:05:44+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/europe/european-countries-voice-concern-over-us-strikes-on-cuba-urge-de-escalation/4173766"
-    }
-   ]
-  },
-  {
-   "id": 196,
+   "id": 210,
    "headline": "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
    "bullets": [],
    "why_it_matters": null,
@@ -4719,7 +5083,7 @@
    ]
   },
   {
-   "id": 197,
+   "id": 211,
    "headline": "Tata Trusts Face Jan. 15 Deadline to Resolve Internal Disputes",
    "bullets": [],
    "why_it_matters": null,
@@ -4740,7 +5104,7 @@
    ]
   },
   {
-   "id": 198,
+   "id": 212,
    "headline": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
    "bullets": [],
    "why_it_matters": null,
@@ -4761,91 +5125,28 @@
    ]
   },
   {
-   "id": 199,
-   "headline": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+   "id": 213,
+   "headline": "Wall Street slips and dollar rises after US strikes on Cuba",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of Ashton-in-Makerfield, in the metropolitan borough of Wigan, Greater Manchester, was not particularly used to publicity.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/92b1a1c328d688bf26c448d5fd3975b9b0155b2c/1050_65_2089_1671/master/2089.jpg?width=700&quality=85&auto=format&fit=max&s=c042b313b6003331ae380be3bb236886",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T15:00:23+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester"
-    }
-   ]
-  },
-  {
-   "id": 200,
-   "headline": "US Strike on Cuba Disrupts Caribbean Flights",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "After the US strike on Havana, American cancelled every Cuba flight, while the FAA and Europe’s EASA keep airliners out of Cuban airspace.",
-    "source": "The Rio Times"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T14:47:10+00:00",
-   "sources": [
-    {
-     "name": "The Rio Times",
-     "link": "https://www.riotimesonline.com/us-strike-on-cuba-disrupts-caribbean-flights-american-airlines/"
-    }
-   ]
-  },
-  {
-   "id": 201,
-   "headline": "Why the United States attacked Cuba after months of pressure",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Trump has ramped up sanctions and repeatedly raised the possibility of military action against Cuba since returning to the White House in January 2025.",
+    "text": "Cruise operators and airlines came under pressure following the US strikes on Cuba, while chipmakers extended losses amid concerns over tighter US restrictions on semiconductor exports to China.",
     "source": "Euronews"
    },
    "image": null,
-   "region": "Latin America",
-   "topic": "Conflict",
+   "region": "North America",
+   "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-28T14:39:11+00:00",
+   "published": "2026-12-28T14:45:40+00:00",
    "sources": [
     {
      "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
+     "link": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
     }
    ]
   },
   {
-   "id": 202,
-   "headline": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-    "source": "Al Jazeera"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T14:55:28+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": 203,
+   "id": 214,
    "headline": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
    "bullets": [],
    "why_it_matters": null,
@@ -4866,28 +5167,7 @@
    ]
   },
   {
-   "id": 204,
-   "headline": "From siege to open attack: Trump’s actions against Cuba",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The strike on Cuba rests on an unverified claim about drones, lacks Congressional sanction and goes against an assurance from 1962",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/9fd3ja/article71865722.ece/alternates/LANDSCAPE_1200/2026-12-28T134922Z_1993549843_RC2XGPA4SHGQ_RTRMADP_3_CUBA-CRISIS-USA.JPG",
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T14:47:08+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece"
-    }
-   ]
-  },
-  {
-   "id": 205,
+   "id": 215,
    "headline": "Trump’s Cuban fireworks are a gamble",
    "bullets": [],
    "why_it_matters": null,
@@ -4908,7 +5188,7 @@
    ]
   },
   {
-   "id": 206,
+   "id": 216,
    "headline": "Why has the US launched an attack on Cuba?",
    "bullets": [],
    "why_it_matters": null,
@@ -4929,775 +5209,7 @@
    ]
   },
   {
-   "id": 207,
-   "headline": "Rafael Rojas, historian: 'With Cuba, it is as if the US were resurrecting certain Cold War patterns'",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The Cuban historian recounts more than a century of tumultuous relations between Washington and Havana, from the US military interventions of the early twentieth century to the Castro revolution, from the failed normalization attempts under Barack Obama to the hardline stance imposed by Donald Trump.",
-    "source": "Le Monde"
-   },
-   "image": "https://img.lemde.fr/2026/06/23/967/0/5100/2550/644/322/60/0/464e2e1_upload-1-sds2mjh7pqv2-bal-2911931.JPG",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T14:00:41+00:00",
-   "sources": [
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/28/rafael-rojas-historian-with-cuba-it-is-as-if-the-us-were-resurrecting-certain-cold-war-patterns_6814711_4.html"
-    }
-   ]
-  },
-  {
-   "id": 208,
-   "headline": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T12:07:00+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 209,
-   "headline": "British couple held in Iran's Evin prison plead for intervention in open letter",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/67IEZLIMRVFU3FUQYWIOPE6E6A.jpg?auth=1be9656566f8f0a08b45efeda16b8219e221b0d7c08fae82a9f8866372f0cfd6&smart=true&width=3500&height=1969",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2026-12-28T14:07:31+00:00",
-   "sources": [
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/uk/2026/12/28/british-couple-held-in-irans-evin-prison-plead-for-intervention-in-open-letter/"
-    }
-   ]
-  },
-  {
-   "id": 210,
-   "headline": "US northeast braces for another powerful winter storm",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
-   "region": "North America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-27T22:04:40+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 211,
-   "headline": "Zimbabwe prepares to counter El Niño-linked drought",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "El Niño is threatening to bring drought to Zimbabwe. Low rainfall and high temperatures during planting season have left large areas of farmland short of water, putting food security at risk.",
-    "source": "Africanews"
-   },
-   "image": "https://images.euronews.com/articles/stories/10/01/30/79/640x360_cmsv2_288aebb1-adc4-53ff-9e85-5e1c4cad3ad9-10013079.jpg?1798462314",
-   "region": "Africa",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-28T14:07:48+00:00",
-   "sources": [
-    {
-     "name": "Africanews",
-     "link": "http://www.africanews.com/2026/12/28/zimbabwe-prepares-to-counter-el-nino-linked-drought/"
-    }
-   ]
-  },
-  {
-   "id": 212,
-   "headline": "Rosstat delays key economic data publication again after October cyberattack",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://dam.mediacorp.sg/image/upload/s--C8JamrX_--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T141423Z_2_LYNXMPEMBR137_RTROPTP_3_RUSSIA-STATISTICS.JPG?itok=bPIbYcnL",
-   "region": "Asia-Pacific",
-   "topic": "Economics",
-   "significance": 3,
-   "published": "2026-12-28T14:09:29+00:00",
-   "sources": [
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876"
-    }
-   ]
-  },
-  {
-   "id": 213,
-   "headline": "The US chip bill’s real danger for China? A little-known maintenance ban",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "While Washington’s latest chip legislation has drawn widespread attention for barring China from buying new lithography machines, a less-noticed provision targeting the maintenance of existing tools could pose a more immediate threat to Chinese foundries and global equipment makers.",
-    "source": "South China Morning Post"
-   },
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/99400846-310f-49f4-9d40-2919b5098a6b_1c6a150b.jpg?itok=Uz6Vkx0F&v=1798457733",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-28T13:30:06+00:00",
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
-    }
-   ]
-  },
-  {
-   "id": 214,
-   "headline": "East Africa: Ethiopia Reaffirms Commitment to Peace and Stability in Horn of Africa",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "[ENA] Addis Ababa -- Ethiopia has reaffirmed its firm commitment to promoting peace, stability and cooperation across the Horn of Africa.",
-    "source": "AllAfrica"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T13:29:30+00:00",
-   "sources": [
-    {
-     "name": "AllAfrica",
-     "link": "https://allafrica.com/stories/202612280248.html"
-    }
-   ]
-  },
-  {
-   "id": 215,
-   "headline": "General de Gaulle’s house in French countryside designated historic monument",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The La Boisserie estate – General de Gaulle’s former residence in Colombey-les-Deux-Églises, in the Haute-Marne department – has been officially designated a historic monument but will remain within the family, according to the French Culture Ministry.",
-    "source": "RFI"
-   },
-   "image": "https://s.rfi.fr/media/display/85881e46-01fc-11f2-8af2-b345180e84f4/w:1024/p:16x9/La-Boisserie-estate-residence-of-General-De-Gaulle-became-a-historical-monument-on-27-Dec-2026-AFP-Fr%C3%A9d%C3%A9ric-P%C3%A9try-Hans-Lucas-photo-taken-1-Nov-2024.jpg",
-   "region": "Europe",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-27T15:24:00+00:00",
-   "sources": [
-    {
-     "name": "RFI",
-     "link": "https://www.rfi.fr/en/france/20261227-general-de-gaulle-s-house-in-french-countryside-designated-a-historic-monument"
-    }
-   ]
-  },
-  {
-   "id": 216,
-   "headline": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=700&quality=85&auto=format&fit=max&s=db6b9c2f1c08ba2c29ba46b8226bbf3c",
-   "region": "Global",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-28T09:56:40+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
-    }
-   ]
-  },
-  {
    "id": 217,
-   "headline": "Nigeria: No Water, Rising Poverty, Insecurity - Sokoto Assembly Adc Forum Faults Govt's Aircraft Purchase",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "[This Day] · Calls for transparency on procurement, challenges state govt to public debate over financial records",
-    "source": "AllAfrica"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-28T05:40:21+00:00",
-   "sources": [
-    {
-     "name": "AllAfrica",
-     "link": "https://allafrica.com/stories/202612280110.html"
-    }
-   ]
-  },
-  {
-   "id": 218,
-   "headline": "With robotaxis coming, London’s black-cab drivers turn tour guide",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "An increasingly punishing market has forced drivers to find ways to stand apart from Uber — and soon, Waymo. But nobody knows London better than its cabbies.",
-    "source": "The Washington Post"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-28T10:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Washington Post",
-     "link": "https://www.washingtonpost.com/world/2026/12/28/londons-cabbies-are-bracing-robotaxi-invasion/"
-    }
-   ]
-  },
-  {
-   "id": 219,
-   "headline": "The Embarrassing Nicknames of Mexico’s Drug Lords",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Aliases often last a lifetime in the criminal underworld. That’s bad news for “La Barbie” and “El Winnie Pooh.”",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-49990004",
-   "region": "Latin America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T10:30:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 220,
-   "headline": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
-    "source": "NPR"
-   },
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fd1%2Ffe401bb749bd872973d321837246%2Freservist-military-drills-2.png",
-   "region": "Asia-Pacific",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T09:49:18+00:00",
-   "sources": [
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
-    }
-   ]
-  },
-  {
-   "id": 221,
-   "headline": "Competition for weapons makes owning production life or death",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Gulf states have long been able to purchase their way to military superiority, but the Iran war is showing what money can’t buy.",
-    "source": "Semafor"
-   },
-   "image": "https://img.semafor.com/f3250ae3ca24d297d343e8d2bcf9d18600bfaee6-1440x1080.jpg",
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T11:59:37+00:00",
-   "sources": [
-    {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/12/28/2026/competition-for-weapons-makes-owning-production-life-or-death"
-    }
-   ]
-  },
-  {
-   "id": 222,
-   "headline": "Canada's new warships face the design dilemma Ottawa sought to avoid",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A decade after Ottawa abandoned plans to design a warship from scratch, Canada finds itself grappling with the engineering challenges it sought to avoid.",
-    "source": "CBC News"
-   },
-   "image": "https://i.cbc.ca/ais/587c8501-0c4d-4cc4-95c6-46e67c5b343c,1797890384215/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T09:00:00+00:00",
-   "sources": [
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 223,
-   "headline": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-   "region": "Europe",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-27T19:16:26+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 224,
-   "headline": "Japan’s first sexual harassment lawsuit plaintiff hopes for more change in workplace",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Mayumi Haruno says the underlying social structure \"remains unchanged\" 34 years after a verdict was handed down in her case.",
-    "source": "The Japan Times"
-   },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581527.jpeg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T08:57:00+00:00",
-   "sources": [
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/first-sexual-harassment-plaintiff-change/"
-    }
-   ]
-  },
-  {
-   "id": 225,
-   "headline": "SK On pushes back domestic battery plant expansion to end-2027",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "SEOUL, Dec. 28 (Yonhap) -- South Korean battery maker SK On said Monday it has d...",
-    "source": "Yonhap"
-   },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/28/AEN20261228008100320_01_i_P2.jpg",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T08:08:58+00:00",
-   "sources": [
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20261228008100320"
-    }
-   ]
-  },
-  {
-   "id": 226,
-   "headline": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/8d867e188e904ff6e614a68a5d2aa777?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-28T08:08:25+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822"
-    }
-   ]
-  },
-  {
-   "id": 227,
-   "headline": "Nigeria: Pastor Bolaji Idowu Appears Before Lagos Police, Command Explains Obinna's Arrest",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "[Premium Times] The cleric appeared in person on Saturday, five days after his legal representative informed the police that he was out of the country",
-    "source": "AllAfrica"
-   },
-   "image": null,
-   "region": "Africa",
-   "topic": "Culture",
-   "significance": 4,
-   "published": "2026-12-28T05:24:15+00:00",
-   "sources": [
-    {
-     "name": "AllAfrica",
-     "link": "https://allafrica.com/stories/202612280085.html"
-    }
-   ]
-  },
-  {
-   "id": 228,
-   "headline": "Uruguay floods: more than 600 displaced as Uruguay river keeps rising in Paysandú",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Storms in recent days and rising rivers have displaced 644 people in Uruguay, mostly in the north of the country, according to the National Emergency System (Sinae). In Paysandú, the Uruguay river is still rising and could reach 7.60 metres on Tuesday, which would force further evacuations.",
-    "source": "MercoPress"
-   },
-   "image": "https://en.mercopress.com/data/cache/noticias/112565/100x80/uruguay-inundaciones.jpg",
-   "region": "Latin America",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2026-12-28T04:44:00+00:00",
-   "sources": [
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/28/uruguay-floods-more-than-600-displaced-as-uruguay-river-keeps-rising-in-paysandu?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 229,
-   "headline": "Delhi is at last getting serious about cleaning up its air",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "India’s capital has taken the first step in a very long journey",
-    "source": "The Economist"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-27T14:34:01+00:00",
-   "sources": [
-    {
-     "name": "The Economist",
-     "link": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air"
-    }
-   ]
-  },
-  {
-   "id": 230,
-   "headline": "Serbia to choose a president",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections.",
-    "source": "France 24"
-   },
-   "image": "https://s.france24.com/media/display/d7d7af44-01e4-11f2-b551-216aed18483f/w:1024/p:16x9/EN-20261227-110909-111101-CS.jpg",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-27T11:16:30+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/serbia-to-choose-a-president"
-    }
-   ]
-  },
-  {
-   "id": 231,
-   "headline": "China's local SOE bond yields near two-year high",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 3,
-   "published": null,
-   "sources": [
-    {
-     "name": "Nikkei Asia",
-     "link": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high"
-    }
-   ]
-  },
-  {
-   "id": 232,
-   "headline": "PEOPLE OF THE YEAR 2026: Earth Dirtbag of the Year runner-up: Makhado Colliery",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "After years of criticism, Makhado Colliery has stopped digging in Limpopo’s Vhembe Biosphere Reserve, while residents face the lasting costs of coal mining.",
-    "source": "Daily Maverick"
-   },
-   "image": "https://cdn.dailymaverick.co.za/i/AWepJjvM1V0PzqVRWT5-ns-k-ys=/800x0/smart/filters:strip_exif()/file/attachments/3001/makhado_971323.jpg",
-   "region": "Africa",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T16:41:50+00:00",
-   "sources": [
-    {
-     "name": "Daily Maverick",
-     "link": "https://www.dailymaverick.co.za/article/2026-12-28-earth-dirtbag-of-the-year-runner-up-makhado-colliery/"
-    }
-   ]
-  },
-  {
-   "id": 233,
-   "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-    "source": "The New York Times"
-   },
-   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T15:24:42+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
-    }
-   ]
-  },
-  {
-   "id": 234,
-   "headline": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Suresh Gopi, Mos Petroleum told the house that the Saudi CP continues to remain elevated at $766 per metric tonne in December",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/we561l/article71866003.ece/alternates/LANDSCAPE_1200/2501_16_11_2026_17_8_32_1_IMG_8604.JPEG",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T15:41:24+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece"
-    }
-   ]
-  },
-  {
-   "id": 235,
-   "headline": "How to master AI's five parallel universes",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expanding capabilities of this technology — and then, by choice or force, ensure it only does what we humans want it to do. This will be determined by mid-2027.",
-    "source": "Axios"
-   },
-   "image": "https://images.axios.com/hNXC_unsBwvJECCKzERUra3FY3Q=/0x0:1920x1080/1366x768/2026/06/29/1782750737059.jpeg",
-   "region": "North America",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-28T10:30:06+00:00",
-   "sources": [
-    {
-     "name": "Axios",
-     "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china"
-    }
-   ]
-  },
-  {
-   "id": 236,
-   "headline": "African activists, intellectuals kick against US attack on Cuba",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The group characterised the US embargo on Cuba as a form of collective punishment, noting that prolonged enforcement amounted to genocide.",
-    "source": "Premium Times"
-   },
-   "image": "https://i0.wp.com/media.premiumtimesng.com/wp-content/files/2026/03/Screenshot_16-3-2026_102121_x.com_.jpeg?fit=651%2C326&ssl=1",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T15:02:44+00:00",
-   "sources": [
-    {
-     "name": "Premium Times",
-     "link": "https://www.premiumtimesng.com/news/top-news/935288-african-activists-intellectuals-kick-against-us-attack-on-cuba.html"
-    }
-   ]
-  },
-  {
-   "id": 237,
-   "headline": "Murphy pleased as in-form Ulster show 'ruthless' side",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Ulster head coach Richie Murphy says his side's bonus-point win over Connacht shows they are \"moving in the right direction\".",
-    "source": "BBC Sport"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ed0f/live/48c0eae0-02b7-11f2-8f7a-674c63c71558.jpg",
-   "region": "Global",
-   "topic": "Sport",
-   "significance": 4,
-   "published": "2026-12-28T12:10:24+00:00",
-   "sources": [
-    {
-     "name": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmy00pjykg82o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 238,
-   "headline": "Trump Defends Cuba Attack, Says Drone Program Posed Threat",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "President Donald Trump defended his attack on a Cuban naval shipyard, claiming the government in Havana had been secretly building a weapons program he called a “direct threat to our homeland” and leaving open the possibility of future strikes.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T15:00:27+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-28/trump-defends-cuba-attack-calls-weapons-program-a-direct-threat"
-    }
-   ]
-  },
-  {
-   "id": 239,
-   "headline": "Swiss financial regulator warns of rising cyber risks linked to AI",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "FINMA president says number of cyberattacks targeting Swiss financial institutions doubled in recent months",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-28T14:59:03+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/europe/swiss-financial-regulator-warns-of-rising-cyber-risks-linked-to-ai/4173754"
-    }
-   ]
-  },
-  {
-   "id": 240,
-   "headline": "Trump targets Somali remittances in new national security move",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge.",
-    "source": "PBS NewsHour"
-   },
-   "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-25T025338Z_24484837_RC2MEPAARVUL_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-   "region": "North America",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-27T20:01:16+00:00",
-   "sources": [
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
-    }
-   ]
-  },
-  {
-   "id": 241,
-   "headline": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to become law. - Coinbase (COIN) is…",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-28T14:28:30+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video"
-    }
-   ]
-  },
-  {
-   "id": 242,
-   "headline": "Trades That Defined 2026",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "War upended the economics of global commerce. Artificial intelligence engulfed the capital markets.",
-    "source": "Bloomberg"
-   },
-   "image": null,
-   "region": "Global",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2026-12-28T14:39:26+00:00",
-   "sources": [
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video"
-    }
-   ]
-  },
-  {
-   "id": 243,
-   "headline": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories A historic project to shape how Black history is taught in the UK is taking shape in a building that was a bastion of the British empire.",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/06982bf6f25d1ba21f4ecd313880ac8c9edc83ee/720_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=d43fd884224df390db6ff1c3797b296f",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T15:00:23+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office"
-    }
-   ]
-  },
-  {
-   "id": 244,
    "headline": "Argentina Tax Fines Rise 32.53% From January",
    "bullets": [],
    "why_it_matters": null,
@@ -5718,128 +5230,683 @@
    ]
   },
   {
-   "id": 245,
-   "headline": "Taking on Turandot: Azerbaijani tenor Yusif Eyvazov brings Calaf to life in Paris",
+   "id": 218,
+   "headline": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "One of Azerbaijan’s most celebrated tenors, Yusif Eyvazov, speaks to Euronews about playing the iconic role of Calaf in Puccini’s Turandot at the Opéra Bastille in Paris.",
-    "source": "Euronews"
+    "text": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T12:07:00+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "headline": "US northeast braces for another powerful winter storm",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+   "region": "North America",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-27T22:04:40+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "headline": "Zimbabwe prepares to counter El Niño-linked drought",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "El Niño is threatening to bring drought to Zimbabwe. Low rainfall and high temperatures during planting season have left large areas of farmland short of water, putting food security at risk.",
+    "source": "Africanews"
+   },
+   "image": "https://images.euronews.com/articles/stories/10/01/30/79/640x360_cmsv2_288aebb1-adc4-53ff-9e85-5e1c4cad3ad9-10013079.jpg?1798462314",
+   "region": "Africa",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-28T14:07:48+00:00",
+   "sources": [
+    {
+     "name": "Africanews",
+     "link": "http://www.africanews.com/2026/12/28/zimbabwe-prepares-to-counter-el-nino-linked-drought/"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "headline": "Rosstat delays key economic data publication again after October cyberattack",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://dam.mediacorp.sg/image/upload/s--C8JamrX_--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-28T141423Z_2_LYNXMPEMBR137_RTROPTP_3_RUSSIA-STATISTICS.JPG?itok=bPIbYcnL",
+   "region": "Asia-Pacific",
+   "topic": "Economics",
+   "significance": 3,
+   "published": "2026-12-28T14:09:29+00:00",
+   "sources": [
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876"
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "headline": "The US chip bill’s real danger for China? A little-known maintenance ban",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "While Washington’s latest chip legislation has drawn widespread attention for barring China from buying new lithography machines, a less-noticed provision targeting the maintenance of existing tools could pose a more immediate threat to Chinese foundries and global equipment makers.",
+    "source": "South China Morning Post"
+   },
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/99400846-310f-49f4-9d40-2919b5098a6b_1c6a150b.jpg?itok=Uz6Vkx0F&v=1798457733",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2026-12-28T13:30:06+00:00",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "headline": "East Africa: Ethiopia Reaffirms Commitment to Peace and Stability in Horn of Africa",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "[ENA] Addis Ababa -- Ethiopia has reaffirmed its firm commitment to promoting peace, stability and cooperation across the Horn of Africa.",
+    "source": "AllAfrica"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T13:29:30+00:00",
+   "sources": [
+    {
+     "name": "AllAfrica",
+     "link": "https://allafrica.com/stories/202612280248.html"
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "headline": "General de Gaulle’s house in French countryside designated historic monument",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The La Boisserie estate – General de Gaulle’s former residence in Colombey-les-Deux-Églises, in the Haute-Marne department – has been officially designated a historic monument but will remain within the family, according to the French Culture Ministry.",
+    "source": "RFI"
+   },
+   "image": "https://s.rfi.fr/media/display/85881e46-01fc-11f2-8af2-b345180e84f4/w:1024/p:16x9/La-Boisserie-estate-residence-of-General-De-Gaulle-became-a-historical-monument-on-27-Dec-2026-AFP-Fr%C3%A9d%C3%A9ric-P%C3%A9try-Hans-Lucas-photo-taken-1-Nov-2024.jpg",
+   "region": "Europe",
+   "topic": "Culture",
+   "significance": 4,
+   "published": "2026-12-27T15:24:00+00:00",
+   "sources": [
+    {
+     "name": "RFI",
+     "link": "https://www.rfi.fr/en/france/20261227-general-de-gaulle-s-house-in-french-countryside-designated-a-historic-monument"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "headline": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=700&quality=85&auto=format&fit=max&s=db6b9c2f1c08ba2c29ba46b8226bbf3c",
+   "region": "Global",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-28T09:56:40+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "headline": "Nigeria: No Water, Rising Poverty, Insecurity - Sokoto Assembly Adc Forum Faults Govt's Aircraft Purchase",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "[This Day] · Calls for transparency on procurement, challenges state govt to public debate over financial records",
+    "source": "AllAfrica"
+   },
+   "image": null,
+   "region": "Africa",
+   "topic": "Environment",
+   "significance": 4,
+   "published": "2026-12-28T05:40:21+00:00",
+   "sources": [
+    {
+     "name": "AllAfrica",
+     "link": "https://allafrica.com/stories/202612280110.html"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "headline": "With robotaxis coming, London’s black-cab drivers turn tour guide",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "An increasingly punishing market has forced drivers to find ways to stand apart from Uber — and soon, Waymo. But nobody knows London better than its cabbies.",
+    "source": "The Washington Post"
    },
    "image": null,
    "region": "Europe",
-   "topic": "Politics",
+   "topic": "Economics",
    "significance": 4,
-   "published": "2026-12-28T14:00:25+00:00",
+   "published": "2026-12-28T10:00:00+00:00",
    "sources": [
     {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2026/12/28/taking-on-turandot-azerbaijani-tenor-yusif-eyvazov-brings-calaf-to-life-in-paris"
+     "name": "The Washington Post",
+     "link": "https://www.washingtonpost.com/world/2026/12/28/londons-cabbies-are-bracing-robotaxi-invasion/"
     }
    ]
   },
   {
-   "id": 246,
-   "headline": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+   "id": 228,
+   "headline": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Yemen's government says it has bombed Houthi positions in Taiz, Lahij and Marib amid intense fighting.",
-    "source": "Al Jazeera"
+    "text": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+    "source": "NPR"
+   },
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fd1%2Ffe401bb749bd872973d321837246%2Freservist-military-drills-2.png",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T09:49:18+00:00",
+   "sources": [
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
+    }
+   ]
+  },
+  {
+   "id": 229,
+   "headline": "Competition for weapons makes owning production life or death",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Gulf states have long been able to purchase their way to military superiority, but the Iran war is showing what money can’t buy.",
+    "source": "Semafor"
+   },
+   "image": "https://img.semafor.com/f3250ae3ca24d297d343e8d2bcf9d18600bfaee6-1440x1080.jpg",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T11:59:37+00:00",
+   "sources": [
+    {
+     "name": "Semafor",
+     "link": "https://www.semafor.com/article/12/28/2026/competition-for-weapons-makes-owning-production-life-or-death"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "headline": "Canada's new warships face the design dilemma Ottawa sought to avoid",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "A decade after Ottawa abandoned plans to design a warship from scratch, Canada finds itself grappling with the engineering challenges it sought to avoid.",
+    "source": "CBC News"
+   },
+   "image": "https://i.cbc.ca/ais/587c8501-0c4d-4cc4-95c6-46e67c5b343c,1797890384215/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T09:00:00+00:00",
+   "sources": [
+    {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914?cmp=rss"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "headline": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+    "source": "BBC News"
+   },
+   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+   "region": "Europe",
+   "topic": "Economics",
+   "significance": 4,
+   "published": "2026-12-27T19:16:26+00:00",
+   "sources": [
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "headline": "Japan’s first sexual harassment lawsuit plaintiff hopes for more change in workplace",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Mayumi Haruno says the underlying social structure \"remains unchanged\" 34 years after a verdict was handed down in her case.",
+    "source": "The Japan Times"
+   },
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581527.jpeg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T08:57:00+00:00",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/first-sexual-harassment-plaintiff-change/"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "headline": "SK On pushes back domestic battery plant expansion to end-2027",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "SEOUL, Dec. 28 (Yonhap) -- South Korean battery maker SK On said Monday it has d...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/28/AEN20261228008100320_01_i_P2.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T08:08:58+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20261228008100320"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "headline": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/8d867e188e904ff6e614a68a5d2aa777?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=0&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Sport",
+   "significance": 4,
+   "published": "2026-12-28T08:08:25+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "headline": "Nigeria: Pastor Bolaji Idowu Appears Before Lagos Police, Command Explains Obinna's Arrest",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "[Premium Times] The cleric appeared in person on Saturday, five days after his legal representative informed the police that he was out of the country",
+    "source": "AllAfrica"
    },
    "image": null,
-   "region": "Middle East",
-   "topic": "Politics",
+   "region": "Africa",
+   "topic": "Culture",
    "significance": 4,
-   "published": "2026-12-28T14:40:10+00:00",
+   "published": "2026-12-28T05:24:15+00:00",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss"
+     "name": "AllAfrica",
+     "link": "https://allafrica.com/stories/202612280085.html"
     }
    ]
   },
   {
-   "id": 247,
-   "headline": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
+   "id": 236,
+   "headline": "Uruguay floods: more than 600 displaced as Uruguay river keeps rising in Paysandú",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Haiti’s electoral council on Sunday barred former presidents Michel Martelly and Jocelerme Privert and Martine Moise, widow of assassinated president Jovenel Moise, from running in next year’s elections. The council approved 19 of 31 presidential candidates.",
-    "source": "France 24"
+    "text": "Storms in recent days and rising rivers have displaced 644 people in Uruguay, mostly in the north of the country, according to the National Emergency System (Sinae). In Paysandú, the Uruguay river is still rising and could reach 7.60 metres on Tuesday, which would force further evacuations.",
+    "source": "MercoPress"
    },
-   "image": "https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1024/p:16x9/AP26296748175681.jpg",
+   "image": "https://en.mercopress.com/data/cache/noticias/112565/100x80/uruguay-inundaciones.jpg",
    "region": "Latin America",
-   "topic": "Politics",
+   "topic": "Environment",
    "significance": 4,
-   "published": "2026-12-28T03:49:30+00:00",
+   "published": "2026-12-28T04:44:00+00:00",
    "sources": [
     {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred"
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/28/uruguay-floods-more-than-600-displaced-as-uruguay-river-keeps-rising-in-paysandu?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
     }
    ]
   },
   {
-   "id": 248,
-   "headline": "Syria says 'nowhere near' normalisation with Israel",
+   "id": 237,
+   "headline": "Delhi is at last getting serious about cleaning up its air",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "The two countries have held several rounds of direct negotiations under U.S. auspices over the past two years",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/mktqo/article71865724.ece/alternates/LANDSCAPE_1200/Syria_Egypt_33894.jpg",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2026-12-28T14:33:55+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/syria-says-nowhere-near-normalisation-with-israel/article71865682.ece"
-    }
-   ]
-  },
-  {
-   "id": 249,
-   "headline": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Former prime minister vows to try again next month despite facing death sentence",
-    "source": "Financial Times"
+    "text": "India’s capital has taken the first step in a very long journey",
+    "source": "The Economist"
    },
    "image": null,
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2026-12-28T11:58:30+00:00",
+   "published": "2026-12-27T14:34:01+00:00",
    "sources": [
     {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1"
+     "name": "The Economist",
+     "link": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air"
+    }
+   ]
+  },
+  {
+   "id": 238,
+   "headline": "Serbia to choose a president",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/d7d7af44-01e4-11f2-b551-216aed18483f/w:1024/p:16x9/EN-20261227-110909-111101-CS.jpg",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-27T11:16:30+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/serbia-to-choose-a-president"
+    }
+   ]
+  },
+  {
+   "id": 239,
+   "headline": "China's local SOE bond yields near two-year high",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 3,
+   "published": null,
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high"
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "headline": "PEOPLE OF THE YEAR 2026: Earth Dirtbag of the Year runner-up: Makhado Colliery",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "After years of criticism, Makhado Colliery has stopped digging in Limpopo’s Vhembe Biosphere Reserve, while residents face the lasting costs of coal mining.",
+    "source": "Daily Maverick"
+   },
+   "image": "https://cdn.dailymaverick.co.za/i/AWepJjvM1V0PzqVRWT5-ns-k-ys=/800x0/smart/filters:strip_exif()/file/attachments/3001/makhado_971323.jpg",
+   "region": "Africa",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T16:41:50+00:00",
+   "sources": [
+    {
+     "name": "Daily Maverick",
+     "link": "https://www.dailymaverick.co.za/article/2026-12-28-earth-dirtbag-of-the-year-runner-up-makhado-colliery/"
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "headline": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala, of which 44 were due to cardiac events, in addition to cardiac-related deaths along the forest route and at referral centres",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/efw8yo/article71864608.ece/alternates/LANDSCAPE_1200/PTI12_26_2026_000152B.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T16:13:22+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece"
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "headline": "The Embarrassing Nicknames of Mexico’s Drug Lords",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Aliases often last a lifetime in the criminal underworld. That’s bad news for “La Barbie” and “El Winnie Pooh.”",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-49990004",
+   "region": "Latin America",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T10:30:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "headline": "Uruguay rejects US strikes on Cuba as Bolivia urges de-escalation and dialogue",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Montevideo warns attack violates international law and 2014 CELAC proclamation, while La Paz calls for civilian safety",
+    "source": "Anadolu Agency"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:17:51+00:00",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/americas/uruguay-rejects-us-strikes-on-cuba-as-bolivia-urges-de-escalation-and-dialogue/4173783"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "headline": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "This turn of developments is deeply concerning and has serious implications for peace and stability in the region, the MEA said in a brief statement",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/jeooa8/article71866083.ece/alternates/LANDSCAPE_1200/APTOPIX_Cuba_US_35142.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T15:53:23+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "headline": "Here’s the latest.",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "Global",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-28T15:46:25+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "headline": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\"",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The United States has attacked a military shipyard in Cuba, with US President Donald Trump saying the strike was aimed at destroying the island nation's drone and missile programme.",
+    "source": "France 24"
+   },
+   "image": "https://s.france24.com/media/display/e1e53938-02cb-11f2-a064-b345180e84f4/w:1024/p:16x9/EN-20261228-150410-151452-CS.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:20:07+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with"
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "headline": "Cuba Dissident Rosa Maria Paya Says Bombing Puts Nation at ‘Threshold of Change’",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "One of Cuba’s most prominent opposition voices in exile said the communist-run island is “at the very threshold of change” and called on the country’s armed forces not to raise their weapons after the US military bombed a purported drone depot in Havana’s harbor.",
+    "source": "Bloomberg"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T15:20:40+00:00",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-dissident-rosa-maria-paya-says-bombing-puts-nation-at-threshold-of-change"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "headline": "Rafael Rojas, historian: 'With Cuba, it is as if the US were resurrecting certain Cold War patterns'",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The Cuban historian recounts more than a century of tumultuous relations between Washington and Havana, from the US military interventions of the early twentieth century to the Castro revolution, from the failed normalization attempts under Barack Obama to the hardline stance imposed by Donald Trump.",
+    "source": "Le Monde"
+   },
+   "image": "https://img.lemde.fr/2026/06/23/967/0/5100/2550/644/322/60/0/464e2e1_upload-1-sds2mjh7pqv2-bal-2911931.JPG",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2026-12-28T14:00:41+00:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2026/12/28/rafael-rojas-historian-with-cuba-it-is-as-if-the-us-were-resurrecting-certain-cold-war-patterns_6814711_4.html"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "headline": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of Ashton-in-Makerfield, in the metropolitan borough of Wigan, Greater Manchester, was not particularly used to publicity.",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/92b1a1c328d688bf26c448d5fd3975b9b0155b2c/1050_65_2089_1671/master/2089.jpg?width=700&quality=85&auto=format&fit=max&s=c042b313b6003331ae380be3bb236886",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2026-12-28T15:00:23+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester"
     }
    ]
   },
   {
    "id": 250,
-   "headline": "US bombs Cuba in first American offensive since 1961",
+   "headline": "British couple held in Iran's Evin prison plead for intervention in open letter",
    "bullets": [],
    "why_it_matters": null,
-   "excerpt": {
-    "text": "On Monday, US President Donald Trump launched airstrikes against military installations in the port of Havana, citing alleged threats posed by Cuban drones. The attack follows months of mounting US pressure on the Cuban government.",
-    "source": "Le Monde"
-   },
-   "image": "https://img.lemde.fr/2026/12/28/437/0/5245/2622/644/322/60/0/8b0c068_ftp-1-anjbexgd4hbv-e1f583bb0b7041f6adca494aacf25618-1-b7b7f41382464420bba7e2810b0cf0a4.jpg",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-28T10:46:49+00:00",
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/67IEZLIMRVFU3FUQYWIOPE6E6A.jpg?auth=1be9656566f8f0a08b45efeda16b8219e221b0d7c08fae82a9f8866372f0cfd6&smart=true&width=3500&height=1969",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2026-12-28T14:07:31+00:00",
    "sources": [
     {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2026/12/28/us-bombs-cuba-in-first-american-offensive-since-1961_6814579_4.html"
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/uk/2026/12/28/british-couple-held-in-irans-evin-prison-plead-for-intervention-in-open-letter/"
     }
    ]
   }
