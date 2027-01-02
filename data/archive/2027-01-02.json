@@ -1,8 +1,8 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T03:06:24+00:00",
+ "generated_at": "2027-01-02T03:36:33+00:00",
  "top_ids": [
-  56,
+  23,
   46,
   9,
   64,
@@ -11,12 +11,12 @@
   10,
   102,
   17,
-  20
+  29
  ],
  "stats": {
   "feeds_ok": 66,
   "feeds_failed": 4,
-  "items": 2554,
+  "items": 2552,
   "stories": 250,
   "input_tokens": 0,
   "output_tokens": 0,
@@ -177,7 +177,7 @@
    "region": "Europe",
    "topic": "Environment",
    "significance": 4,
-   "published": "2027-01-02T00:36:58+00:00",
+   "published": "2027-01-02T03:28:08+00:00",
    "sources": [
     {
      "name": "BBC News",
@@ -639,6 +639,123 @@
   },
   {
    "id": 23,
+   "headline": "(LEAD) U.S., Israel launch fresh strikes against Iran days after U.S. attack on Cuba",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "WASHINGTON, Jan. 1 (Yonhap) -- The United States and Israel launched fresh milit...",
+    "source": "Yonhap"
+   },
+   "image": "https://img.yna.co.kr/photo/etc/af/2027/01/02/PAF20270102051301009_P2.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 10,
+   "published": "2027-01-02T03:11:44+00:00",
+   "sources": [
+    {
+     "name": "Yonhap",
+     "link": "https://en.yna.co.kr/view/AEN20270102001151315"
+    },
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172"
+    },
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+    },
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
+    },
+    {
+     "name": "Anadolu Agency",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-assessing-whether-iran-s-supreme-leader-mojtaba-khamenei-was-killed-in-strikes-reports/4178859"
+    },
+    {
+     "name": "France 24",
+     "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+    },
+    {
+     "name": "PBS NewsHour",
+     "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran"
+    },
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+    },
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
+    },
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/mena/2027/01/02/live-iran-war-resumes-us-israel-launch-strikes/"
+    },
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+    },
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+    },
+    {
+     "name": "CNA",
+     "link": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311"
+    },
+    {
+     "name": "Semafor",
+     "link": "https://www.semafor.com/article/01/01/2027/trump-strikes-iran-before-democratic-takeover"
+    },
+    {
+     "name": "CBC News",
+     "link": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss"
+    },
+    {
+     "name": "NPR",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
+    {
+     "name": "Euronews",
+     "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+    },
+    {
+     "name": "BBC News",
+     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Le Monde",
+     "link": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-joint-strikes-against-iran_6816899_4.html"
+    },
+    {
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"
+    },
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews"
+    },
+    {
+     "name": "Financial Times",
+     "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+    },
+    {
+     "name": "Bloomberg",
+     "link": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran"
+    },
+    {
+     "name": "The Economist",
+     "link": "https://www.economist.com/the-americas/2026/12/30/will-donald-trump-launch-more-strikes-on-cuba"
+    },
+    {
+     "name": "MercoPress",
+     "link": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": 24,
    "headline": "Trump raises Castro family on Cuba",
    "bullets": [],
    "why_it_matters": null,
@@ -663,31 +780,6 @@
     {
      "name": "BBC News",
      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 24,
-   "headline": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US…",
-    "source": "The Guardian"
-   },
-   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2027-01-02T02:43:04+00:00",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
-    },
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html"
     }
    ]
   },
@@ -1108,22 +1200,22 @@
   },
   {
    "id": 43,
-   "headline": "Taiwan vice president made rare visit to Austria",
+   "headline": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Vice President Hsiao Bi-khim was accompanied by Foreign Minister Lin Chia-lung, a rare trip to Europe by such senior Taiwan officials.",
-    "source": "The Japan Times"
+    "text": "Hong Kong police have warned the public about a fake website impersonating the force’s Anti-Deception Coordination Centre to steal personal information. The police said on Saturday that the fraudulent website attempted to deceive residents into providing their personal information.",
+    "source": "South China Morning Post"
    },
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582045.JPG",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/c8a48772-e3a5-4bff-b569-3703ec302061_a71e8be9.jpg?itok=6h-gq4c0&v=1798860509",
    "region": "Asia-Pacific",
    "topic": "Politics",
    "significance": 4,
-   "published": "2027-01-02T02:33:00+00:00",
+   "published": "2027-01-02T03:28:34+00:00",
    "sources": [
     {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/"
+     "name": "South China Morning Post",
+     "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre"
     }
    ]
   },
@@ -1434,123 +1526,6 @@
   },
   {
    "id": 56,
-   "headline": "What we know about the latest US-Israel strikes against Iran",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/982b155501b2b5cbbd22ee5391936063?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 10,
-   "published": "2027-01-02T02:50:49+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172"
-    },
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
-    },
-    {
-     "name": "The Japan Times",
-     "link": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
-    },
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-assessing-whether-iran-s-supreme-leader-mojtaba-khamenei-was-killed-in-strikes-reports/4178859"
-    },
-    {
-     "name": "France 24",
-     "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
-    },
-    {
-     "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20270102001100315"
-    },
-    {
-     "name": "PBS NewsHour",
-     "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran"
-    },
-    {
-     "name": "The Guardian",
-     "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
-    },
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
-    },
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/news/mena/2027/01/02/live-iran-war-resumes-us-israel-launch-strikes/"
-    },
-    {
-     "name": "Axios",
-     "link": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
-    },
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
-    },
-    {
-     "name": "CNA",
-     "link": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311"
-    },
-    {
-     "name": "Semafor",
-     "link": "https://www.semafor.com/article/01/01/2027/trump-strikes-iran-before-democratic-takeover"
-    },
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_worldnews"
-    },
-    {
-     "name": "CBC News",
-     "link": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss"
-    },
-    {
-     "name": "NPR",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
-    },
-    {
-     "name": "Euronews",
-     "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
-    },
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Le Monde",
-     "link": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-joint-strikes-against-iran_6816899_4.html"
-    },
-    {
-     "name": "South China Morning Post",
-     "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"
-    },
-    {
-     "name": "Financial Times",
-     "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
-    },
-    {
-     "name": "Bloomberg",
-     "link": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran"
-    },
-    {
-     "name": "The Economist",
-     "link": "https://www.economist.com/the-americas/2026/12/30/will-donald-trump-launch-more-strikes-on-cuba"
-    },
-    {
-     "name": "MercoPress",
-     "link": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 57,
    "headline": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
    "bullets": [],
    "why_it_matters": null,
@@ -1571,6 +1546,24 @@
     {
      "name": "The Hindu",
      "link": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "headline": "Blasts are reported across Iran.",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2027-01-02T03:22:28+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media"
     }
    ]
   },
@@ -2151,136 +2144,6 @@
   },
   {
    "id": 84,
-   "headline": "The Game of Chicken at the Center of France’s Election",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Candidates from the political establishment have a shot at winning the presidency—if enough of them agree to drop out.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-38744051",
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2027-01-02T03:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 85,
-   "headline": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
-    "source": "The Wall Street Journal"
-   },
-   "image": "https://images.wsj.net/im-41277321",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2027-01-02T02:00:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 86,
-   "headline": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The declaration makes Virginia the fifth state to ‌declare a state of emergency this month in response to cyberattacks and ongoing threats, joining Maryland, Missouri, Kansas ‌and Wyoming",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/86juag/article71878917.ece/alternates/LANDSCAPE_1200/Election_2025_Governor_Virginia_03918.jpg",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 6,
-   "published": "2027-01-01T03:01:41+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece"
-    },
-    {
-     "name": "Axios",
-     "link": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
-    }
-   ]
-  },
-  {
-   "id": 87,
-   "headline": "Israel tells U.S. Khamenei was in building it \"flattened\"",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in the northeastern Iranian city of Mashhad, according to three sources briefed on the issue.",
-    "source": "Axios"
-   },
-   "image": "https://images.axios.com/_K6h5ow4al3ZCzVEEL3tty6eCu8=/0x0:6980x3926/1366x768/2027/01/01/1798844619697.jpeg",
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2027-01-02T02:51:19+00:00",
-   "sources": [
-    {
-     "name": "Axios",
-     "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
-    }
-   ]
-  },
-  {
-   "id": 88,
-   "headline": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The U.S. military used the GBU-43 Massive Ordnance Air Blast bomb in its renewed strikes on Iran, two U.S. officials told Axios. Why it matters: It's the first time the military used the bomb — referred to as \"Mother of All Bombs,\" or MOAB — in a decade.",
-    "source": "Axios"
-   },
-   "image": "https://images.axios.com/KqaF47kqxMMAhYr2r6CvPXSt-88=/0x0:1920x1080/1366x768/2027/01/02/1798857093151.jpeg",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2027-01-02T02:44:31+00:00",
-   "sources": [
-    {
-     "name": "Axios",
-     "link": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130"
-    }
-   ]
-  },
-  {
-   "id": 89,
-   "headline": "3 Popular Mobilization Forces bases, place of worship targeted in attacks across Iraq",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Iraqi military gives no details on casualties or those responsible as US, Israel resume strikes on neighboring Iran",
-    "source": "Anadolu Agency"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2027-01-02T01:13:37+00:00",
-   "sources": [
-    {
-     "name": "Anadolu Agency",
-     "link": "https://www.aa.com.tr/en/middle-east/3-popular-mobilization-forces-bases-place-of-worship-targeted-in-attacks-across-iraq/4178756"
-    }
-   ]
-  },
-  {
-   "id": 90,
    "headline": "North Korea’s Kim vows ‘all possible support’ for Putin – at what price?",
    "bullets": [],
    "why_it_matters": null,
@@ -2305,28 +2168,28 @@
    ]
   },
   {
-   "id": 91,
-   "headline": "S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran",
+   "id": 85,
+   "headline": "(LEAD) S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
     "text": "SEOUL, Jan. 2 (Yonhap) -- South Korea's industry ministry said Saturday it is re...",
     "source": "Yonhap"
    },
-   "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/02/AEN20270102001200320_01_i_P2.jpg",
+   "image": "https://img.yna.co.kr/etc/inner/EN/2027/01/02/AEN20270102001251320_01_i_P2.jpg",
    "region": "Asia-Pacific",
    "topic": "Economics",
    "significance": 4,
-   "published": "2027-01-02T02:31:41+00:00",
+   "published": "2027-01-02T03:23:01+00:00",
    "sources": [
     {
      "name": "Yonhap",
-     "link": "https://en.yna.co.kr/view/AEN20270102001200320"
+     "link": "https://en.yna.co.kr/view/AEN20270102001251320"
     }
    ]
   },
   {
-   "id": 92,
+   "id": 86,
    "headline": "S. Korea to hold meeting on nationals' safety amid U.S.-Israeli strikes on Iran",
    "bullets": [],
    "why_it_matters": null,
@@ -2347,7 +2210,95 @@
    ]
   },
   {
-   "id": 93,
+   "id": 87,
+   "headline": "Taiwan vice president made rare visit to Austria",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Vice President Hsiao Bi-khim was accompanied by Foreign Minister Lin Chia-lung, a rare trip to Europe by such senior Taiwan officials.",
+    "source": "The Japan Times"
+   },
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582045.JPG",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-02T02:33:00+00:00",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "link": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "headline": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The declaration makes Virginia the fifth state to ‌declare a state of emergency this month in response to cyberattacks and ongoing threats, joining Maryland, Missouri, Kansas ‌and Wyoming",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/86juag/article71878917.ece/alternates/LANDSCAPE_1200/Election_2025_Governor_Virginia_03918.jpg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2027-01-01T03:01:41+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece"
+    },
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "headline": "Israel tells U.S. Khamenei was in building it \"flattened\"",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in the northeastern Iranian city of Mashhad, according to three sources briefed on the issue.",
+    "source": "Axios"
+   },
+   "image": "https://images.axios.com/_K6h5ow4al3ZCzVEEL3tty6eCu8=/0x0:6980x3926/1366x768/2027/01/01/1798844619697.jpeg",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2027-01-02T02:51:19+00:00",
+   "sources": [
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "headline": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The U.S. military used the GBU-43 Massive Ordnance Air Blast bomb in its renewed strikes on Iran, two U.S. officials told Axios. Why it matters: It's the first time the military used the bomb — referred to as \"Mother of All Bombs,\" or MOAB — in a decade.",
+    "source": "Axios"
+   },
+   "image": "https://images.axios.com/KqaF47kqxMMAhYr2r6CvPXSt-88=/0x0:1920x1080/1366x768/2027/01/02/1798857093151.jpeg",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2027-01-02T02:44:31+00:00",
+   "sources": [
+    {
+     "name": "Axios",
+     "link": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130"
+    }
+   ]
+  },
+  {
+   "id": 91,
    "headline": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
    "bullets": [],
    "why_it_matters": null,
@@ -2372,7 +2323,7 @@
    ]
   },
   {
-   "id": 94,
+   "id": 92,
    "headline": "AI labs hire outside safety auditors under White House accord",
    "bullets": [],
    "why_it_matters": null,
@@ -2393,7 +2344,7 @@
    ]
   },
   {
-   "id": 95,
+   "id": 93,
    "headline": "Oil surges on renewed Iran risks",
    "bullets": [],
    "why_it_matters": null,
@@ -2414,7 +2365,7 @@
    ]
   },
   {
-   "id": 96,
+   "id": 94,
    "headline": "US intel issues encryption warning",
    "bullets": [],
    "why_it_matters": null,
@@ -2435,7 +2386,7 @@
    ]
   },
   {
-   "id": 97,
+   "id": 95,
    "headline": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
    "bullets": [],
    "why_it_matters": null,
@@ -2452,6 +2403,48 @@
     {
      "name": "NPR",
      "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "headline": "This Time, Win the Iran War",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Trump concludes the Islamic regime isn’t serious about peace.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://opinion-images.wsj.net/im-51286844",
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2027-01-02T03:11:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365?mod=rss_worldnews"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "headline": "The Game of Chicken at the Center of France’s Election",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Candidates from the political establishment have a shot at winning the presidency—if enough of them agree to drop out.",
+    "source": "The Wall Street Journal"
+   },
+   "image": "https://images.wsj.net/im-38744051",
+   "region": "Europe",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-02T03:00:00+00:00",
+   "sources": [
+    {
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews"
     }
    ]
   },
@@ -3267,6 +3260,31 @@
   },
   {
    "id": 135,
+   "headline": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US…",
+    "source": "The Guardian"
+   },
+   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada",
+   "region": "North America",
+   "topic": "Conflict",
+   "significance": 6,
+   "published": "2027-01-02T03:10:07+00:00",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html"
+    }
+   ]
+  },
+  {
+   "id": 136,
    "headline": "Makeshift stove in truck causes blast in New York, eight injured",
    "bullets": [],
    "why_it_matters": null,
@@ -3291,7 +3309,7 @@
    ]
   },
   {
-   "id": 136,
+   "id": 137,
    "headline": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
    "bullets": [],
    "why_it_matters": null,
@@ -3316,7 +3334,7 @@
    ]
   },
   {
-   "id": 137,
+   "id": 138,
    "headline": "Missile alerts issued across Ukraine after New Year ceasefire ends",
    "bullets": [],
    "why_it_matters": null,
@@ -3341,7 +3359,7 @@
    ]
   },
   {
-   "id": 138,
+   "id": 139,
    "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "bullets": [],
    "why_it_matters": null,
@@ -3366,7 +3384,7 @@
    ]
   },
   {
-   "id": 139,
+   "id": 140,
    "headline": "New year storm hits California",
    "bullets": [],
    "why_it_matters": null,
@@ -3391,7 +3409,7 @@
    ]
   },
   {
-   "id": 140,
+   "id": 141,
    "headline": "DR Congo and rebel alliance agree to month-long ceasefire",
    "bullets": [],
    "why_it_matters": null,
@@ -3416,7 +3434,7 @@
    ]
   },
   {
-   "id": 141,
+   "id": 142,
    "headline": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
    "bullets": [],
    "why_it_matters": null,
@@ -3441,7 +3459,7 @@
    ]
   },
   {
-   "id": 142,
+   "id": 143,
    "headline": "Iran denies sending weapons to Cuba following US claim",
    "bullets": [],
    "why_it_matters": null,
@@ -3466,7 +3484,7 @@
    ]
   },
   {
-   "id": 143,
+   "id": 144,
    "headline": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
    "bullets": [],
    "why_it_matters": null,
@@ -3491,7 +3509,7 @@
    ]
   },
   {
-   "id": 144,
+   "id": 145,
    "headline": "Germany mulls ban after fireworks kill 2 over New Year",
    "bullets": [],
    "why_it_matters": null,
@@ -3516,7 +3534,7 @@
    ]
   },
   {
-   "id": 145,
+   "id": 146,
    "headline": "Trump signs order blocking US money transfers to Somalia",
    "bullets": [],
    "why_it_matters": null,
@@ -3541,7 +3559,7 @@
    ]
   },
   {
-   "id": 146,
+   "id": 147,
    "headline": "Raul Castro says Cuba can 'overcome all obstacles' in first message since US strike",
    "bullets": [],
    "why_it_matters": null,
@@ -3566,7 +3584,7 @@
    ]
   },
   {
-   "id": 147,
+   "id": 148,
    "headline": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
    "bullets": [],
    "why_it_matters": null,
@@ -3591,7 +3609,85 @@
    ]
   },
   {
-   "id": 148,
+   "id": 149,
+   "headline": "Avalanche warning: Kargil, Drass residents in vulnerable areas advised to shift to safer areas",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Residents have been advised to temporarily move to the homes of their relatives in safer areas or utilise designated shelter facilities established by the district administration",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/p8je03/article71882562.ece/alternates/LANDSCAPE_1200/TH01-Peerzada-GLAH0SS88.3.jpg.jpg",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-02T03:22:18+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-warning-kargil-drass-residents-in-vulnerable-areas-advised-to-shift-to-safer-areas/article71882558.ece"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "headline": "New year travel disrupted as airspace closures hit Middle East flights",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/HAL3ACX63BFLPDC43YKZZBRPHY?auth=0d03b016ae629886a766fa21b5f0c9ddbf7f2ece3741447e48a8173e2552d919&smart=true&width=2800&height=1575",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2027-01-02T03:16:04+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "headline": "Here’s the latest.",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "Global",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2027-01-02T03:14:20+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "headline": "John Nicholls, 'greatest Carlton footballer ever', dies aged 87",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/2deb65c0c338d86e945210a1f907beb4?impolicy=wcms_crop_resize&cropH=1390&cropW=2472&xPos=265&yPos=319&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-02T03:08:19+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368"
+    }
+   ]
+  },
+  {
+   "id": 153,
    "headline": "Cyclist fatally struck by crane truck in Tsing Yi industrial area",
    "bullets": [],
    "why_it_matters": null,
@@ -3612,25 +3708,7 @@
    ]
   },
   {
-   "id": 149,
-   "headline": "Here’s the latest.",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": null,
-   "region": "Global",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2027-01-02T03:00:32+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest"
-    }
-   ]
-  },
-  {
-   "id": 150,
+   "id": 154,
    "headline": "Iran missile fire forces Tel Aviv residents underground",
    "bullets": [],
    "why_it_matters": null,
@@ -3651,7 +3729,28 @@
    ]
   },
   {
-   "id": 151,
+   "id": 155,
+   "headline": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+    "source": "Al Jazeera"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-02T02:47:19+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 156,
    "headline": "Santiago Water Plants Stay Shut After Spill",
    "bullets": [],
    "why_it_matters": null,
@@ -3672,7 +3771,7 @@
    ]
   },
   {
-   "id": 152,
+   "id": 157,
    "headline": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
    "bullets": [],
    "why_it_matters": null,
@@ -3693,7 +3792,7 @@
    ]
   },
   {
-   "id": 153,
+   "id": 158,
    "headline": "'Father Frost,' Russia's Santa Claus, tours Africa for the first time",
    "bullets": [],
    "why_it_matters": null,
@@ -3714,7 +3813,7 @@
    ]
   },
   {
-   "id": 154,
+   "id": 159,
    "headline": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
    "bullets": [],
    "why_it_matters": null,
@@ -3735,70 +3834,28 @@
    ]
   },
   {
-   "id": 155,
-   "headline": "When was the last time someone filled up your car for you?",
+   "id": 160,
+   "headline": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Once part-and-parcel of fuelling up, a full driveway service station is now hard to find, unless you happen to live in this remote regional town.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/21dde61291d583d3d13a24b45729d5cc?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2027-01-02T02:01:38+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2027-01-02/denmark-wa-service-station-driveway-service/107547366"
-    }
-   ]
-  },
-  {
-   "id": 156,
-   "headline": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
+    "text": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
     "source": "The Wall Street Journal"
    },
-   "image": "https://images.wsj.net/im-32960944",
-   "region": "Latin America",
+   "image": "https://images.wsj.net/im-41277321",
+   "region": "North America",
    "topic": "Conflict",
    "significance": 4,
    "published": "2027-01-02T02:00:00+00:00",
    "sources": [
     {
      "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews"
+     "link": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews"
     }
    ]
   },
   {
-   "id": 157,
-   "headline": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-    "source": "Al Jazeera"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2027-01-02T01:30:16+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": 158,
+   "id": 161,
    "headline": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -3819,7 +3876,7 @@
    ]
   },
   {
-   "id": 159,
+   "id": 162,
    "headline": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
    "bullets": [],
    "why_it_matters": null,
@@ -3840,7 +3897,7 @@
    ]
   },
   {
-   "id": 160,
+   "id": 163,
    "headline": "Democrats Say They’ll Try to Curb Trump’s Escalation in Iran",
    "bullets": [],
    "why_it_matters": null,
@@ -3861,7 +3918,7 @@
    ]
   },
   {
-   "id": 161,
+   "id": 164,
    "headline": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
    "bullets": [],
    "why_it_matters": null,
@@ -3882,7 +3939,7 @@
    ]
   },
   {
-   "id": 162,
+   "id": 165,
    "headline": "NISA program for children to promote early asset building",
    "bullets": [],
    "why_it_matters": null,
@@ -3903,7 +3960,7 @@
    ]
   },
   {
-   "id": 163,
+   "id": 166,
    "headline": "New U.S. and Israeli strikes on Iran put regional allies on edge",
    "bullets": [],
    "why_it_matters": null,
@@ -3924,7 +3981,7 @@
    ]
   },
   {
-   "id": 164,
+   "id": 167,
    "headline": "What causes deja vu? Why your brain makes you feel like you’ve been here before",
    "bullets": [],
    "why_it_matters": null,
@@ -3945,7 +4002,7 @@
    ]
   },
   {
-   "id": 165,
+   "id": 168,
    "headline": "My family received death threats - Calvert-Lewin",
    "bullets": [],
    "why_it_matters": null,
@@ -3966,28 +4023,7 @@
    ]
   },
   {
-   "id": 166,
-   "headline": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
-    "source": "The Hindu"
-   },
-   "image": "https://th-i.thgim.com/public/incoming/nf7zts/article71880580.ece/alternates/LANDSCAPE_1200/9604_13_2_2026_13_24_34_1_WHATSAPPIMAGE2026_02_13AT101459.JPEG",
-   "region": "Asia-Pacific",
-   "topic": "Science & Technology",
-   "significance": 4,
-   "published": "2027-01-01T22:07:16+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece"
-    }
-   ]
-  },
-  {
-   "id": 167,
+   "id": 169,
    "headline": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
    "bullets": [],
    "why_it_matters": null,
@@ -4008,7 +4044,7 @@
    ]
   },
   {
-   "id": 168,
+   "id": 170,
    "headline": "Rwanda: Kagame - No Amount of Pressure Will Weaken Rwanda's Resolve",
    "bullets": [],
    "why_it_matters": null,
@@ -4029,7 +4065,7 @@
    ]
   },
   {
-   "id": 169,
+   "id": 171,
    "headline": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
    "bullets": [],
    "why_it_matters": null,
@@ -4050,7 +4086,7 @@
    ]
   },
   {
-   "id": 170,
+   "id": 172,
    "headline": "Senegal president wishes for 'less difficult' 2027 in New Year's address",
    "bullets": [],
    "why_it_matters": null,
@@ -4071,7 +4107,7 @@
    ]
   },
   {
-   "id": 171,
+   "id": 173,
    "headline": "Truck explosion in New York City injures eight people",
    "bullets": [],
    "why_it_matters": null,
@@ -4092,7 +4128,7 @@
    ]
   },
   {
-   "id": 172,
+   "id": 174,
    "headline": "Odd Lots: The Story of the Year That Was Overblown",
    "bullets": [],
    "why_it_matters": null,
@@ -4113,7 +4149,7 @@
    ]
   },
   {
-   "id": 173,
+   "id": 175,
    "headline": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
    "bullets": [],
    "why_it_matters": null,
@@ -4134,7 +4170,7 @@
    ]
   },
   {
-   "id": 174,
+   "id": 176,
    "headline": "Kiefer Sutherland charged with 3 misdemeanours in assault case involving ride-share driver",
    "bullets": [],
    "why_it_matters": null,
@@ -4155,25 +4191,7 @@
    ]
   },
   {
-   "id": 175,
-   "headline": "My Dubai Salary: 'I went from earning Dh750 to Dh75,000, but it took 30 years’",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/GWN7XUN3PFCG5P7EDTXRAPWGDU.jpg?auth=893613ee7a129d32b5bbd67b3d4eed0cd3cbdf0e88b97401acb743641f0d31f3&smart=true&width=6000&height=4000",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2027-01-01T18:02:00+00:00",
-   "sources": [
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/business/money/2027/01/01/my-dubai-salary-i-went-from-earning-dh750-to-dh75000-but-it-took-30-years/"
-    }
-   ]
-  },
-  {
-   "id": 176,
+   "id": 177,
    "headline": "Inside Havana shipyard targeted by US strikes",
    "bullets": [],
    "why_it_matters": null,
@@ -4194,7 +4212,7 @@
    ]
   },
   {
-   "id": 177,
+   "id": 178,
    "headline": "Faster, greener AI? German scientists harness the power of light",
    "bullets": [],
    "why_it_matters": null,
@@ -4215,7 +4233,7 @@
    ]
   },
   {
-   "id": 178,
+   "id": 179,
    "headline": "Macron delivers his final New Year's address ahead of departure this spring",
    "bullets": [],
    "why_it_matters": null,
@@ -4236,7 +4254,7 @@
    ]
   },
   {
-   "id": 179,
+   "id": 180,
    "headline": "China vows retaliation over US car ban as Europe weighs security risks",
    "bullets": [],
    "why_it_matters": null,
@@ -4257,7 +4275,7 @@
    ]
   },
   {
-   "id": 180,
+   "id": 181,
    "headline": "Argentina’s Milei leans on Trump friendship in push to win Falklands from U.K.",
    "bullets": [],
    "why_it_matters": null,
@@ -4278,7 +4296,7 @@
    ]
   },
   {
-   "id": 181,
+   "id": 182,
    "headline": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
    "bullets": [],
    "why_it_matters": null,
@@ -4299,7 +4317,7 @@
    ]
   },
   {
-   "id": 182,
+   "id": 183,
    "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
    "bullets": [],
    "why_it_matters": null,
@@ -4320,7 +4338,7 @@
    ]
   },
   {
-   "id": 183,
+   "id": 184,
    "headline": "Board advances four of Trump's controversial DC renovation projects",
    "bullets": [],
    "why_it_matters": null,
@@ -4341,7 +4359,7 @@
    ]
   },
   {
-   "id": 184,
+   "id": 185,
    "headline": "El Viejo: The Veracruz tradition that sends the old year up in flames",
    "bullets": [],
    "why_it_matters": null,
@@ -4362,7 +4380,7 @@
    ]
   },
   {
-   "id": 185,
+   "id": 186,
    "headline": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
    "bullets": [],
    "why_it_matters": null,
@@ -4383,7 +4401,7 @@
    ]
   },
   {
-   "id": 186,
+   "id": 187,
    "headline": "Energy bills rise for millions as price cap jumps by 26%",
    "bullets": [],
    "why_it_matters": null,
@@ -4404,7 +4422,7 @@
    ]
   },
   {
-   "id": 187,
+   "id": 188,
    "headline": "Nature boys and girls – here’s your chance to get published in the Guardian",
    "bullets": [],
    "why_it_matters": null,
@@ -4425,7 +4443,7 @@
    ]
   },
   {
-   "id": 188,
+   "id": 189,
    "headline": "Unifil begins final year in Lebanon",
    "bullets": [],
    "why_it_matters": null,
@@ -4446,7 +4464,7 @@
    ]
   },
   {
-   "id": 189,
+   "id": 190,
    "headline": "Avalache in Indian Kashmir buries Himalaya village",
    "bullets": [],
    "why_it_matters": null,
@@ -4467,7 +4485,7 @@
    ]
   },
   {
-   "id": 190,
+   "id": 191,
    "headline": "South Africans turn to drones to help tackle sky-high crime rate",
    "bullets": [],
    "why_it_matters": null,
@@ -4488,7 +4506,7 @@
    ]
   },
   {
-   "id": 191,
+   "id": 192,
    "headline": "Walmart faces critical year in India with new Flipkart leadership",
    "bullets": [],
    "why_it_matters": null,
@@ -4506,7 +4524,85 @@
    ]
   },
   {
-   "id": 192,
+   "id": 193,
+   "headline": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
+    "source": "The Hindu"
+   },
+   "image": "https://th-i.thgim.com/public/incoming/nf7zts/article71880580.ece/alternates/LANDSCAPE_1200/9604_13_2_2026_13_24_34_1_WHATSAPPIMAGE2026_02_13AT101459.JPEG",
+   "region": "Asia-Pacific",
+   "topic": "Science & Technology",
+   "significance": 4,
+   "published": "2027-01-01T22:07:16+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "headline": "My Dubai Salary: 'I went from earning Dh750 to Dh75,000, but it took 30 years’",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/GWN7XUN3PFCG5P7EDTXRAPWGDU.jpg?auth=893613ee7a129d32b5bbd67b3d4eed0cd3cbdf0e88b97401acb743641f0d31f3&smart=true&width=6000&height=4000",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2027-01-01T18:02:00+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/business/money/2027/01/01/my-dubai-salary-i-went-from-earning-dh750-to-dh75000-but-it-took-30-years/"
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "headline": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-jack-reed-fvpw/01iran-blog-jack-reed-fvpw-mediumSquareAt3X.jpg",
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2027-01-02T03:12:31+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes"
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "headline": "When was the last time someone filled up your car for you?",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Once part-and-parcel of fuelling up, a full driveway service station is now hard to find, unless you happen to live in this remote regional town.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/21dde61291d583d3d13a24b45729d5cc?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-02T02:01:38+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2027-01-02/denmark-wa-service-station-driveway-service/107547366"
+    }
+   ]
+  },
+  {
+   "id": 197,
    "headline": "Outrage erupts over mild reprimand for Chinese student who threw hot coffee at waitress",
    "bullets": [],
    "why_it_matters": null,
@@ -4527,25 +4623,7 @@
    ]
   },
   {
-   "id": 193,
-   "headline": "Congressional leaders were briefed before the attacks.",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-schumer-iran-strikes1-zplt/01iran-blog-schumer-iran-strikes1-zplt-mediumSquareAt3X.jpg",
-   "region": "Global",
-   "topic": "Conflict",
-   "significance": 3,
-   "published": "2027-01-02T02:49:40+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration"
-    }
-   ]
-  },
-  {
-   "id": 194,
+   "id": 198,
    "headline": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
    "bullets": [],
    "why_it_matters": null,
@@ -4566,7 +4644,28 @@
    ]
   },
   {
-   "id": 195,
+   "id": 199,
+   "headline": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+    "source": "Al Jazeera"
+   },
+   "image": null,
+   "region": "Middle East",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2027-01-02T01:30:16+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 200,
    "headline": "Bitcoin Falls 4.01% to US$47,346 as 2027 Opens | Crypto, Jan 1",
    "bullets": [],
    "why_it_matters": null,
@@ -4587,7 +4686,7 @@
    ]
   },
   {
-   "id": 196,
+   "id": 201,
    "headline": "Trump threatens Iran obliteration as war reignites",
    "bullets": [],
    "why_it_matters": null,
@@ -4608,7 +4707,7 @@
    ]
   },
   {
-   "id": 197,
+   "id": 202,
    "headline": "UK withdraws diplomatic staff from Iran over security concerns",
    "bullets": [],
    "why_it_matters": null,
@@ -4629,7 +4728,7 @@
    ]
   },
   {
-   "id": 198,
+   "id": 203,
    "headline": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
    "bullets": [],
    "why_it_matters": null,
@@ -4650,70 +4749,28 @@
    ]
   },
   {
-   "id": 199,
-   "headline": "Police at scene of incident in Adelaide's north-east",
+   "id": 204,
+   "headline": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/e6d877eec8091b1b26417ecd4926cf90?impolicy=wcms_crop_resize&cropH=2669&cropW=4745&xPos=0&yPos=247&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2027-01-02T00:27:18+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154"
-    }
-   ]
-  },
-  {
-   "id": 200,
-   "headline": "Israel Can’t Afford to Withdraw From Syria",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Replacing the IDF with U.N. peacekeepers would revive the illusion of quiet that cost so much in Gaza.",
+    "text": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
     "source": "The Wall Street Journal"
    },
-   "image": "https://opinion-images.wsj.net/im-56121709",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2027-01-01T19:35:00+00:00",
-   "sources": [
-    {
-     "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72?mod=rss_worldnews"
-    }
-   ]
-  },
-  {
-   "id": 201,
-   "headline": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
-    "source": "Al Jazeera"
-   },
-   "image": null,
+   "image": "https://images.wsj.net/im-32960944",
    "region": "Latin America",
    "topic": "Conflict",
    "significance": 4,
-   "published": "2027-01-01T23:32:57+00:00",
+   "published": "2027-01-02T02:00:00+00:00",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+     "name": "The Wall Street Journal",
+     "link": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews"
     }
    ]
   },
   {
-   "id": 202,
+   "id": 205,
    "headline": "Kashmir's locals become lifeline for tourists stranded in snowfall",
    "bullets": [],
    "why_it_matters": null,
@@ -4734,7 +4791,7 @@
    ]
   },
   {
-   "id": 203,
+   "id": 206,
    "headline": "(LEAD) N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day",
    "bullets": [],
    "why_it_matters": null,
@@ -4755,7 +4812,7 @@
    ]
   },
   {
-   "id": 204,
+   "id": 207,
    "headline": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
    "bullets": [],
    "why_it_matters": null,
@@ -4776,7 +4833,7 @@
    ]
   },
   {
-   "id": 205,
+   "id": 208,
    "headline": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -4797,7 +4854,7 @@
    ]
   },
   {
-   "id": 206,
+   "id": 209,
    "headline": "South Korean voting systems exporter probed over election woes",
    "bullets": [],
    "why_it_matters": null,
@@ -4818,7 +4875,7 @@
    ]
   },
   {
-   "id": 207,
+   "id": 210,
    "headline": "Storm system brings flooding, tornadoes to Southern California",
    "bullets": [],
    "why_it_matters": null,
@@ -4839,7 +4896,7 @@
    ]
   },
   {
-   "id": 208,
+   "id": 211,
    "headline": "I’m over 50 and thought I had life figured out – but I’m still getting schooled by my two young sons",
    "bullets": [],
    "why_it_matters": null,
@@ -4860,7 +4917,7 @@
    ]
   },
   {
-   "id": 209,
+   "id": 212,
    "headline": "Everton have been in more difficult positions before - Moyes",
    "bullets": [],
    "why_it_matters": null,
@@ -4881,28 +4938,7 @@
    ]
   },
   {
-   "id": 210,
-   "headline": "Karnataka gets new Chief Justice",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
-    "source": "The Hindu"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2027-01-01T22:02:19+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece"
-    }
-   ]
-  },
-  {
-   "id": 211,
+   "id": 213,
    "headline": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
    "bullets": [],
    "why_it_matters": null,
@@ -4923,7 +4959,7 @@
    ]
   },
   {
-   "id": 212,
+   "id": 214,
    "headline": "Burundi: Fact-Checking Ndayishimiye's Remarks On DR Congo and Frn",
    "bullets": [],
    "why_it_matters": null,
@@ -4944,7 +4980,7 @@
    ]
   },
   {
-   "id": 213,
+   "id": 215,
    "headline": "Canadian astronaut calls for continued collaboration to fuel innovation in 2027",
    "bullets": [],
    "why_it_matters": null,
@@ -4965,7 +5001,7 @@
    ]
   },
   {
-   "id": 214,
+   "id": 216,
    "headline": "New humanitarian pause in DR Congo already undermined by accusations",
    "bullets": [],
    "why_it_matters": null,
@@ -4986,7 +5022,7 @@
    ]
   },
   {
-   "id": 215,
+   "id": 217,
    "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
    "bullets": [],
    "why_it_matters": null,
@@ -5007,7 +5043,7 @@
    ]
   },
   {
-   "id": 216,
+   "id": 218,
    "headline": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -5028,7 +5064,7 @@
    ]
   },
   {
-   "id": 217,
+   "id": 219,
    "headline": "Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?",
    "bullets": [],
    "why_it_matters": null,
@@ -5049,7 +5085,7 @@
    ]
   },
   {
-   "id": 218,
+   "id": 220,
    "headline": "'Small explosion' injures 2 firefighters at Black's Harbour fireworks show, says chief",
    "bullets": [],
    "why_it_matters": null,
@@ -5066,45 +5102,6 @@
     {
      "name": "CBC News",
      "link": "https://www.cbc.ca/news/canada/new-brunswick/firefighters-injured-fireworks-display-blacks-harbour-9.7478980?cmp=rss"
-    }
-   ]
-  },
-  {
-   "id": 219,
-   "headline": "UAE property outlook 2027: A window for tenants and buyers to exercise their negotiating power",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": null,
-   "image": "https://www.thenationalnews.com/resizer/v2/BJZDJFWPHFC77BBIE57ZDGKDSU.jpg?auth=ffa250e1664b9e43bfe6b5e772ec0cab87cb07c2df45cbb0766e8d13d81f3bc3&smart=true&width=5518&height=4139",
-   "region": "Middle East",
-   "topic": "Politics",
-   "significance": 3,
-   "published": "2027-01-01T18:00:00+00:00",
-   "sources": [
-    {
-     "name": "The National",
-     "link": "https://www.thenationalnews.com/business/property/2027/01/01/uae-property-outlook-2027-a-window-for-tenants-and-buyers-to-exercise-their-negotiating-power/"
-    }
-   ]
-  },
-  {
-   "id": 220,
-   "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "source": "BBC News"
-   },
-   "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-   "region": "North America",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2026-12-31T21:12:28+00:00",
-   "sources": [
-    {
-     "name": "BBC News",
-     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
@@ -5236,27 +5233,6 @@
   },
   {
    "id": 227,
-   "headline": "Mexico is set to miss its 2026 tax target despite higher revenue",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "A surge in revenue from IVA, Mexico's value-added sales tax, helped offset weaker income tax and fuel tax collection through November.",
-    "source": "Mexico News Daily"
-   },
-   "image": null,
-   "region": "Latin America",
-   "topic": "Economics",
-   "significance": 4,
-   "published": "2026-12-31T21:26:03+00:00",
-   "sources": [
-    {
-     "name": "Mexico News Daily",
-     "link": "https://mexiconewsdaily.com/business/mexico-tax-revenue-2026-grows-but-misses-target/"
-    }
-   ]
-  },
-  {
-   "id": 228,
    "headline": "Energy bills are soaring - here are four things you can do",
    "bullets": [],
    "why_it_matters": null,
@@ -5277,7 +5253,7 @@
    ]
   },
   {
-   "id": 229,
+   "id": 228,
    "headline": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
    "bullets": [],
    "why_it_matters": null,
@@ -5298,7 +5274,7 @@
    ]
   },
   {
-   "id": 230,
+   "id": 229,
    "headline": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
    "bullets": [],
    "why_it_matters": null,
@@ -5319,7 +5295,7 @@
    ]
   },
   {
-   "id": 231,
+   "id": 230,
    "headline": "Japan opens door to robotaxis, but can they save aging communities?",
    "bullets": [],
    "why_it_matters": null,
@@ -5337,7 +5313,85 @@
    ]
   },
   {
+   "id": 231,
+   "headline": "Karnataka gets new Chief Justice",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+    "source": "The Hindu"
+   },
+   "image": null,
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-01T22:02:19+00:00",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece"
+    }
+   ]
+  },
+  {
    "id": 232,
+   "headline": "UAE property outlook 2027: A window for tenants and buyers to exercise their negotiating power",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": "https://www.thenationalnews.com/resizer/v2/BJZDJFWPHFC77BBIE57ZDGKDSU.jpg?auth=ffa250e1664b9e43bfe6b5e772ec0cab87cb07c2df45cbb0766e8d13d81f3bc3&smart=true&width=5518&height=4139",
+   "region": "Middle East",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2027-01-01T18:00:00+00:00",
+   "sources": [
+    {
+     "name": "The National",
+     "link": "https://www.thenationalnews.com/business/property/2027/01/01/uae-property-outlook-2027-a-window-for-tenants-and-buyers-to-exercise-their-negotiating-power/"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "headline": "Trump says he will hold a news conference Saturday morning.",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": null,
+   "image": null,
+   "region": "North America",
+   "topic": "Politics",
+   "significance": 3,
+   "published": "2027-01-02T03:11:08+00:00",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "headline": "Police at scene of incident in Adelaide's north-east",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.",
+    "source": "ABC Australia"
+   },
+   "image": "https://live-production.wcms.abc-cdn.net.au/e6d877eec8091b1b26417ecd4926cf90?impolicy=wcms_crop_resize&cropH=2669&cropW=4745&xPos=0&yPos=247&width=862&height=485",
+   "region": "Asia-Pacific",
+   "topic": "Politics",
+   "significance": 4,
+   "published": "2027-01-02T00:27:18+00:00",
+   "sources": [
+    {
+     "name": "ABC Australia",
+     "link": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154"
+    }
+   ]
+  },
+  {
+   "id": 235,
    "headline": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
    "bullets": [],
    "why_it_matters": null,
@@ -5358,28 +5412,7 @@
    ]
   },
   {
-   "id": 233,
-   "headline": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
-    "source": "The New York Times"
-   },
-   "image": null,
-   "region": "Middle East",
-   "topic": "Conflict",
-   "significance": 4,
-   "published": "2027-01-02T02:08:44+00:00",
-   "sources": [
-    {
-     "name": "The New York Times",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html"
-    }
-   ]
-  },
-  {
-   "id": 234,
+   "id": 236,
    "headline": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
    "bullets": [],
    "why_it_matters": null,
@@ -5400,7 +5433,28 @@
    ]
   },
   {
-   "id": 235,
+   "id": 237,
+   "headline": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+   "bullets": [],
+   "why_it_matters": null,
+   "excerpt": {
+    "text": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+    "source": "Al Jazeera"
+   },
+   "image": null,
+   "region": "Latin America",
+   "topic": "Conflict",
+   "significance": 4,
+   "published": "2027-01-01T23:32:57+00:00",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "id": 238,
    "headline": "White House Cites Poll Backing Cuba Strikes",
    "bullets": [],
    "why_it_matters": null,
@@ -5421,7 +5475,7 @@
    ]
   },
   {
-   "id": 236,
+   "id": 239,
    "headline": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
    "bullets": [],
    "why_it_matters": null,
@@ -5442,7 +5496,7 @@
    ]
   },
   {
-   "id": 237,
+   "id": 240,
    "headline": "European Union decision-making stalls amid rising euroskepticism",
    "bullets": [],
    "why_it_matters": null,
@@ -5463,7 +5517,7 @@
    ]
   },
   {
-   "id": 238,
+   "id": 241,
    "headline": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
    "bullets": [],
    "why_it_matters": null,
@@ -5484,70 +5538,28 @@
    ]
   },
   {
-   "id": 239,
-   "headline": "Summer showcases the extremes of life in Western Australia",
+   "id": 242,
+   "headline": "Democrats, Trump and War Powers",
    "bullets": [],
    "why_it_matters": null,
    "excerpt": {
-    "text": "After a hot end to spring, December wasted little time reminding Western Australians just how intense summer can be — and our readers' photographs tell the story.",
-    "source": "ABC Australia"
-   },
-   "image": "https://live-production.wcms.abc-cdn.net.au/7ea1203614b7bb133295f366acd32aa4?impolicy=wcms_crop_resize&cropH=886&cropW=1575&xPos=124&yPos=0&width=862&height=485",
-   "region": "Asia-Pacific",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2027-01-02T00:03:42+00:00",
-   "sources": [
-    {
-     "name": "ABC Australia",
-     "link": "https://www.abc.net.au/news/2027-01-02/december-weather-western-australia-picture-wrap/107543902"
-    }
-   ]
-  },
-  {
-   "id": 240,
-   "headline": "Notable & Quotable: Mencken Looks Ahead in 1927",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "‘When it comes to future prospects . . . we Americanos have it all over the other peoples of the earth.’",
+    "text": "Bill Clinton’s use of force against al Qaeda in 1998, and the reaction to it, is a lesson for today.",
     "source": "The Wall Street Journal"
    },
-   "image": "https://opinion-images.wsj.net/im-52616796",
-   "region": "Global",
-   "topic": "Politics",
+   "image": "https://opinion-images.wsj.net/im-46607023",
+   "region": "North America",
+   "topic": "Conflict",
    "significance": 4,
-   "published": "2027-01-01T19:32:00+00:00",
+   "published": "2027-01-02T00:30:00+00:00",
    "sources": [
     {
      "name": "The Wall Street Journal",
-     "link": "https://www.wsj.com/opinion/notable-quotable-mencken-looks-ahead-in-1927-ea37cdda?mod=rss_worldnews"
+     "link": "https://www.wsj.com/opinion/donald-trump-bill-clinton-war-powers-democrats-1c6b9045?mod=rss_worldnews"
     }
    ]
   },
   {
-   "id": 241,
-   "headline": "UK migrant crossings fall to lowest level in six years in 2026",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-    "source": "Al Jazeera"
-   },
-   "image": null,
-   "region": "Europe",
-   "topic": "Politics",
-   "significance": 4,
-   "published": "2027-01-01T22:52:42+00:00",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "id": 242,
+   "id": 243,
    "headline": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
    "bullets": [],
    "why_it_matters": null,
@@ -5568,7 +5580,7 @@
    ]
   },
   {
-   "id": 243,
+   "id": 244,
    "headline": "Top headlines in major S. Korean newspapers",
    "bullets": [],
    "why_it_matters": null,
@@ -5589,7 +5601,7 @@
    ]
   },
   {
-   "id": 244,
+   "id": 245,
    "headline": "US Intelligence Chiefs Cite Cuba Threat in Letter to Lawmakers",
    "bullets": [],
    "why_it_matters": null,
@@ -5610,7 +5622,7 @@
    ]
   },
   {
-   "id": 245,
+   "id": 246,
    "headline": "The influential people we lost in 2026",
    "bullets": [],
    "why_it_matters": null,
@@ -5631,7 +5643,7 @@
    ]
   },
   {
-   "id": 246,
+   "id": 247,
    "headline": "Trump’s Cuba fascination began with golf resort dreams, not politics",
    "bullets": [],
    "why_it_matters": null,
@@ -5652,7 +5664,7 @@
    ]
   },
   {
-   "id": 247,
+   "id": 248,
    "headline": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
    "bullets": [],
    "why_it_matters": null,
@@ -5673,7 +5685,7 @@
    ]
   },
   {
-   "id": 248,
+   "id": 249,
    "headline": "NBA-Davis says he fits Warriors style perfectly after blockbuster trade",
    "bullets": [],
    "why_it_matters": null,
@@ -5691,7 +5703,7 @@
    ]
   },
   {
-   "id": 249,
+   "id": 250,
    "headline": "I'm happy to have Calvert-Lewin - Farke",
    "bullets": [],
    "why_it_matters": null,
@@ -5708,27 +5720,6 @@
     {
      "name": "BBC Sport",
      "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": 250,
-   "headline": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
-   "bullets": [],
-   "why_it_matters": null,
-   "excerpt": {
-    "text": "Rescue operations had to be halted as darkness set in and bad weather continued",
-    "source": "The Hindu"
-   },
-   "image": null,
-   "region": "Asia-Pacific",
-   "topic": "Environment",
-   "significance": 4,
-   "published": "2027-01-01T21:22:17+00:00",
-   "sources": [
-    {
-     "name": "The Hindu",
-     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
     }
    ]
   }
